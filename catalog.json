@@ -14,13 +14,13 @@
     "id": "showreel_master",
     "code": "SHOWREEL",
     "title": "OpenSimForge · PhysEvo 全物理树电影级全景大片",
-    "subtitle": "1:43 Master Cinema Showreel · 30 Native-30fps Shots · 3 Real-Data 3D Physics X-Ray Wipes · 48 kHz Stereo Score",
+    "subtitle": "1:45 Master Cinema Showreel · 30 Native-30fps Active Shots · 3 Real-Data 3D Physics X-Ray Wipes · 48 kHz Stereo Score",
     "video": "00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4",
     "poster_frac": 0.12,
     "equation": "Every frame is simulated from SI first principles. Zero cheats.",
     "summary": "以 Franka Panda + Robotiq 2F-85 拧火双环燃气灶与倒纯水浇灭蜡烛开场，完整呈现 8.8 秒一镜到底丝滑煎牛排与 3D 蒸汽、光学色散、6 类火焰、非牛顿与三相液体、高保真绳缆/可撕包装/3D 软体与精密刚体脆裂，压轴 3 段 0.000 px 真数据 3D 物理 X-Ray 扫描。",
     "metrics": [
-      "1:43 · 原生 30 fps",
+      "1:45 · 原生 30 fps",
       "48 kHz 立体声",
       "30 组零抖动实拍",
       "3 段 3D X-Ray"
@@ -28,10 +28,10 @@
     "usd": "assets_hub/",
     "tier": "flagship",
     "resolution": "1280x720",
-    "duration_s": 102.93,
-    "size_mb": 7.58,
+    "duration_s": 105.1,
+    "size_mb": 7.88,
     "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@c76d264/posters/hero_showreel.jpg",
-    "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@c76d264/videos/00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4",
+    "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@785cdd5/videos/00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4",
     "fallback_video_url": "./videos/00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4"
   },
   "domains": [
