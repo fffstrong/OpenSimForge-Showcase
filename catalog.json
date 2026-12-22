@@ -1,0 +1,1853 @@
+{
+  "schema": "OpenSimForge.TaxonomyShowcase.v1",
+  "title": "OpenSimForge · PhysEvo",
+  "subtitle": "八大物理域高保真多物理场仿真资产分类树展厅（原版 2K 影棚超采大片全集）",
+  "stats": {
+    "total_domains": 8,
+    "active_domains": 8,
+    "active_subcategories": 26,
+    "total_subcategories": 29,
+    "unique_demos": 61,
+    "total_demo_entries": 62
+  },
+  "hero": {
+    "id": "showreel_master",
+    "code": "SHOWREEL",
+    "title": "OpenSimForge · PhysEvo 全物理树电影级全景大片",
+    "subtitle": "2:07 Master Cinema Showreel · 43 Shots · 5 Real-Data 3D Physics X-Ray Wipes · 48 kHz Stereo Score",
+    "video": "00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4",
+    "poster_frac": 0.12,
+    "equation": "Every frame is simulated from SI first principles. Zero cheats.",
+    "summary": "以燃气灶压电点火与碳钢锅煎雪花牛排高燃开场，沿八大物理分类树巡礼 43 组全景→微距实拍镜头，压轴 5 段 0.000 px 真数据 3D 物理 X-Ray 激光扫描（温度场 / DEM 粒子速度 / Voronoi 碎裂线框 / 渐开线齿轮 / 弹道油滴），配 48 kHz 立体声电影原声与精准拟音。",
+    "metrics": [
+      "2:07 · 30 fps",
+      "48 kHz 立体声",
+      "43 组全景/微距",
+      "5 段 3D X-Ray"
+    ],
+    "usd": "assets_hub/",
+    "tier": "flagship",
+    "resolution": "1280x720",
+    "duration_s": 127.17,
+    "size_mb": 10.93,
+    "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/hero_showreel.jpg",
+    "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4",
+    "fallback_video_url": "./videos/00_OpenSimForge_PhysEvo_Cinema_Showreel_1080p.mp4"
+  },
+  "domains": [
+    {
+      "id": "01_liquids",
+      "code": "01",
+      "name": "液体与流变流体",
+      "en_name": "Liquids & Rheological Fluids",
+      "accent": "#38bdf8",
+      "accent_glow": "rgba(56, 189, 248, 0.34)",
+      "equation": "η_eff = (τ_y / γ̇)(1 − e^{−mγ̇}) + Kγ̇^{n−1}  ·  480 Hz PBF",
+      "tagline": "牛顿低/高黏度、13.5× 液态金属水银、非牛顿屈服/剪切增稠、多相分层、无散拉花与碳酸起泡全谱覆盖",
+      "subcategories": [
+        {
+          "id": "1.1_newtonian_low_viscosity",
+          "code": "1.1",
+          "name": "低黏度牛顿液体",
+          "en_name": "Low-Viscosity Newtonian (μ ~ 10⁻³ Pa·s)",
+          "equation": "ρ Du/Dt = −∇p + μ∇²u + σ κ n δ_s + ρg",
+          "summary": "真实 SI 密度、表面张力与亲水接触角控制飞溅、润湿挂壁、光学折射、Beer-Lambert 吸收及牛奶次表面散射 SSS，倒后收敛至 0.008 mm 镜面稳态。",
+          "roadmap": false,
+          "demo_count": 3,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L11a_water_blank_ref.jpg",
+          "demos": [
+            {
+              "id": "L11a_water_blank_ref",
+              "code": "1.1a",
+              "title": "纯水 v5.1 空白对照影棚基准",
+              "subtitle": "Pure Water 2K Raw Mirror-Flat Settling",
+              "summary": "480 Hz 逆质量 GPU PBF + DenseFluidMesherGPU 连续液面，2K Raw PathTracing 精准呈现硼硅玻璃双壁折射与倒后 0.008 mm 镜面水平面稳态。",
+              "equation": "∇·u = 0, σ = 0.0728 N/m",
+              "metrics": [
+                "ρ = 1000 kg/m³",
+                "μ = 1.0 mPa·s",
+                "IOR = 1.333",
+                "0.008 mm 稳态"
+              ],
+              "tier": "v6",
+              "usd": "",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.48,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L11a_water_blank_ref.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/water_v51_blank_studio_2k_raw.mp4",
+              "fallback_video_url": "./videos/factory_procurement/water_v51_blank_studio_2k_raw.mp4"
+            },
+            {
+              "id": "L11b_water_vs_ethanol",
+              "code": "1.1b",
+              "title": "纯水 vs 无水乙醇同轨迹倾倒与润湿飞溅对照",
+              "subtitle": "Water vs Anhydrous Ethanol Pouring & Wetting",
+              "summary": "相同倾倒轨迹下，低密度低表面张力的乙醇（ρ=789, σ=0.022, θ=5°）展现截然不同的薄液膜铺展、更轻称重与边界层阻尼衰减。",
+              "equation": "γ_stokes ∝ √(ν / ν_water)",
+              "metrics": [
+                "ρ: 1000 vs 789",
+                "σ: 73 vs 22 mN/m",
+                "θ_EtOH = 5°"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.1_newtonian_low_viscosity/water_vs_ethanol_comparison.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.5,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L11b_water_vs_ethanol.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_11_water_vs_ethanol.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_11_water_vs_ethanol.mp4"
+            },
+            {
+              "id": "L11c_espresso_vs_milk",
+              "code": "1.1c",
+              "title": "浓缩咖啡 vs 全脂牛奶光学吸收与 SSS 倾倒对照",
+              "subtitle": "Espresso Absorption vs Whole Milk Subsurface Scattering",
+              "summary": "浓缩咖啡采用 Beer-Lambert 深棕红吸收光谱，全脂牛奶采用乳白次表面散射（SSS）与低清漆防双层菲涅尔发灰协议，流体动力学与光学特征同步区分。",
+              "equation": "I(d) = I₀ exp(−α_λ d)",
+              "metrics": [
+                "Beer-Lambert 吸收",
+                "乳白 SSS 散射",
+                "480 Hz PBF"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.1_newtonian_low_viscosity/espresso_vs_milk_optical_pour.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.38,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L11c_espresso_vs_milk.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_11c_espresso_vs_milk.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_11c_espresso_vs_milk.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1.2_newtonian_high_viscosity",
+          "code": "1.2",
+          "name": "高黏度牛顿液体",
+          "en_name": "High-Viscosity Newtonian (μ ~ 0.05 – 10 Pa·s)",
+          "equation": "Spin-Preserving Implicit Viscosity · μ ∈ [0.085, 6.5] Pa·s",
+          "summary": "采用保留刚体自旋的多遍隐式黏度算子，精准还原食用油拉丝缓流、枫糖浆与机油折叠，以及 6.5 Pa·s 蜂蜜标志性的液绳盘绕（Viscous Rope Coiling）与极慢自流平。",
+          "roadmap": false,
+          "demo_count": 2,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L12a_viscosity_spectrum.jpg",
+          "demos": [
+            {
+              "id": "L12a_viscosity_spectrum",
+              "code": "1.2a",
+              "title": "三级黏度光谱：纯水 vs 食用油 vs 蜂蜜盘绕",
+              "subtitle": "Water (1 mPa·s) vs Cooking Oil (85 mPa·s) vs Honey (6500 mPa·s)",
+              "summary": "跨 6500 倍动力黏度同台对照：水飞溅起浪，食用油丝滑临界阻尼收平，蜂蜜拉出粗韧琥珀液绳在液面螺旋盘绕堆叠并缓慢蠕变流平。",
+              "equation": "τ = 2μ D(u), μ_honey = 6.5 Pa·s",
+              "metrics": [
+                "6500× 黏度跨度",
+                "蜂蜜液绳盘绕",
+                "自旋守恒隐式黏度"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.2_newtonian_high_viscosity/water_oil_honey_viscosity_spectrum.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.49,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L12a_viscosity_spectrum.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_12_water_oil_honey_viscosity.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_12_water_oil_honey_viscosity.mp4"
+            },
+            {
+              "id": "L12b_syrup_vs_motor_oil",
+              "code": "1.2b",
+              "title": "琥珀枫糖浆 vs SAE 10W-40 合成机油倾倒折叠对照",
+              "subtitle": "Maple Syrup vs SAE 10W-40 Synthetic Motor Oil",
+              "summary": "高密度糖浆（1370 kg/m³）与轻质润滑机油（860 kg/m³）的中高黏度倾倒、丝带折叠与杯壁挂壁残膜定量对比。",
+              "equation": "Re = ρ U L / μ ≪ 1",
+              "metrics": [
+                "ρ: 1370 vs 860",
+                "高挂壁残膜",
+                "琥珀折射光学"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.2_newtonian_high_viscosity/maple_syrup_vs_motor_oil_pour.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.61,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L12b_syrup_vs_motor_oil.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_12b_syrup_vs_motor_oil.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_12b_syrup_vs_motor_oil.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1.3_liquid_metals",
+          "code": "1.3",
+          "name": "高密度高表面张力液态金属",
+          "en_name": "Liquid Metals (Mercury · 13.55× Water Density)",
+          "equation": "ρ = 13546 kg/m³ · σ = 0.487 N/m · θ_contact = 140°",
+          "summary": "逆质量加权 PBF 真实解算 13.58 倍重力载荷与 140° 强疏水凸弯月面，呈现高惯性液态铬镜面晃动与水银珠内聚。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L13_water_oil_mercury.jpg",
+          "demos": [
+            {
+              "id": "L13_water_oil_mercury",
+              "code": "1.3",
+              "title": "纯水 vs 原油 vs 液态水银（13.58× 重力称重与凸弯月面）",
+              "subtitle": "Water (1.20 N) vs Crude Oil (0.90 N) vs Liquid Mercury (16.30 N)",
+              "summary": "三联同步倾倒实测真实称重：水银达 16.30 N（纯水 13.58 倍），具明显高表面张力 140° 凸弯月面、低运动黏度持久惯性波与液态铬金属反射。",
+              "equation": "F_weigh = ∫ ρ_Hg g dV = 16.30 N",
+              "metrics": [
+                "16.30 N (13.58×)",
+                "140° 凸弯月面",
+                "液态铬镜面"
+              ],
+              "tier": "v6",
+              "usd": "",
+              "resolution": "1280x720",
+              "duration_s": 7.5,
+              "size_mb": 0.41,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L13_water_oil_mercury.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_v6_pour_comparison.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_v6_pour_comparison.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1.4_non_newtonian",
+          "code": "1.4",
+          "name": "非牛顿流变流体",
+          "en_name": "Non-Newtonian Rheology (Yield Stress & Shear Thickening)",
+          "equation": "Papanastasiou Herschel-Bulkley · Waitukaitis-Jaeger Jamming",
+          "summary": "覆盖屈服应力剪切稀化膏体（番茄酱、牙膏、鲜奶油、煎饼面糊）与剪切增稠阻塞流体（Oobleck 玉米淀粉悬浊液双向刚体反弹）。",
+          "roadmap": false,
+          "demo_count": 3,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L14a_ketchup_toothpaste.jpg",
+          "demos": [
+            {
+              "id": "L14a_ketchup_toothpaste",
+              "code": "1.4a",
+              "title": "屈服应力剪切稀化：番茄酱骤涌堆垛 vs 牙膏挺括保形",
+              "subtitle": "Herschel-Bulkley Ketchup Slump vs Bingham Toothpaste Extrusion",
+              "summary": "Papanastasiou 正则化 Herschel-Bulkley 隐式本构 + 接地静水屈服高度锚定：番茄酱小倾角不动、大倾角剪稀骤涌后圆顶保形；牙膏挤出挺括膏条零流平。",
+              "equation": "τ = τ_y + K γ̇^n (n < 1)",
+              "metrics": [
+                "Herschel-Bulkley",
+                "接地屈服锁",
+                "零尾滴尖峰"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.4_non_newtonian/ketchup_toothpaste_yield_mound.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.27,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L14a_ketchup_toothpaste.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_14a_ketchup_toothpaste_yield.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_14a_ketchup_toothpaste_yield.mp4"
+            },
+            {
+              "id": "L14b_oobleck_bounce",
+              "code": "1.4b",
+              "title": "剪切增稠阻塞：Oobleck 钢球慢放沉底 vs 高落当场弹回",
+              "subtitle": "Cornstarch Oobleck Waitukaitis-Jaeger Dynamic Jamming",
+              "summary": "双向耦合刚体铬钢球实测：低剪切慢放时如普通白浆沉底；22 cm 高速撞击触发剪切增稠固化前锋，钢球当场弹起后液面迅速松弛复液。",
+              "equation": "η(γ̇) = η_0 + η_max σ((γ̇ − γ̇_c)/Δγ̇)",
+              "metrics": [
+                "双向刚-流耦合",
+                "剪切增稠固化",
+                "22 cm 撞击弹回"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.4_non_newtonian/oobleck_slow_sink_vs_fast_bounce.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.15,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L14b_oobleck_bounce.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_14b_oobleck_shear_thickening.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_14b_oobleck_shear_thickening.mp4"
+            },
+            {
+              "id": "L14c_cream_vs_batter",
+              "code": "1.4c",
+              "title": "鲜奶油高屈服立峰定型 vs 煎饼面糊低屈服自流平",
+              "subtitle": "Whipped Cream (68 Pa) vs Pancake Batter (9.5 Pa)",
+              "summary": "同一套流变求解器仅切换 SI 屈服应力参数：68 Pa 鲜奶油挤出后立体尖峰纹丝不动，9.5 Pa 煎饼面糊在重力下平滑摊开为圆形薄饼。",
+              "equation": "h_crit = τ_y / (ρ g)",
+              "metrics": [
+                "τ_y: 68 vs 9.5 Pa",
+                "同算子参数驱动",
+                "SSS 奶霜质感"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.4_non_newtonian/whipped_cream_vs_pancake_batter_yield.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.28,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L14c_cream_vs_batter.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_14c_cream_vs_batter_yield.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_14c_cream_vs_batter_yield.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1.5_multiphase_liquid_systems",
+          "code": "1.5",
+          "name": "多相分层、拉花搅拌与碳酸起泡",
+          "en_name": "Multiphase Stratification, Latte Art & Effervescence",
+          "equation": "u = (∂ψ/∂y, −∂ψ/∂x), ∇·u = 0  ·  Henry Law CO₂",
+          "summary": "涵盖不互溶浮力分层（油水 0% 残油 & 水银-水-油 15.6× 三相柱）、第一性原理 3D+2D 无散拿铁搅拌拉花，以及苏打/可乐 CO₂ 成核冒泡与泡沫冠消散。",
+          "roadmap": false,
+          "demo_count": 4,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L15a1_immiscible_miscible.jpg",
+          "demos": [
+            {
+              "id": "L15a1_immiscible_miscible",
+              "code": "1.5a-1",
+              "title": "油水亲水 0.0% 残油浮顶分层 vs 牛奶+咖啡 SSS 对流混合",
+              "subtitle": "Immiscible Oil-Water Stratification vs Miscible Milk-Coffee Mixing",
+              "summary": "左杯亲水湿壁实现 100% 食用油浮顶零残油且分界面清晰平复；右杯牛奶倾入浓缩咖啡引发真实对流羽流扩散并渐变为顺滑拿铁色。",
+              "equation": "a_buoy = ((ρ_avg − ρ_i)/ρ_i) g · w_inv",
+              "metrics": [
+                "0.0% 水下残油",
+                "反演门控浮力",
+                "SSS 对流融合"
+              ],
+              "tier": "v6",
+              "usd": "",
+              "resolution": "1280x720",
+              "duration_s": 7.5,
+              "size_mb": 0.39,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L15a1_immiscible_miscible.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_v6_immiscible_vs_miscible.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_v6_immiscible_vs_miscible.mp4"
+            },
+            {
+              "id": "L15a2_three_phase_column",
+              "code": "1.5a-2",
+              "title": "水银 + 纯水 + 原油 15.6× 极端密度比三相分层柱",
+              "subtitle": "Mercury (13546) + Water (1000) + Crude Oil (870) Column",
+              "summary": "三液同时倾入单只量筒，跨相浮力限幅与无反转 PBF 约束确保 15.6 倍密度差下零炸飞、零层序反转，迅速分出银-透-琥珀三层锐利液面。",
+              "equation": "ρ: 13546 / 1000 / 870 kg/m³",
+              "metrics": [
+                "15.6× 密度差",
+                "0.00% 层序反转",
+                "三层锐利界面"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.5_multiphase_liquid_systems/mercury_water_oil_three_phase_column.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.5,
+              "size_mb": 0.51,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L15a2_three_phase_column.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_15c_mercury_water_oil_column.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_15c_mercury_water_oil_column.mp4"
+            },
+            {
+              "id": "L15b_latte_stirring",
+              "code": "1.5b",
+              "title": "浓缩咖啡 + 蒸汽奶泡物理搅拌 512² 无散拉花螺旋",
+              "subtitle": "3D+2D Incompressible NS Latte Art Stirring",
+              "summary": "静止时零提前混浊；不锈钢搅拌棒插入后由 3D(96×96×64)+2D(512² BFECC) 不可压 NS 浸没边界自然拉出同向卡门涡街与精致奶泡螺旋，拔棒保留惯性余旋。",
+              "equation": "∂C/∂t + u·∇C = D_sgs ∇²C",
+              "metrics": [
+                "512² BFECC 平流",
+                "严格 div u = 0",
+                "拔棒惯性余旋"
+              ],
+              "tier": "v6",
+              "usd": "",
+              "resolution": "1280x720",
+              "duration_s": 7.5,
+              "size_mb": 0.39,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L15b_latte_stirring.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_v6_latte_stirring.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_v6_latte_stirring.mp4"
+            },
+            {
+              "id": "L15c_soda_vs_cola",
+              "code": "1.5c",
+              "title": "晶透苏打水 vs 琥珀碳酸可乐 CO₂ 起泡与泡沫冠消散",
+              "subtitle": "Carbonated Soda vs Cola Effervescent Nucleation & Foam Decay",
+              "summary": "基于亨利定律过饱和成核气泡链上升与 DenseFluidMesherGPU 连续微泡穹顶网格，真实还原倒可乐瞬间棕褐泡沫冠涌起及指数排液消散。",
+              "equation": "C_sat = k_H P_CO2 · H_foam(t) = H₀ e^{−t/τ}",
+              "metrics": [
+                "亨利定律 CO₂",
+                "连续微泡网格",
+                "指数排液消泡"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/01_liquids/1.5_multiphase_liquid_systems/carbonated_soda_vs_cola_effervescence.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.0,
+              "size_mb": 0.49,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_L15c_soda_vs_cola.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_15d_carbonated_soda_cola.mp4",
+              "fallback_video_url": "./videos/factory_procurement/liquid_15d_carbonated_soda_cola.mp4"
+            }
+          ]
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_01_liquids.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/liquid_v6_pour_comparison.mp4",
+      "demo_count": 13,
+      "subcategory_count": 5,
+      "active_subcategory_count": 5
+    },
+    {
+      "id": "02_elements_and_fields",
+      "code": "02",
+      "name": "基础元素与连续物理场",
+      "en_name": "Elements & Continuum Fields",
+      "accent": "#fb923c",
+      "accent_glow": "rgba(251, 146, 60, 0.34)",
+      "equation": "n²(λ) = 1 + Σ B_i λ²/(λ² − C_i)  ·  ∂T/∂t = α∇²T",
+      "tagline": "31 波长 Sellmeier 棱镜色散焦散、6 类真实物理光谱火焰与灵巧手点烟、统一无散湍流风场、傅里叶导热与 Stefan 潜热融冰",
+      "subcategories": [
+        {
+          "id": "2.1_light_optics",
+          "code": "2.1",
+          "name": "光场与物理光学体",
+          "en_name": "Physical Optics: Sellmeier Dispersion, Caustics & Tyndall",
+          "equation": "Schott Sellmeier (N-SF2 / N-BK7) · CIE 1931 Spectral Trace",
+          "summary": "严格保留红外项负分母的 Schott Sellmeier 色散方程，结合 31 波长 Snell 折射、Fresnel 反射与 Mie 丁达尔微尘散射。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E01_optics.jpg",
+          "demos": [
+            {
+              "id": "E01_optics",
+              "code": "2.1",
+              "title": "Schott N-SF2 棱镜 31 波长彩虹色散 + N-BK7 透镜焦散与丁达尔光束",
+              "subtitle": "31-Wavelength Sellmeier Prism Dispersion & Lens Caustics",
+              "summary": "白光射入高色散 N-SF2 火石棱镜展开连续 405–685 nm 光谱扇面投影至哑光屏，右侧 N-BK7 双凸透镜同步汇聚焦散焦斑与悬浮微尘丁达尔光柱。",
+              "equation": "n²(λ) = 1 + Σ B_i λ² / (λ² − C_i)",
+              "metrics": [
+                "31 波长光谱追踪",
+                "Schott N-SF2/N-BK7",
+                "Mie 丁达尔散射"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E01_prism_dispersion_and_lens_caustics.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.14,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E01_optics.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E01_prism_dispersion_and_lens_caustics.mp4",
+              "fallback_video_url": "./videos/elements_v6/E01_prism_dispersion_and_lens_caustics.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2.2_fire_combustion",
+          "code": "2.2",
+          "name": "火焰与热浮力反应羽流",
+          "en_name": "6-Regime Photorealistic Fire, Combustion & Ignition",
+          "equation": "Planck Blackbody + CH*(431nm)/C₂*(516nm) + 3D BFECC Smoke",
+          "summary": "覆盖预混蔚蓝燃气灶、硬木扩散柴火、黄铜煤油打火机、95% 硼硅酒精灯、马赫激波喷枪、火焰温度场探针及 24-DOF 灵巧手点烟弹灰全谱。",
+          "roadmap": false,
+          "demo_count": 6,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02_premixed_vs_diffusion.jpg",
+          "demos": [
+            {
+              "id": "E02_premixed_vs_diffusion",
+              "code": "2.2a",
+              "title": "燃烧机理对照：24 孔预混蔚蓝燃气灶 vs BFECC 硬木柴火扩散焰",
+              "subtitle": "Premixed Blue Gas Stove vs Hardwood Campfire Diffusion Plume",
+              "summary": "左炉 24 孔预混气阀 50%→118% 调节呈现锯齿蓝焰；右炉 96×96×112 3D BFECC 丝带火舌、红炽裂纹木柴、弹道火星与暖光翻卷木烟（零层纹）。",
+              "equation": "φ = (F/A) / (F/A)_stoich",
+              "metrics": [
+                "96×96×112 BFECC",
+                "气阀 50%→118%",
+                "零层纹 3D 火焰"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02_premixed_gas_vs_diffusion_fire.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.36,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02_premixed_vs_diffusion.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02_premixed_gas_vs_diffusion_fire.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02_premixed_gas_vs_diffusion_fire.mp4"
+            },
+            {
+              "id": "E02b_real_gas_stove",
+              "code": "2.2b",
+              "title": "真实家用双环玻璃燃气灶：电弧打火 → 文火 → 猛火 → 熄火",
+              "subtitle": "Dual-Ring 52+22 Port Gas Stove Simmer (0.55 kW) to Roar (4.50 kW)",
+              "summary": "实拍对齐黑晶玻璃灶台与 52 外孔 + 22 内孔分火器，呈现 8 点压电脉冲电弧点火扫焰、文火 0.55 kW 到猛火 4.50 kW 连续调节及黑晶台面蓝焰倒影。",
+              "equation": "CH* 431 nm + C₂* 516 nm",
+              "metrics": [
+                "52+22 双环火孔",
+                "0.55 → 4.50 kW",
+                "压电脉冲扫焰"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02b_real_gas_stove_simmer_to_roar.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.67,
+              "size_mb": 0.41,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02b_real_gas_stove.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02b_real_gas_stove_simmer_to_roar.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02b_real_gas_stove_simmer_to_roar.mp4"
+            },
+            {
+              "id": "E02c_fire_spectrum",
+              "code": "2.2c",
+              "title": "真实火焰全谱三联对照：煤油打火机 | 酒精灯 | 马赫激波喷枪",
+              "subtitle": "Flint Oil Lighter | 95% Ethanol Lamp | Mach-Diamond Blowtorch",
+              "summary": "同屏呈现三种截然不同的燃烧光谱：铁铈火石火星引燃黄铜打火机亮黄扩散焰；硼硅酒精灯半透明幽蓝无烟焰；14.8 m/s 高压喷枪呈现清晰马赫激波菱形芯。",
+              "equation": "L_Mach ≈ 1.306 D √(M² − 1)",
+              "metrics": [
+                "火石弹道火花",
+                "半透明乙醇幽蓝焰",
+                "14.8 m/s 马赫菱形"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02c_fire_spectrum_lighter_alcohol_torch.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.14,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02c_fire_spectrum.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02c_fire_spectrum_lighter_alcohol_torch.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02c_fire_spectrum_lighter_alcohol_torch.mp4"
+            },
+            {
+              "id": "E02d_thermometry",
+              "code": "2.2d",
+              "title": "火焰精细分区 SI 温度场标定与 180 μm 炽热镍铬细丝探针",
+              "subtitle": "Flame-Zone Spatial Thermometry & Incandescent Nichrome Wire Probe",
+              "summary": "180 μm 镍铬细丝穿扫火焰内外焰区，凭真实黑体热辐射发光直接可视化蜡烛“冷芯外热”M 形双峰（+780°C 差）、酒精灯 950°C、燃气 1750°C 与喷枪极高热通量。",
+              "equation": "ρ c_p dT/dt = h(T_gas − T) − εσ(T⁴ − T_∞⁴)",
+              "metrics": [
+                "蜡烛 M 形双峰",
+                "1750°C 燃气峰值",
+                "1343 kW/m² 喷枪"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02d_flame_zone_thermometry_and_wire_probe.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.3,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02d_thermometry.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02d_flame_zone_thermometry_and_wire_probe.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02d_flame_zone_thermometry_and_wire_probe.mp4"
+            },
+            {
+              "id": "E02e_lighter_cigarette",
+              "code": "2.2e",
+              "title": "黄铜打火机点燃香烟：炭头脉动、悬臂断灰与 BFECC 蓝银烟气",
+              "subtitle": "Lighter Flame Ignition, Glowing Coal, Ash Fracture & Sidestream Smoke",
+              "summary": "1421°C 火焰纯热耦合点烟 → 703↔870°C 阴燃炭头呼吸脉动 → 19.6 mm 渐进烧蚀与多孔灰柱悬臂弯曲应力折断落入黑曜石烟灰缸，伴 3D BFECC 蓝银侧流烟。",
+              "equation": "σ_b = ρ (g_⊥ + a_⊥) L² / (2r) ≥ σ_crit",
+              "metrics": [
+                "703↔870°C 炭头",
+                "悬臂应力断灰",
+                "3D BFECC 蓝银烟"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02e_lighter_ignites_cigarette_ash_smoke.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.5,
+              "size_mb": 0.19,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02e_lighter_cigarette.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02e_lighter_ignites_cigarette_ash_smoke.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02e_lighter_ignites_cigarette_ash_smoke.mp4"
+            },
+            {
+              "id": "E02f_shadow_hand_cig",
+              "code": "2.2f",
+              "title": "24-DOF Shadow 灵巧手 V 字夹烟点燃与弹灰全流程",
+              "subtitle": "24-DOF Dexterous Hand V-Grip Cigarette Ignition & Ash Flick",
+              "summary": "24-DOF Shadow 灵巧手食中指 +0.10 mm 零穿插自然 V 字夹烟，协动低手凑火 1232°C 点燃后放松吸吐飘烟，末段拇指托底+食指加速度轻弹烟灰落缸。",
+              "equation": "68-DOF / 24-DOF 解耦 IK + 热场引燃",
+              "metrics": [
+                "24-DOF 灵巧手",
+                "+0.10 mm 零穿插",
+                "加速度轻弹断灰"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E02f_dexterous_hand_cigarette_ignition.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.5,
+              "size_mb": 0.4,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E02f_shadow_hand_cig.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02f_dexterous_hand_cigarette_ignition.mp4",
+              "fallback_video_url": "./videos/elements_v6/E02f_dexterous_hand_cigarette_ignition.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2.3_wind_aerodynamics",
+          "code": "2.3",
+          "name": "气流与空气动力学风场",
+          "en_name": "Coherent Div-Free Turbulent Wind & Aerodynamics",
+          "equation": "W(x, t) = ∇ × Ψ(x, t),  ∇·W = 0",
+          "summary": "全场景多介质共享同一个三维无散空间相干湍流风场算子，同步驱动丝带颤振、烛焰偏转、线香流线与三杯风速计转速响应。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E03_wind_coherence.jpg",
+          "demos": [
+            {
+              "id": "E03_wind_coherence",
+              "code": "2.3",
+              "title": "统一无散湍流风场三联耦合：绯红丝带 + 烛焰线香 + 三杯风速计",
+              "subtitle": "Shared 3D Curl-Noise Wind Coupling Ribbon, Flame, Incense & Anemometer",
+              "summary": "同一阵阵风扫过舞台时，960 Hz 绯红丝带卷起 Kármán 行波、蜂蜡烛焰与蓝银线香流线同步倾斜、非对称阻力三杯风速计（Cd 1.42 vs 0.38）加速旋转。",
+              "equation": "τ = ½ ρ_a Σ R A (C_d,cup) v_rel |v_rel|",
+              "metrics": [
+                "严格 ∇·W = 0",
+                "Cd: 1.42 vs 0.38",
+                "三介质空间同步"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E03_wind_aerodynamics_coherence.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.5,
+              "size_mb": 0.32,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E03_wind_coherence.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E03_wind_aerodynamics_coherence.mp4",
+              "fallback_video_url": "./videos/elements_v6/E03_wind_aerodynamics_coherence.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2.4_thermal_phase_field",
+          "code": "2.4",
+          "name": "温度场与热传导 / 相变场",
+          "en_name": "Fourier Heat Conduction & Stefan Latent-Heat Melting",
+          "equation": "ρ c_p ∂T/∂t = ∇·(k ∇T) − ρ L_f ∂f_l/∂t",
+          "summary": "跨越 2800 倍导热系数差异（纯铜 vs 不锈钢 vs 玻璃 / 核桃木），精确求解 Crank-Nicolson 傅里叶导热与 100% 质量守恒的 3D 焓-孔隙率 Stefan 融冰相变。",
+          "roadmap": false,
+          "demo_count": 2,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E04_fourier_conduction.jpg",
+          "demos": [
+            {
+              "id": "E04_fourier_conduction",
+              "code": "2.4a",
+              "title": "傅里叶热传导三材料对照：纯铜 (401) vs 304 钢 (16.2) vs 硼硅玻璃 (1.14)",
+              "subtitle": "Fourier Conduction Across 350× Thermal Conductivity Contrast",
+              "summary": "同温热源下，三根材料棒通过热致液晶（TLC）测温条与顶部保体积融蜡直观呈现导热波前传播速度的悬殊物理差距。",
+              "equation": "∂T/∂t = (k / ρ c_p) ∂²T/∂z²",
+              "metrics": [
+                "k: 401 / 16.2 / 1.14",
+                "TLC 热致变色条",
+                "保体积融蜡"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E04_thermal_conduction_cu_steel_glass.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.14,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E04_fourier_conduction.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E04_thermal_conduction_cu_steel_glass.mp4",
+              "fallback_video_url": "./videos/elements_v6/E04_thermal_conduction_cu_steel_glass.mp4"
+            },
+            {
+              "id": "E05_ice_melting",
+              "code": "2.4b",
+              "title": "3D 焓-孔隙率 Stefan 潜热融冰：紫铜块 vs 核桃木块与融水蒸汽",
+              "subtitle": "Stefan Latent-Heat Ice Melting on Copper (401) vs Walnut Wood (0.14)",
+              "summary": "高导热紫铜板迅速向冰块泵入潜热（L_f=334 kJ/kg），冰块塌缩化作 100% 质量守恒的晶透薄水泊（thin_walled 破除 SDS 死黑）并升腾冷蒸汽，核桃木侧几乎不融。",
+              "equation": "ρ L_f v_int = −k ∇T |_int",
+              "metrics": [
+                "L_f = 334 kJ/kg",
+                "100% 质量守恒",
+                "thin_walled 薄水膜"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/02_elements_and_fields/E05_ice_melting_copper_vs_wood_steam.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.2,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_E05_ice_melting.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E05_ice_melting_copper_vs_wood_steam.mp4",
+              "fallback_video_url": "./videos/elements_v6/E05_ice_melting_copper_vs_wood_steam.mp4"
+            }
+          ]
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_02_elements_and_fields.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/elements_v6/E02b_real_gas_stove_simmer_to_roar.mp4",
+      "demo_count": 10,
+      "subcategory_count": 4,
+      "active_subcategory_count": 4
+    },
+    {
+      "id": "03_granular_particles",
+      "code": "03",
+      "name": "离散粒子与散体颗粒",
+      "en_name": "Granular & Discrete Particles",
+      "accent": "#eab308",
+      "accent_glow": "rgba(234, 179, 8, 0.32)",
+      "equation": "W = C ρ_b √g (D₀ − k d)^{5/2}  ·  2400 Hz GPU DEM",
+      "tagline": "干燥沙漏 Beverloo 流量与安息角、毛细湿沙钢刀劈裂、真 6-DOF 非球形咖啡豆/六角螺母多球簇、热油飞溅与原糖溶解全齐备",
+      "subcategories": [
+        {
+          "id": "3.1_dry_cohesionless",
+          "code": "3.1",
+          "name": "干燥无粘聚自由流散体",
+          "en_name": "Dry Cohesionless Granular (Hourglass & Repose Angle)",
+          "equation": "Hertz-Mindlin + Implicit Rolling Friction · Beverloo Law",
+          "summary": "2400 Hz GPU DEM 严格服从 Beverloo 沙漏恒流律（R²=1.000），并由表面粗糙度与滚阻精确区分光滑玻璃微珠与棱角石英砂的自然安息角。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G31_hourglass_repose.jpg",
+          "demos": [
+            {
+              "id": "G31_hourglass_repose",
+              "code": "3.1",
+              "title": "黄铜硼硅沙漏 (Beverloo) + 玻璃微珠 (10.5°) vs 石英砂 (38.8°) 安息角",
+              "subtitle": "Brass Hourglass Beverloo Drain & Glass Beads vs Quartz Sand Repose",
+              "summary": "左台精密黄铜硼硅沙漏线性稳流（R²=1.000）；右侧双漏斗同步倾泄光滑玻璃微珠（摊成 10.5° 低丘）与棱角石英砂（筑起 38.8° 陡锥）。",
+              "equation": "tan(θ_repose) = f(μ_s, μ_roll)",
+              "metrics": [
+                "Beverloo R² = 1.000",
+                "微珠 10.5° vs 砂 38.8°",
+                "2400 Hz GPU DEM"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/03_granular_particles/3.1_dry_cohesionless/G31_dry_sand_hourglass_and_repose.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.57,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G31_hourglass_repose.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/G31_dry_sand_hourglass_and_repose.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/G31_dry_sand_hourglass_and_repose.mp4"
+            }
+          ]
+        },
+        {
+          "id": "3.2_cohesive_granular",
+          "code": "3.2",
+          "name": "毛细粘聚湿散体",
+          "en_name": "Cohesive Capillary Wet Sand & Potting Soil",
+          "equation": "Willett C⁰ Capillary Bridge + Rumpf-Mohr-Coulomb Cohesion",
+          "summary": "基于 Galilean 不变双通道 DEM 与 Lyapunov 稳定阻尼上界，实现干沙脱模塌落 vs 8% 湿沙挺立保形与钢刀利落剪切劈裂（零悬浮颗粒）。",
+          "roadmap": false,
+          "demo_count": 2,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G32_wet_vs_dry_sand.jpg",
+          "demos": [
+            {
+              "id": "G32_wet_vs_dry_sand",
+              "code": "3.2a",
+              "title": "干沙塌落 (51.4%) vs 8% 毛细湿沙直立脱模 (93.7%) 与钢刀劈裂",
+              "subtitle": "Dry Sand Slump vs 8% Capillary Wet Sand Upright Cleavage",
+              "summary": "17,600 颗 2400 Hz 颗粒同台对比：干沙起模瞬间崩塌成堆；8% 毛细湿沙垂直矗立留存 93.7%，不锈钢刀切入沿 Mohr-Coulomb 剪切面劈出 29.4% 完整湿沙块。",
+              "equation": "τ_f = c_cap + σ_n tan φ",
+              "metrics": [
+                "湿沙留存 93.7%",
+                "钢刀劈块 29.4%",
+                "0 空中悬浮粒"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/03_granular_particles/3.2_cohesive_granular/G32_cohesive_wet_sand_vs_dry_sand.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.47,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G32_wet_vs_dry_sand.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/G32_cohesive_wet_sand_vs_dry_sand.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/G32_cohesive_wet_sand_vs_dry_sand.mp4"
+            },
+            {
+              "id": "G32_cohesive_soil",
+              "code": "3.2b",
+              "title": "19 万粒毛细粘聚盆栽营养土铲取倾倒与球茎栽种",
+              "subtitle": "190k Cohesive Potting Soil Scooping & Bulb Planting",
+              "summary": "超大规模粘聚有机营养土与园艺铲刀双向交互，呈现铲挖成团、留坑不塌及倾倒覆盖花盆全过程。",
+              "equation": "F_cap = 2π R σ cos θ / (1 + s/s₀)",
+              "metrics": [
+                "190,000 颗粒",
+                "铲挖留洞成团",
+                "粘聚有机土"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/tree/granular_particles/cohesive_soil_and_coffee_beans.usd",
+              "resolution": "1280x720",
+              "duration_s": 7.6,
+              "size_mb": 0.99,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G32_cohesive_soil.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/gran01_cohesive_soil_and_coffee_beans.mp4",
+              "fallback_video_url": "./videos/factory_procurement/gran01_cohesive_soil_and_coffee_beans.mp4"
+            }
+          ]
+        },
+        {
+          "id": "3.3_anisotropic_high_rolling_resistance",
+          "code": "3.3",
+          "name": "非球形高滚阻大颗粒",
+          "en_name": "6-DOF Clumped Anisotropic Particles (Beans & Hex Nuts)",
+          "equation": "6-DOF Multi-Sphere Clump Quaternion DEM · Flat-Face Interlock",
+          "summary": "抛弃圆球近似，采用真 6-DOF 多球簇刚体团簇求解器，精准模拟 3D 雕刻咖啡豆漏斗流泻与六角螺母高比例平面自锁堆叠。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G33_beans_hex_nuts.jpg",
+          "demos": [
+            {
+              "id": "G33_beans_hex_nuts",
+              "code": "3.3",
+              "title": "真 6-DOF 多球簇 DEM：520 粒雕刻咖啡豆 + 230 枚 M8 黄铜六角螺母",
+              "subtitle": "520 Arabica Coffee Beans & 230 Brass M8 Hex Nuts 6-DOF Clump DEM",
+              "summary": "V60 玻璃漏斗倾泻 520 粒带中缝雕刻烘焙咖啡豆，斜槽滚落 230 枚倒角 M8 黄铜六角螺母，100% 顺畅排空并达成 81.3% 真实平面几何堆叠。",
+              "equation": "I ω̇ + ω × (I ω) = Σ r_k × f_k",
+              "metrics": [
+                "520 豆 + 230 螺母",
+                "真 6-DOF 刚体簇",
+                "81.3% 平面堆叠"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/03_granular_particles/3.3_anisotropic_high_rolling_resistance/G33_anisotropic_coffee_beans_and_hex_nuts.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.39,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G33_beans_hex_nuts.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/G33_anisotropic_coffee_beans_and_hex_nuts.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/G33_anisotropic_coffee_beans_and_hex_nuts.mp4"
+            }
+          ]
+        },
+        {
+          "id": "3.4_ballistic_droplets_bubbles",
+          "code": "3.4",
+          "name": "弹道微滴与相变溶解颗粒",
+          "en_name": "Ballistic Oil Droplets & Dissolving Sugar Crystals",
+          "equation": "Schiller-Naumann Drag + Weber Breakup · Noyes-Whitney Dissolution",
+          "summary": "联合模拟 210°C 铸铁锅热油核态沸腾弹道飞溅落斑，以及 65°C 温水搅拌下琥珀原糖晶体按 Noyes-Whitney 动力学逐步缩小溶解。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G34_droplets_dissolving.jpg",
+          "demos": [
+            {
+              "id": "G34_droplets_dissolving",
+              "code": "3.4",
+              "title": "210°C 铸铁锅热油飞溅 + 65°C 原糖晶体搅拌溶解 (89.4%)",
+              "subtitle": "Sizzling Cast-Iron Oil Splatter & Raw Sugar Noyes-Whitney Dissolution",
+              "summary": "左台铸铁锅核态气泡破裂按 Schiller-Naumann 空气阻力喷射弹道油滴；右杯 65°C 热水搅拌驱动原糖晶体半径持续收缩 89.4%，质量守恒误差仅 1.4×10⁻⁷。",
+              "equation": "dm/dt = −(D A / δ)(C_s − C)",
+              "metrics": [
+                "Schiller-Naumann 阻力",
+                "原糖溶解 89.4%",
+                "ΔM = 1.4×10⁻⁷"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/03_granular_particles/3.4_ballistic_droplets_bubbles/G34_ballistic_droplets_and_dissolving_crystals.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.48,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_G34_droplets_dissolving.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/G34_ballistic_droplets_and_dissolving_crystals.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/G34_ballistic_droplets_and_dissolving_crystals.mp4"
+            }
+          ]
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_03_granular_particles.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/G32_cohesive_wet_sand_vs_dry_sand.mp4",
+      "demo_count": 5,
+      "subcategory_count": 4,
+      "active_subcategory_count": 4
+    },
+    {
+      "id": "04_deformables",
+      "code": "04",
+      "name": "连续变形柔性体",
+      "en_name": "Continuum Deformables (1D / 2D / 3D)",
+      "accent": "#a78bfa",
+      "accent_glow": "rgba(167, 139, 250, 0.34)",
+      "equation": "C++17 Symmetric XPBD · Bishop Frame · Dahl Plasticity · PV=nRT",
+      "tagline": "覆盖 1D 绳缆打结/铜线塑性、2D 织物飘舞/T恤折叠、2D 软硬包装折痕/撕裂/气压枕、3D 超弹海绵与弹塑性面团全套 1080p 实拍",
+      "subcategories": [
+        {
+          "id": "4.1_1d_rods_cables",
+          "code": "4.1",
+          "name": "1D 细长柔体：绳索与线缆",
+          "en_name": "1D Slender Rods, Ropes, Cables & Ribbons",
+          "equation": "Symmetric Bidirectional GS · Bishop Frame · Dahl My Yield",
+          "summary": "自研 C++17 `xpbd_rod_v6.cpp` 正反双向对称扫描消除绳结自发漂移，Bishop 无扭转架蒙皮消除拧巴，支持 Dahl 铜线塑性记忆、本征螺旋弹簧曲率与各向异性扁截面。",
+          "roadmap": false,
+          "demo_count": 8,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41a_si_trio.jpg",
+          "demos": [
+            {
+              "id": "D41a_si_trio",
+              "code": "4.1a",
+              "title": "1D 细长柔体 SI 三材料对照：编织棉绳 / 硅胶线 / Dahl 塑性铜芯线",
+              "subtitle": "Cotton Braided Rope vs Silicone Cable vs Dahl Copper Harness",
+              "summary": "同动作抓取弯折松手，直观呈现三种截面抗弯刚度 EI 与塑性屈服差异：棉绳柔垂、硅胶线弹回、铜芯线保留弯折弧度。",
+              "equation": "M = EI (κ − κ_p),  dκ_p = Dahl(M, M_y)",
+              "metrics": [
+                "真实 EI 分级",
+                "Bishop 无扭转架",
+                "0.000 mm 零黏手"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41a_rope_cable_si_trio.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.33,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41a_si_trio.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41a_rope_cable_si_trio.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41a_rope_cable_si_trio.mp4"
+            },
+            {
+              "id": "D41b_rope_knot",
+              "code": "4.1b",
+              "title": "攀岩编织动力绳真实过手结零穿模收紧与松手静置",
+              "subtitle": "Kernmantle Climbing Rope Overhand Knot Tightening & Zero Creep",
+              "summary": "正反双向对称 Gauss-Seidel 约束扫描 + 纱线坐实塑性迟滞，双爪对称拉紧打结后松手静置漂移 < 0.1 mm，全程 0.000 mm 自穿模。",
+              "equation": "Symmetric Forward/Reverse GS Sweep",
+              "metrics": [
+                "静置漂移 < 0.1 mm",
+                "0.000 mm 自穿模",
+                "1K 编织 PBR"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41b_kernmantle_rope_knot.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.5,
+              "size_mb": 0.37,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41b_rope_knot.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41b_kernmantle_rope_knot.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41b_kernmantle_rope_knot.mp4"
+            },
+            {
+              "id": "D41c_copper_spool",
+              "code": "4.1c",
+              "title": "Dahl 弹塑性铜芯电缆卷轴绕盘与塑性定型",
+              "subtitle": "Dahl Elasto-Plastic Copper Cable Spool Winding",
+              "summary": "金属铜芯线绕圆柱卷轴连续弯折，突破曲率屈服阈值后发生真实 Dahl 滞回塑性定型，松开夹爪仍维持螺旋卷形。",
+              "equation": "κ_yield = 6.5 m⁻¹, plastic_rate = 0.035",
+              "metrics": [
+                "Dahl 弹塑性滞回",
+                "卷轴法兰零穿模",
+                "退爪保持卷形"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41c_copper_cable_spool_wrap.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.44,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41c_copper_spool.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41c_copper_cable_spool_wrap.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41c_copper_cable_spool_wrap.mp4"
+            },
+            {
+              "id": "D41d_hemp_vs_silicone",
+              "code": "4.1d",
+              "title": "粗糙剑麻绳高摩擦盘绕 vs 柔顺硅胶软管低摩擦对照",
+              "subtitle": "High-Friction Hemp/Sisal Rope vs Low-Friction Silicone Hose",
+              "summary": "高摩擦剑麻绳盘绕成紧实稳定绳圈；低摩擦弹性硅胶管在落台释放后自然舒展滑开。",
+              "equation": "μ_hemp = 0.92 vs μ_silicone = 0.25",
+              "metrics": [
+                "库仑摩擦分区对比",
+                "1K 剑麻/硅胶纹理",
+                "C++17 XPBD"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41d_hemp_vs_silicone_coiling.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.29,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41d_hemp_vs_silicone.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41d_hemp_vs_silicone_coiling.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41d_hemp_vs_silicone_coiling.mp4"
+            },
+            {
+              "id": "D41e_spring_cord",
+              "code": "4.1e",
+              "title": "本征螺旋曲率弹簧电话线拉伸与零振荡回弹",
+              "subtitle": "Intrinsic Helical Rest-Curvature Coiled Spring Cord",
+              "summary": "在杆单元内直接引入非零本征螺旋自然曲率/扭率，拉伸展直后松手沿精确阻尼曲线迅速卷回螺旋初态。",
+              "equation": "E_bend = ½ ∫ EI (κ − κ₀_helix)² ds",
+              "metrics": [
+                "本征螺旋曲率 κ₀",
+                "零高频振荡",
+                "大变形回弹"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41e_coiled_spring_cord_recoil.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.3,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41e_spring_cord.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41e_coiled_spring_cord_recoil.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41e_coiled_spring_cord_recoil.mp4"
+            },
+            {
+              "id": "D41f_wire_vs_hose",
+              "code": "4.1f",
+              "title": "退火裸铜丝塑性折角定型 vs 橡胶管弹性回直对照",
+              "subtitle": "Annealed Bare Copper Wire Plastic Kinking vs Rubber Hose",
+              "summary": "同样折弯动作下，退火裸铜丝留下清晰锐利塑性折角，同尺寸橡胶管瞬间恢复笔直。",
+              "equation": "M_y,Cu ≪ M_y,rubber",
+              "metrics": [
+                "锐角塑性定型",
+                "裸铜金属 PBR",
+                "弹性完全恢复"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41f_annealed_wire_vs_rubber_hose.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.34,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41f_wire_vs_hose.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41f_annealed_wire_vs_rubber_hose.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41f_annealed_wire_vs_rubber_hose.mp4"
+            },
+            {
+              "id": "D41g_flat_shoelace",
+              "code": "4.1g",
+              "title": "各向异性矩形截面扁编织鞋带与排线弯扭变形对照",
+              "subtitle": "Anisotropic Rectangular Cross-Section Shoelace & Data Ribbon",
+              "summary": "引入主轴不等抗弯刚度（EI₁ ≠ EI₂）与 Darboux/Bishop 材料架跟踪，精准表现扁鞋带和扁排线“面外易弯、面内难弯”的各向异性特征。",
+              "equation": "M = EI₁ κ₁ d₁ + EI₂ κ₂ d₂ + GJ τ d₃",
+              "metrics": [
+                "EI₁ ≠ EI₂ 各向异性",
+                "矩形扁带蒙皮",
+                "编织鞋带纹理"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.1_1d_rods_cables/D41g_flat_shoelace_ribbon_aniso.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.3,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D41g_flat_shoelace.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41g_flat_shoelace_ribbon_aniso.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D41g_flat_shoelace_ribbon_aniso.mp4"
+            },
+            {
+              "id": "F03_braided_cable_v5",
+              "code": "4.1h",
+              "title": "2.5 mm² 编织护套电缆卷轴绕线（v5 影棚特写）",
+              "subtitle": "Braided Sleeve Cable Spool Wrapping Studio Close-Up",
+              "summary": "工业编织网纹电缆配合同轴端子护套包络绕盘实拍特写，展示光滑零穿模接触。",
+              "equation": "Coaxial Boot + Flange Capsule",
+              "metrics": [
+                "2K 影棚特写",
+                "同轴护套包络",
+                "零黏手释放"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat01_cables_and_rods/01_braided_lug_harness_25mm2.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.55,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_F03_braided_cable_v5.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v5_F03_braided_cable_spool_wrap.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v5_F03_braided_cable_spool_wrap.mp4"
+            }
+          ]
+        },
+        {
+          "id": "4.2_2d_textiles_garments",
+          "code": "4.2",
+          "name": "2D 织物与衣物",
+          "en_name": "2D Textiles, Curtains, Towels & 3D Garments",
+          "equation": "Soft Bias-Shear (α = 45/h²) · Thin-Airfoil Lift · Asymmetric Pad",
+          "summary": "软化斜向剪切防对角桁架锁死，耦合薄翼气动升力与 Kármán 涡街飘舞，配合 5.5 mm 非对称摩擦指垫实现 T 恤/毛巾 0.000 mm 零黏手折叠。",
+          "roadmap": false,
+          "demo_count": 4,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D42a_curtain_wind.jpg",
+          "demos": [
+            {
+              "id": "D42a_curtain_wind",
+              "code": "4.2a",
+              "title": "统一湍流风场亚麻窗帘空气动力学飘舞",
+              "subtitle": "Sheer Linen Curtain Aerodynamic Flutter under Turbulent Wind",
+              "summary": "薄翼线性升力 C_L v_n |v| + Kármán 涡街微扰驱动细密纱帘在挂环杆上优雅翻飞，褶皱波长自然柔和无僵硬三角折痕。",
+              "equation": "f_aero = ½ ρ_a (C_d v_n² + C_L v_n |v|) n",
+              "metrics": [
+                "软化斜向剪切",
+                "薄翼气动升力",
+                "半透纱帘 PBR"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.2_2d_textiles_garments/D42a_curtain_aerodynamic_wind.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.64,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D42a_curtain_wind.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D42a_curtain_aerodynamic_wind.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D42a_curtain_aerodynamic_wind.mp4"
+            },
+            {
+              "id": "D42b_silk_linen_denim",
+              "code": "4.2b",
+              "title": "丝绸 / 亚麻 / 牛仔布三织物弯剪刚度垂坠对照",
+              "subtitle": "Silk vs Linen vs Raw Indigo Denim Bending & Shear Contrast",
+              "summary": "同尺寸三块布料由真实面密度 GSM 与抗弯刚度 D 驱动：丝绸细密流垂、亚麻中挺优雅、粗犷牛仔布呈大半径硬挺折褶。",
+              "equation": "D = E t³ / [12 (1 − ν²)]",
+              "metrics": [
+                "GSM: 85 / 210 / 420",
+                "26× 弯刚度跨度",
+                "1K 织物法线"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.2_2d_textiles_garments/D42b_fabric_silk_linen_denim.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.5,
+              "size_mb": 0.3,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D42b_silk_linen_denim.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D42b_fabric_silk_linen_denim.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D42b_fabric_silk_linen_denim.mp4"
+            },
+            {
+              "id": "D42c_tshirt_fold",
+              "code": "4.2c",
+              "title": "立体纯棉 T 恤零黏手双臂折叠",
+              "subtitle": "3D Sewn Cotton T-Shirt Dual-Arm Zero-Stick Folding",
+              "summary": "立体缝合多裁片纯棉 T 恤经双机械爪协同折叠袖身与衣摆，多层织物严格自碰撞零穿插，松爪瞬间 0.000 mm 零黏手。",
+              "equation": "Side-Consistent VT Self-Collision",
+              "metrics": [
+                "立体缝合裁片",
+                "多层零自穿插",
+                "0.000 mm 释放"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.2_2d_textiles_garments/D42c_cotton_tshirt_3d_fold.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.62,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D42c_tshirt_fold.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D42c_cotton_tshirt_3d_fold.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D42c_cotton_tshirt_3d_fold.mp4"
+            },
+            {
+              "id": "F04_linen_towel",
+              "code": "4.2d",
+              "title": "厚绒亚麻编织毛巾褶皱聚拢与平整释放",
+              "subtitle": "Woven Linen Towel Gathering & Zero-Stick Release",
+              "summary": "高分辨率 1K 格纹编织亚麻毛巾在双爪推进聚拢下产生厚实贴合波浪褶皱，松手零回弹黏附。",
+              "equation": "Weft-then-Warp Zero-Compliance Pass",
+              "metrics": [
+                "1K 格纹织物 PBR",
+                "厚实褶皱半径",
+                "零黏手释放"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/tree/deformable/2d_cloth_textiles/tshirt_and_terry_towel.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.5,
+              "size_mb": 0.65,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_F04_linen_towel.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v5_F04_woven_linen_towel_gather.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v5_F04_woven_linen_towel_gather.mp4"
+            }
+          ]
+        },
+        {
+          "id": "4.3_2d_packaging_shells",
+          "code": "4.3",
+          "name": "2D 包装袋与气密薄壳容器",
+          "en_name": "Soft Film vs Stiff Foil Crease, Cohesive Tear & Pneumatic Shells",
+          "equation": "B ∝ E t³ · Cohesive Seam Fracture · P V = n R T",
+          "summary": "显式建模表壳厚度与折痕塑性（软 LDPE 塌垂 vs 硬铝箔硬折棱）、热封预置弱缝渐进内聚撕裂泄料，以及散度定理等温理想气体气压枕。",
+          "roadmap": false,
+          "demo_count": 4,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D43a_soft_vs_stiff.jpg",
+          "demos": [
+            {
+              "id": "D43a_soft_vs_stiff",
+              "code": "4.3a",
+              "title": "软质 PE 袋塌瘪垂皱 vs 硬质铝箔袋弹塑性折痕对照",
+              "subtitle": "Soft LDPE Film Pouch vs Stiff Elastoplastic Foil Laminate",
+              "summary": "同尺寸包装袋受相同抓取挤压：低刚度 LDPE 软袋瞬间塌瘪贴合；高刚度复合铝箔袋挺括支撑并在折弯处保留锐利金属折棱。",
+              "equation": "θ_rest ← θ_rest + α_p (θ − θ_y)",
+              "metrics": [
+                "35× 抗弯刚度比",
+                "铝箔塑性硬折棱",
+                "金属叠层 PBR"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.3_2d_packaging_shells/D43a_pouch_soft_vs_stiff_shell.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.62,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D43a_soft_vs_stiff.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D43a_pouch_soft_vs_stiff_shell.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D43a_pouch_soft_vs_stiff_shell.mp4"
+            },
+            {
+              "id": "D43b_foil_tear",
+              "code": "4.3b",
+              "title": "铝箔包装袋预置易撕口内聚级联撕裂与颗粒倾出",
+              "subtitle": "Foil Snack Pouch Cohesive Seam Tear & Granule Spill",
+              "summary": "双爪夹持撕口两侧拉张，热封弱缝粘结键在应力集中处逐键级联断裂撕开，内置颗粒从撕裂开口真实倾泻落台。",
+              "equation": "σ_seam ≥ σ_c → Progressive Bond Break",
+              "metrics": [
+                "内聚弱缝级联断裂",
+                "颗粒-薄壳耦合",
+                "0 穿壁泄漏"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.3_2d_packaging_shells/D43b_foil_pouch_cohesive_tear.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.71,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D43b_foil_tear.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D43b_foil_pouch_cohesive_tear.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D43b_foil_pouch_cohesive_tear.mp4"
+            },
+            {
+              "id": "D43c_pneumatic_pillow",
+              "code": "4.3c",
+              "title": "充氮气密缓冲枕 PV = nRT 等温受压鼓胀与排气",
+              "subtitle": "Nitrogen Pneumatic Cushion Ideal-Gas Compression & Deflation",
+              "summary": "基于三维散度定理实时积分闭合腔体体积 V，按 P V = n R T 施加均匀内压，下压时四周真实鼓胀回弹，开阀排气后缓慢瘪平。",
+              "equation": "V = ⅙ Σ (x₀ × x₁)·x₂,  P = P₀ (V₀ / V)",
+              "metrics": [
+                "散度定理体积积分",
+                "等温 PV = nRT",
+                "真实鼓胀回弹"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.3_2d_packaging_shells/D43c_pneumatic_pillow_deflate.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.78,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D43c_pneumatic_pillow.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D43c_pneumatic_pillow_deflate.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D43c_pneumatic_pillow_deflate.mp4"
+            },
+            {
+              "id": "F01_foil_tear_v5",
+              "code": "4.3d",
+              "title": "复合铝箔包装袋级联撕裂（v5 电影级特写）",
+              "subtitle": "Foil Laminate Tear Cascade Cinematic Close-Up",
+              "summary": "近景特写展示铝箔表面高光拉丝质感、拉扯撕口渐进撕裂细节与颗粒撒落动态。",
+              "equation": "Cohesive-Zone Edge Fracture",
+              "metrics": [
+                "电影级近景特写",
+                "拉丝铝箔 PBR",
+                "逐键撕裂"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/04_deformables/4.3_2d_packaging_shells/D43b_foil_pouch_cohesive_tear.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.71,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_F01_foil_tear_v5.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v5_F01_foil_pouch_tear_cascade.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v5_F01_foil_pouch_tear_cascade.mp4"
+            }
+          ]
+        },
+        {
+          "id": "4.4_3d_volumetric_soft_solids",
+          "code": "4.4",
+          "name": "3D 体积柔性体",
+          "en_name": "3D Volumetric Soft Solids (Sponge, Dough & Meat)",
+          "equation": "Stable Neo-Hookean + von-Mises Return-Mapping Plasticity",
+          "summary": "自研 C++17 四面体隐式 XPBD 求解器，同一框架精准区分超弹性高回弹海绵、不可逆塑性面团凹坑与黏弹性生物肌肉组织。",
+          "roadmap": false,
+          "demo_count": 2,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D44a_sponge_dough_steak.jpg",
+          "demos": [
+            {
+              "id": "D44a_sponge_dough_steak",
+              "code": "4.4a",
+              "title": "Neo-Hookean + von-Mises 三对照：超弹海绵 / 塑形面团 / 生鲜牛排",
+              "subtitle": "Hyperelastic Sponge vs Viscoplastic Dough vs Anisotropic Steak",
+              "summary": "三块 3D 四面体软体受同等圆头压头深压后抬起：开孔海绵几乎 100% 瞬间弹回、面团留下清晰永久压痕、生鲜牛排呈阻尼黏弹性缓回。",
+              "equation": "Ψ = ½μ(I_C − 3) − μ(J − 1) + ½λ(J − 1)²",
+              "metrics": [
+                "Neo-Hookean 超弹",
+                "von-Mises 塑性留坑",
+                "3D 四面体 XPBD"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.4_3d_volumetric_soft_solids/D44a_volumetric_sponge_dough_steak.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.5,
+              "size_mb": 0.5,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_D44a_sponge_dough_steak.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D44a_volumetric_sponge_dough_steak.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D44a_volumetric_sponge_dough_steak.mp4"
+            },
+            {
+              "id": "Cat03_eva_foam",
+              "code": "4.4b",
+              "title": "60° EVA / EPE 三维工业缓冲泡棉四面体压测",
+              "subtitle": "60-Shore Industrial EVA/EPE Volumetric Foam Blocks",
+              "summary": "工业 60 度 EVA/EPE 包装缓冲泡棉受机械手抓捏压缩与弹性复位全过程验证。",
+              "equation": "J = det(F) > 0",
+              "metrics": [
+                "60° Shore EVA",
+                "体积守恒四面体",
+                "工业级抓压"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat03_volumetric_soft_foams/12_eva_epe_foam_blocks.usd",
+              "resolution": "1344x486",
+              "duration_s": 7.87,
+              "size_mb": 0.36,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_Cat03_eva_foam.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/12_eva_epe_foam_blocks.mp4",
+              "fallback_video_url": "./videos/factory_procurement/12_eva_epe_foam_blocks.mp4"
+            }
+          ]
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_04_deformables.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D41b_kernmantle_rope_knot.mp4",
+      "demo_count": 18,
+      "subcategory_count": 4,
+      "active_subcategory_count": 4
+    },
+    {
+      "id": "05_fine_grained_rigids",
+      "code": "05",
+      "name": "细粒度刚体",
+      "en_name": "Fine-Grained Rigids",
+      "accent": "#60a5fa",
+      "accent_glow": "rgba(96, 165, 250, 0.34)",
+      "equation": "ISO M20 Self-Lock · F = ∇(m·B) · Griffith Voronoi Shatter",
+      "tagline": "覆盖工业非凸精密件、ISO 螺纹与渐开线齿轮、不倒翁/0.8mm 卡片/高瓶、N52 磁铁/涡流悬浮/湿冰坡、6 层折射烧杯套叠与 37 片瓷杯碎裂",
+      "subcategories": [
+        {
+          "id": "5.1_non_convex_precision_mating",
+          "code": "5.1",
+          "name": "非凸精密嵌合刚体",
+          "en_name": "Non-Convex Precision Industrial Parts",
+          "equation": "1:1 Multi-Primitive Concave Collision Envelopes (0.2–2.0 mm)",
+          "summary": "工业现场标准件 1:1 非凸复合碰撞壳建模，杜绝凸包近似导致的插拔卡死与视觉穿模。",
+          "roadmap": false,
+          "demo_count": 6,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_alum_4040.jpg",
+          "demos": [
+            {
+              "id": "R51_alum_4040",
+              "code": "5.1a",
+              "title": "20 cm 4040 T 槽工业铝型材精密抓放",
+              "subtitle": "4040 T-Slot Extruded Aluminum Profile",
+              "summary": "四面 T 槽非凸精密截面铝型材，精准金属惯量与 1:1 多原语碰撞壳装配演示。",
+              "equation": "Compound Concave Primitives",
+              "metrics": [
+                "4040 T 槽截面",
+                "1:1 非凸碰撞",
+                "工业氧化铝"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/06_alum_4040_profile_20cm.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.6,
+              "size_mb": 0.39,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_alum_4040.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/06_alum_4040_profile_20cm.mp4",
+              "fallback_video_url": "./videos/factory_procurement/06_alum_4040_profile_20cm.mp4"
+            },
+            {
+              "id": "R51_barbed_tee",
+              "code": "5.1b",
+              "title": "83.3 mm 宝塔三通接头与 16 宫格料盒分拣",
+              "subtitle": "Barbed Tee Fitting & 16-Grid Industrial Bin",
+              "summary": "多台阶倒刺非凸管件在 16 宫格精密料盒内的防勾挂抓放与入格落位。",
+              "equation": "Stepped Flange Clearance",
+              "metrics": [
+                "多台阶宝塔倒刺",
+                "16 宫格料盒",
+                "零穿壁入格"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/10_barbed_tee_fitting.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.6,
+              "size_mb": 0.43,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_barbed_tee.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/10_barbed_tee_fitting_16grid.mp4",
+              "fallback_video_url": "./videos/factory_procurement/10_barbed_tee_fitting_16grid.mp4"
+            },
+            {
+              "id": "R51_power_socket",
+              "code": "5.1c",
+              "title": "86 型国标三孔插座面板精密装配",
+              "subtitle": "Type-86 Wall Power Socket Panel",
+              "summary": "带凹陷插孔与薄边卡框的 86 型插座面板精准抓取放置验证。",
+              "equation": "Sub-mm Mating Envelope",
+              "metrics": [
+                "86 型国标尺寸",
+                "凹腔插孔几何",
+                "精配防穿模"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/11_power_socket_panel_86.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.7,
+              "size_mb": 0.34,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_power_socket.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/11_power_socket_panel_86.mp4",
+              "fallback_video_url": "./videos/factory_procurement/11_power_socket_panel_86.mp4"
+            },
+            {
+              "id": "R51_nylon_handle",
+              "code": "5.1d",
+              "title": "200 mm PA66 工业拱形拉手",
+              "subtitle": "200 mm PA66 Nylon Industrial Handle",
+              "summary": "中空拱桥型非凸工业拉手，支持穿拱抓握与无干扰释放。",
+              "equation": "Multi-Segment Arch Hull",
+              "metrics": [
+                "PA66 尼龙材质",
+                "中空拱桥碰撞",
+                "防勾挂夹持"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/08_nylon_handle_180mm.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.6,
+              "size_mb": 0.35,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_nylon_handle.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/08_nylon_handle_180mm.mp4",
+              "fallback_video_url": "./videos/factory_procurement/08_nylon_handle_180mm.mp4"
+            },
+            {
+              "id": "R51_conduit_elbow",
+              "code": "5.1e",
+              "title": "AD10 90° 工业波纹管弯头",
+              "subtitle": "AD10 90-Degree Corrugated Conduit Elbow",
+              "summary": "L 形非凸 90° 弯头管件的精确质心与非对称抓姿稳定操控。",
+              "equation": "L-Shape Compound Inertia",
+              "metrics": [
+                "L 形非凸管件",
+                "真实偏心质心",
+                "稳定抓放"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/09_conduit_elbow_ad10.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.6,
+              "size_mb": 0.35,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_conduit_elbow.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/09_conduit_elbow_ad10.mp4",
+              "fallback_video_url": "./videos/factory_procurement/09_conduit_elbow_ad10.mp4"
+            },
+            {
+              "id": "R51_pvc_plate",
+              "code": "5.1f",
+              "title": "10×20 cm 白色 PVC 工业薄板",
+              "subtitle": "10×20 cm Rigid White PVC Plate",
+              "summary": "扁平薄板边缘抓取与平整贴桌放下，无桌面穿透与翻转弹跳。",
+              "equation": "Flat-Surface Contact Stability",
+              "metrics": [
+                "薄板边缘抓持",
+                "平整落桌",
+                "0 桌面穿透"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/cat04_precision_rigids_and_bins/07_pvc_plate_10x20cm.usd",
+              "resolution": "1344x486",
+              "duration_s": 6.77,
+              "size_mb": 0.38,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R51_pvc_plate.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/07_pvc_plate_10x20cm.mp4",
+              "fallback_video_url": "./videos/factory_procurement/07_pvc_plate_10x20cm.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5.2_threaded_and_geared",
+          "code": "5.2",
+          "name": "螺旋曲面与齿廓啮合刚体",
+          "en_name": "ISO M20 Helical Threads & Involute Gear Train",
+          "equation": "z = (p / 2π) θ · tan ψ < μ_s (Self-Locking) · ω₂/ω₁ = −z₁/z₂",
+          "summary": "真实 ISO 68-1 M20×2.5 螺旋牙接触预紧自锁，叠加 16T:24T:32T 精确渐开线直齿轮三联啮合传动。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R52_bolt_gears.jpg",
+          "demos": [
+            {
+              "id": "R52_bolt_gears",
+              "code": "5.2",
+              "title": "ISO M20×2.5 自锁螺栓螺母 (预紧 7945 N) + 16T:24T:32T 渐开线齿轮组",
+              "subtitle": "ISO M20 Self-Locking Bolt & 16T:24T:32T Involute Gear Train",
+              "summary": "左台六角螺母沿真螺旋牙高速旋合到底建立 7945 N 轴向预紧力并满足自锁判据；右台三联渐开线齿轮实现 −0.6667 / +0.5000 零齿廓干涉精确传动。",
+              "equation": "T = F_p (d₂/2) tan(ψ + ρ')",
+              "metrics": [
+                "预紧力 7945 N",
+                "齿比 -2/3 & +1/2",
+                "真渐开线齿廓"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/05_fine_grained_rigids/5.2_threaded_and_geared/R52_threaded_bolt_and_involute_gears.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.38,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R52_bolt_gears.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R52_threaded_bolt_and_involute_gears.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/R52_threaded_bolt_and_involute_gears.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5.3_anisotropic_inertia_unstable",
+          "code": "5.3",
+          "name": "偏心质心与极端纵横比刚体",
+          "en_name": "Eccentric COM Roly-Poly, 0.8mm Card & Slender Bottle",
+          "equation": "Lagrangian Roll-Righting · ZMP Tipping Criterion (h_push > μ b)",
+          "summary": "分部件精确积分偏心惯量张量，同台展现黄铜配重不倒翁自回正、0.8 mm 超薄智能卡桌沿悬挑夹取与瘦高瓶低推滑移 vs 高推倾倒。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R53_rolypoly_card_bottle.jpg",
+          "demos": [
+            {
+              "id": "R53_rolypoly_card_bottle",
+              "code": "5.3",
+              "title": "黄铜不倒翁回正 + 0.8 mm 智能卡悬挑滑取 + 瘦高瓶 ZMP 倾倒对照",
+              "subtitle": "Eccentric Roly-Poly, 0.8 mm Thin Card Slide & Slender Bottle Tipping",
+              "summary": "红漆黄铜不倒翁从 60.9° 摆动衰减至 0.04° 稳立；0.8 mm 卡片先滑至桌沿悬挑再用夹爪零穿模夹起；同瓶低推平移、高推跨过 ZMP 临界点倾倒。",
+              "equation": "h_crit = r_base / μ_table",
+              "metrics": [
+                "60.9° → 0.04° 回正",
+                "0.8 mm 超薄卡片",
+                "ZMP 滑移 vs 倾倒"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/05_fine_grained_rigids/5.3_anisotropic_inertia_unstable/R53_eccentric_rolypoly_and_thin_card_slide.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.3,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R53_rolypoly_card_bottle.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R53_eccentric_rolypoly_and_thin_card_slide.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/R53_eccentric_rolypoly_and_thin_card_slide.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5.4_tribology_and_field_rigids",
+          "code": "5.4",
+          "name": "特殊界面摩擦与外场力刚体",
+          "en_name": "N52 Magnets, Copper Eddy Levitation & Stribeck Wet Ice",
+          "equation": "F = ∇(m · B)  ·  F_eddy = −c_Cu v_z  ·  Stribeck μ(v)",
+          "summary": "集结 3D 偶极磁吸力（20.06 N 零穿模吸合）、紫铜板涡流阻尼稳定磁悬浮，以及 16° 斜坡硅胶 / PTFE / 湿冰三跑道极限摩擦对比。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R54_magnets_ice_tribology.jpg",
+          "demos": [
+            {
+              "id": "R54_magnets_ice_tribology",
+              "code": "5.4",
+              "title": "N52 磁偶极吸合 (20.06 N) + 紫铜涡流磁悬浮 + 硅胶/PTFE/湿冰三跑道",
+              "subtitle": "N52 Dipole Snap, Copper Eddy-Current Levitation & 3-Lane Ramp",
+              "summary": "红蓝 N52 磁铁随 1/r⁴ 梯度吸力加速吸合；环形磁铁在紫铜板涡流阻尼下稳悬 17.6 mm；同角度斜坡硅胶锁死、PTFE 匀速滑、湿冰水膜高速冲出。",
+              "equation": "B(r) = (μ₀/4π)[3(m·r̂)r̂ − m]/r³",
+              "metrics": [
+                "20.06 N 偶极吸力",
+                "17.6 mm 涡流悬浮",
+                "硅胶/PTFE/湿冰对照"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/05_fine_grained_rigids/5.4_tribology_and_field_rigids/R54_neodymium_magnets_and_wet_ice_tribology.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.24,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R54_magnets_ice_tribology.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R54_neodymium_magnets_and_wet_ice_tribology.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/R54_neodymium_magnets_and_wet_ice_tribology.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5.5_optical_thin_walled_containers",
+          "code": "5.5",
+          "name": "光学透明与薄壁空腔容器",
+          "en_name": "Borosilicate 3.3 Thin-Walled Optical Glassware Nesting",
+          "equation": "OmniGlass IOR = 1.517 · 6-Layer Refraction · 2.2 mm Wall",
+          "summary": "2.2 mm 真实薄壁硼硅 3.3 刻度烧杯空腔操作，12 跳高弹射 RTX 光追无死黑呈现 6 层叠加玻璃折射与精密同心软着陆套叠。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R55_glassware_nesting.jpg",
+          "demos": [
+            {
+              "id": "R55_glassware_nesting",
+              "code": "5.5",
+              "title": "2.2 mm 硼硅 3.3 烧杯腔内取砝码 + 三联同心软着陆套叠 (6 层折射)",
+              "subtitle": "Borosilicate Glassware Weight Extraction & Triple Concentric Nesting",
+              "summary": "从深杯空腔中零碰壁取出 100 g 黄铜砝码，再将大中小三只刻度烧杯以 27.7 mm/s 软着陆逐级套叠（最小杯缘净空 8.8 mm），呈现通透 6 层玻璃折射。",
+              "equation": "Borosilicate 3.3 · n_d = 1.517",
+              "metrics": [
+                "6 层通透折射",
+                "最小间隙 8.8 mm",
+                "27.7 mm/s 软着陆"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/05_fine_grained_rigids/5.5_optical_thin_walled_containers/R55_optical_glassware_precision_nesting.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.39,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R55_glassware_nesting.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R55_optical_glassware_precision_nesting.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/R55_optical_glassware_precision_nesting.mp4"
+            }
+          ]
+        },
+        {
+          "id": "5.6_brittle_impact_breakable",
+          "code": "5.6",
+          "name": "脆性过载可碎刚体",
+          "en_name": "Brittle Griffith Impact & Half-Plane Voronoi Shatter",
+          "equation": "σ_impact ≥ σ_Griffith = √(2 E γ_s / π a)",
+          "summary": "基于 Griffith 脆性断裂判据与半平面裁剪曲壳 Voronoi 算法，实现低落安全弹跳 vs 高落瞬间崩解为 37 片釉面外壁 + 哑光素坯断口双材质碎片。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R56_ceramic_shatter.jpg",
+          "demos": [
+            {
+              "id": "R56_ceramic_shatter",
+              "code": "5.6",
+              "title": "釉面象牙瓷杯 8 cm 安全弹跳 vs 26.5 cm 过载碎裂 (37 片双材质断口)",
+              "subtitle": "Porcelain Mug Intact Low Bounce (43.5 MPa) vs Shatter (68.3 MPa)",
+              "summary": "左杯 8 cm 跌落峰值应力 43.5 MPa 低于临界值完好弹稳；右杯 26.5 cm 跌落达 68.3 MPa 触发 Griffith 断裂，崩裂出 37 片真实曲面釉面/素坯双材质瓷片散落满台。",
+              "equation": "σ_c = 55 MPa · Half-Plane Voronoi Clip",
+              "metrics": [
+                "43.5 vs 68.3 MPa",
+                "37 片双材质瓷片",
+                "0 穿地平躺静止"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/05_fine_grained_rigids/5.6_brittle_impact_breakable/R56_brittle_ceramic_mug_and_glass_fracture.usd",
+              "resolution": "1280x720",
+              "duration_s": 5.0,
+              "size_mb": 0.08,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_R56_ceramic_shatter.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R56_brittle_ceramic_mug_and_glass_fracture.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/R56_brittle_ceramic_mug_and_glass_fracture.mp4"
+            }
+          ]
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_05_fine_grained_rigids.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/R56_brittle_ceramic_mug_and_glass_fracture.mp4",
+      "demo_count": 11,
+      "subcategory_count": 6,
+      "active_subcategory_count": 6
+    },
+    {
+      "id": "06_articulated_mechanisms",
+      "code": "06",
+      "name": "细粒度铰链与机构物体",
+      "en_name": "Articulated Mechanisms",
+      "accent": "#34d399",
+      "accent_glow": "rgba(52, 211, 153, 0.32)",
+      "equation": "τ_joint = −c q̇ − τ_c sgn(q̇) − k_d sin(N q)",
+      "tagline": "真实接触驱动的多自由度旋转副、阻尼滑轨与档位旋钮机构（6.2–6.6 伸缩/螺旋/棘轮/闭链/活页持续扩展中）",
+      "subcategories": [
+        {
+          "id": "6.1_1dof_revolute",
+          "code": "6.1",
+          "name": "单自由度旋转副与阻尼橱柜抽屉",
+          "en_name": "1-DOF Revolute Knobs, Hinged Doors & Slide Drawers",
+          "equation": "Dry Friction + Viscous Damping + Periodic Detent Potential",
+          "summary": "严禁运动学绑定作弊，纯物理接触驱动黄铜旋钮过档转动、滚珠滑轨抽屉拉出及阻尼橱柜门开合。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_RIG01_kitchen_mechanisms.jpg",
+          "demos": [
+            {
+              "id": "RIG01_kitchen_mechanisms",
+              "code": "6.1",
+              "title": "真实接触三联铰链机构：黄铜旋钮 + 钢轨抽屉 + 阻尼橱柜门",
+              "subtitle": "Pure-Contact Brass Knob, Ball-Bearing Drawer & Damped Cabinet Door",
+              "summary": "纯接触力学操作旋转副旋钮、平动导轨抽屉与铰链门板，展现真实的限位止挡、阻尼缓冲与力反馈。",
+              "equation": "M(q) q̈ + C(q,q̇) = τ_contact − c q̇",
+              "metrics": [
+                "纯接触无绑定",
+                "旋转+平动双副",
+                "阻尼限位止挡"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/tree/rigids_and_articulated/kitchen_articulated_mechanisms.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.6,
+              "size_mb": 0.66,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_RIG01_kitchen_mechanisms.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/rig01_articulated_knob_cabinet_drawer.mp4",
+              "fallback_video_url": "./videos/factory_procurement/rig01_articulated_knob_cabinet_drawer.mp4"
+            }
+          ]
+        },
+        {
+          "id": "6.2_to_6.6_roadmap",
+          "code": "6.2–6.6",
+          "name": "高阶机构规划槽位（滑轨 / 螺旋 / 棘轮 / 闭链 / 活页）",
+          "en_name": "Telescopic, Helical, Ratchet, Closed-Loop & Living Hinges",
+          "equation": "z = (p/2π)θ · Non-Smooth Ratchet · Closed-Loop Constraints",
+          "summary": "已列入 OpenSimForge Proposal 分类树的 5 个高阶机构子类（多级伸缩滑轨、混水龙头螺旋副、顺序解锁门把手、四连杆剪叉闭链、柔顺活页翻盖），待按 v6/v7 标准构建。",
+          "roadmap": true,
+          "demo_count": 0,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_06_articulated_mechanisms.jpg",
+          "demos": []
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_06_articulated_mechanisms.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/rig01_articulated_knob_cabinet_drawer.mp4",
+      "demo_count": 1,
+      "subcategory_count": 2,
+      "active_subcategory_count": 1
+    },
+    {
+      "id": "07_splittable_fracturable",
+      "code": "07",
+      "name": "拓扑可变与可分割体",
+      "en_name": "Splittable & Fracturable Matter",
+      "accent": "#f472b6",
+      "accent_glow": "rgba(244, 114, 182, 0.32)",
+      "equation": "G_c = −∂Π / ∂A_crack · Cohesive-Zone & Remeshing Cut",
+      "tagline": "覆盖均质脆切、肠衣-软核复合切、内聚弱缝渐进撕裂与异质剥皮（7.3 内聚撕裂已有跨类实拍，7.1/7.2/7.4 规划待拓荒）",
+      "subcategories": [
+        {
+          "id": "7.3_cohesive_seam_tearable",
+          "code": "7.3",
+          "name": "预置弱缝渐进可撕裂薄壳（跨类先行实拍）",
+          "en_name": "Cohesive-Zone Progressive Seam Tearing",
+          "equation": "Cohesive Bond Traction-Separation Law (σ_max, δ_f)",
+          "summary": "热封包装弱缝沿裂尖应力集中逐键渐进撕裂分离，支持实时拓扑重连与内容物释放。",
+          "roadmap": false,
+          "demo_count": 1,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_S73_foil_seam_tear.jpg",
+          "demos": [
+            {
+              "id": "S73_foil_seam_tear",
+              "code": "7.3",
+              "title": "铝箔零食袋热封弱缝逐键内聚撕裂（跨类标杆）",
+              "subtitle": "Cohesive-Zone Foil Seam Progressive Tear Cascade",
+              "summary": "通过 C++17 内聚粘结键能量释放阈值驱动渐进拉链式撕口扩展，并无缝联动内部颗粒倾出。",
+              "equation": "∫₀^{δ_f} T(δ) dδ = G_c",
+              "metrics": [
+                "渐进内聚断裂",
+                "实时拓扑分离",
+                "跨类衔接 4.3"
+              ],
+              "tier": "v6",
+              "usd": "assets_hub/04_deformables/4.3_2d_packaging_shells/D43b_foil_pouch_cohesive_tear.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.0,
+              "size_mb": 0.71,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_S73_foil_seam_tear.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D43b_foil_pouch_cohesive_tear.mp4",
+              "fallback_video_url": "./videos/deformables_v5/v6_D43b_foil_pouch_cohesive_tear.mp4"
+            }
+          ]
+        },
+        {
+          "id": "7.1_7.2_7.4_roadmap",
+          "code": "7.1 / 7.2 / 7.4",
+          "name": "实时切割与异质剥离规划槽位（切黄瓜 / 切香肠 / 剥橘子）",
+          "en_name": "Crisp Slicing, Cased Slicing & Interfacial Peeling (Upcoming)",
+          "equation": "Real-Time Cut-Face Generation · Bilayer Skin-Core Yield",
+          "summary": "Proposal 下一阶段重点拓荒分支：7.1 均质脆切（黄瓜/豆腐）、7.2 表皮-软核复合切（香肠/番茄）、7.4 异质界面剥离（橘子皮/酸奶盖）。",
+          "roadmap": true,
+          "demo_count": 0,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_07_splittable_fracturable.jpg",
+          "demos": []
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_07_splittable_fracturable.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/deformables_v5/v6_D43b_foil_pouch_cohesive_tear.mp4",
+      "demo_count": 1,
+      "subcategory_count": 2,
+      "active_subcategory_count": 1
+    },
+    {
+      "id": "08_multiphysics_composites",
+      "code": "08",
+      "name": "跨分支多物理场组合体",
+      "en_name": "Cross-Branch Multi-Physics Composites",
+      "accent": "#f59e0b",
+      "accent_glow": "rgba(245, 158, 11, 0.36)",
+      "equation": "Flame → 2D Fourier Pan → VFT Oil(T) → 3D NS Steam + Maillard Steak",
+      "tagline": "多亲本跨物理域全耦合旗舰作品：双环燃气蓝焰 + 碳钢锅导热 + VFT 热油起油纹 + 3D Navier-Stokes 青烟蒸汽 + 1K 动态 PBR 牛排焦化",
+      "subcategories": [
+        {
+          "id": "8.5_open_field_composites",
+          "code": "8.5",
+          "name": "开放场 × 热-流-相变-烹饪四场综合体",
+          "en_name": "Thermal-Fluid-Vapor-Culinary 4-Field Composites",
+          "equation": "∂h/∂t = ∇·[(ρgh³/3μ(T))∇H]  ·  84×84×104 MacCormack 3D NS",
+          "summary": "由 6 大物理域算子实时双向耦合：火加热碳钢锅（冷肉落锅真实降温 −19.6°C）→ 食用油 VFT 变稀 27.1× 摊平起油纹并冒青烟 → 解剖级牛排黏弹性下垂、美拉德焦化与 3D NS 环缝蒸汽翻滚。",
+          "roadmap": false,
+          "demo_count": 3,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_C85_flagship_cooking_v2.jpg",
+          "demos": [
+            {
+              "id": "C85_flagship_cooking_v2",
+              "code": "8.5 ★",
+              "title": "旗舰 v2.0 · 燃气灶碳钢锅热油煎雪花肉眼牛排（8 轮 2K 精修）",
+              "subtitle": "Dual-Ring Flame → Carbon Steel Pan → VFT Oil → 3D NS Steam → 1K PBR Ribeye",
+              "summary": "10.0s 300 帧终极旗舰：双环贴锅蓝焰加热碳钢锅至 214.5°C；VFT 热油黏度降 27.1× 起 Marangoni 油纹、198°C 飘出 3D Navier-Stokes 青烟丝带；解剖级肉眼牛排（眼肉+肋眼盖+脂肪沟）黏弹性垂坠入锅沸腾飞溅 3719 颗油滴，1K 动态 PBR 实时演化酥脆美拉德焦壳与 −180° 煎夹翻面。",
+              "equation": "k_Maillard = A exp(−E_a / R T) · Ma_peak = 28453",
+              "metrics": [
+                "黏度变稀 27.1×",
+                "84×84×104 3D NS",
+                "1K 动态 PBR 焦壳",
+                "10.0s · 300 帧"
+              ],
+              "tier": "flagship",
+              "usd": "assets_hub/08_multiphysics_composites/8.5_open_field_composites/C85_stove_pan_thermal_oil_steak.usd",
+              "resolution": "1280x720",
+              "duration_s": 10.0,
+              "size_mb": 1.28,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_C85_flagship_cooking_v2.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/C85_stove_pan_thermal_oil_steak.mp4",
+              "fallback_video_url": "./videos/granular_rigids_v6/C85_stove_pan_thermal_oil_steak.mp4"
+            },
+            {
+              "id": "C85_kitchen_flagship_v4",
+              "code": "8.5b",
+              "title": "开放厨房全景多物理场联合演练（早期全景旗舰）",
+              "subtitle": "Open Kitchen Multi-Physics Combined Showcase",
+              "summary": "燃气点火、平底锅煎肉、铰链橱柜抽屉、风吹窗帘与多液体倾倒同台演练的早期综合场景里程碑。",
+              "equation": "Coupled Thermal + Wind + Fluid + Articulated",
+              "metrics": [
+                "多场全景联动",
+                "厨房综合环境",
+                "8.4s 完整演练"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/tree/multi_physics_composites/sizzling_stove_pan_meat.usd",
+              "resolution": "1280x720",
+              "duration_s": 8.4,
+              "size_mb": 1.07,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_C85_kitchen_flagship_v4.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/00_flagship_kitchen_multiphysics.mp4",
+              "fallback_video_url": "./videos/factory_procurement/00_flagship_kitchen_multiphysics.mp4"
+            },
+            {
+              "id": "C85_stove_sizzling_v4",
+              "code": "8.5c",
+              "title": "燃气阀旋钮点火 + 蓝焰猛烧 + 厚切和牛滋滋焦化",
+              "subtitle": "Stove Knob Ignition + Blue Flame + Wagyu Sear",
+              "summary": "纯接触旋转档位旋钮激发蓝焰加热平底锅，触发厚切和牛热收缩、表面美拉德变褐与热油弹道微滴飞溅。",
+              "equation": "Knob Detent → Flame → Pan → Meat Sear",
+              "metrics": [
+                "旋钮接触点火",
+                "四场联动原型",
+                "热油飞溅"
+              ],
+              "tier": "v5",
+              "usd": "assets_hub/tree/multi_physics_composites/sizzling_stove_pan_meat.usd",
+              "resolution": "1280x720",
+              "duration_s": 6.4,
+              "size_mb": 0.59,
+              "poster_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/demo_C85_stove_sizzling_v4.jpg",
+              "video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/factory_procurement/comp01_stove_knob_sizzling_meat_pan.mp4",
+              "fallback_video_url": "./videos/factory_procurement/comp01_stove_knob_sizzling_meat_pan.mp4"
+            }
+          ]
+        },
+        {
+          "id": "8.1_to_8.4_roadmap",
+          "code": "8.1–8.4",
+          "name": "跨界强耦合组合体规划槽位（湿海绵 / 水银温度计 / 注射器 / 装水软袋）",
+          "en_name": "Wet Sponge Darcy, Mercury Thermometer, Syringe & Fluid Pouches",
+          "equation": "Darcy Seepage · Δh = β_Hg V₀ ΔT / A_cap · Fluid-Shell FSI",
+          "summary": "Proposal 路径 C 多亲本组合规划：8.1 达西渗流湿海绵、8.2 柱面折射水银温度计、8.3 装水软袋与挤牙膏软管、8.4 注射器抽排液与手摇磨豆机。",
+          "roadmap": true,
+          "demo_count": 0,
+          "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_08_multiphysics_composites.jpg",
+          "demos": []
+        }
+      ],
+      "cover_poster": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/posters/cover_08_multiphysics_composites.jpg",
+      "cover_video_url": "https://cdn.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@v2-fast/videos/granular_rigids_v6/C85_stove_pan_thermal_oil_steak.mp4",
+      "demo_count": 3,
+      "subcategory_count": 2,
+      "active_subcategory_count": 1
+    }
+  ]
+}
