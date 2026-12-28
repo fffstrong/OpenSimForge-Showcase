@@ -95,7 +95,7 @@ function filter() {
 }
 function translate() {
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.title = 'OpenSimForge · ' + tr('title');
+  document.title = 'create anything · ' + tr('title');
   document.querySelectorAll('[data-text]').forEach(el => el.textContent = tr(el.dataset.text));
   document.querySelectorAll('.dismiss').forEach(el => label(el, 'close'));
   text('#language span', lang === 'zh' ? 'EN' : '中文');
