@@ -1,4 +1,9 @@
 {
+  "previousRevisions": {
+    "N9_03_G45_12k_sand_deep_bed_excavation": "2acba4e6f6144e0631",
+    "N9_04_U4_mpm_clay_pinch_rtx": "b53a34a380d6dc2844",
+    "N9_03_G32_dry_vs_wet_sand_cleavage": "2949bf19b8d4cb4f7d"
+  },
   "groups": {
     "coupled": {
       "zh": "跨域交互",

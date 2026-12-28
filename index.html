@@ -9,11 +9,11 @@
   <meta property="og:title" content="create anything · Simulation Gallery">
   <meta property="og:image" content="https://fffstrong.github.io/OpenSimForge-Showcase/posters/featured.jpg">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://gcore.jsdelivr.net" crossorigin>
-  <link rel="preload" href="catalog.json?v=26" as="fetch" crossorigin>
-  <script src="gallery.js?v=27" defer></script>
+  <link rel="preload" href="catalog.json?v=27" as="fetch" crossorigin>
+  <script src="gallery.js?v=28" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -45,7 +45,7 @@
       <video id="preview" muted playsinline loop preload="none" poster="posters/featured.jpg" aria-hidden="true"></video>
       <div class="veil"></div>
       <div class="feature-copy">
-        <div class="label"><span class="dash"></span><span data-text="featured">精选演示</span><span id="position"></span></div>
+        <div class="label"><span class="dash"></span><span data-text="featured">精选演示</span><span id="position"></span><span class="edition"></span></div>
         <h1></h1>
         <div class="meta"><span id="featureGroup"></span><span class="dot"></span><time></time></div>
         <button id="watch"><svg><use href="#play"/></svg><span data-text="watch">播放演示</span></button>
@@ -98,7 +98,7 @@
   </dialog>
   <template id="tile">
     <button class="card">
-      <span class="frame"><img alt="" fetchpriority="low" loading="lazy" decoding="async"><span class="play"><svg><use href="#play"/></svg></span><time></time></span>
+      <span class="frame"><span class="edition"></span><img alt="" fetchpriority="low" loading="lazy" decoding="async"><span class="play"><svg><use href="#play"/></svg></span><time></time></span>
       <span class="caption"><strong></strong><small></small></span>
     </button>
   </template>

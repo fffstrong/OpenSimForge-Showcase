@@ -12,6 +12,7 @@ const labels = {
   copied: ['链接已复制','Link copied'], pause: ['暂停预览','Pause preview'], play: ['播放预览','Play preview'],
   none: ['没有匹配的演示','No matching demos'], error: ['载入失败，点击重试','Load failed. Try again'],
   source: ['播放线路','Video source'], auto: ['自动选源','Auto'], webm: ['兼容播放','WebM'],
+  currentRender: ['新版','New'], previousRender: ['旧版','Previous'],
   fast: ['流畅','Fast'], high: ['原画','Original quality'],
   original: ['原片','Original'], retry: ['重试','Retry'], tap: ['请点播放','Press play'],
   switching: ['正在切换线路…','Switching source…'],
@@ -33,6 +34,15 @@ const duration = d => pad(Math.floor(Math.round(d.seconds) / 60)) + ':' + pad(Ma
 const poster = d => 'posters/' + d.id + '.jpg?v=' + d.rev;
 const video = d => 'videos/newton_v9/' + d.id + '.mp4?v=' + d.rev;
 const text = (target, value) => { $(target).textContent = value; };
+// Tie the old label to the actual files so a replacement cannot inherit it.
+function edition(demo) {
+  return data.previousRevisions?.[demo.id] === demo.rev ? 'previousRender' : 'currentRender';
+}
+function markEdition(el, demo) {
+  const key = edition(demo);
+  el.textContent = tr(key);
+  el.classList.toggle('previous', key === 'previousRender');
+}
 function label(el, key) {
   el.setAttribute('aria-label', tr(key));
   el.title = tr(key);
@@ -279,6 +289,7 @@ function syncPreview() {
 function feature(i) {
   const demo = featured[current = i];
   text('h1', demo[lang]);
+  markEdition($('#hero .edition'), demo);
   text('#featureGroup', data.groups[demo.group][lang]);
   text('#position', pad(i + 1) + ' / ' + pad(featured.length));
   text('.meta time', duration(demo));
@@ -310,7 +321,7 @@ function filter() {
   results = data.demos.filter(d => {
     if (selected !== 'all' && selected !== d.group) return false;
     const group = data.groups[d.group];
-    const index = [d.zh,d.en,d.id.replaceAll('_',' '),group.zh,group.en].join(' ').toLowerCase();
+    const index = [d.zh,d.en,d.id.replaceAll('_',' '),group.zh,group.en,...labels[edition(d)]].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
   hero.hidden = !!term;
@@ -329,6 +340,7 @@ function filter() {
     card.onpointerleave = () => clearTimeout(intentTimer);
     card.onpointerdown = () => anticipate(demo);
     card.onfocus = () => anticipate(demo);
+    markEdition(card.querySelector('.edition'), demo);
     posterObserver.observe(card);
     card.querySelector('strong').textContent = demo[lang];
     card.querySelector('small').textContent = data.groups[demo.group][lang];
@@ -389,7 +401,10 @@ function showFilm(index) {
   clearTimeout(notice);
   playing = (index + playlist.length) % playlist.length;
   const d = playlist[playing];
-  text('#playing', d[lang]);
+  const badge = document.createElement('span');
+  badge.className = 'edition';
+  markEdition(badge, d);
+  $('#playing').replaceChildren(d[lang], badge);
   sequence();
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
   film.style.aspectRatio = d.width + ' / ' + d.height;
@@ -483,7 +498,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=26').then(r => {
+fetch('catalog.json?v=27').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
