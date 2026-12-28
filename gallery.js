@@ -104,6 +104,9 @@ function rankedHosts() {
 }
 function sourceOrder(media) {
   const preference = media === film ? sourcePicker.value : 'fast';
+  if (preference === 'cdn' || preference === 'gcore') {
+    return [{host:preference, compact:false}, {host:'pages', compact:false}];
+  }
   if (preference in sources) return [{host:preference, compact:false}];
   const ranked = rankedHosts();
   const slow = connection?.saveData || connection?.downlink < 5 || !tested || timings.get(ranked[0]) > 300;
@@ -118,7 +121,11 @@ function sourceOrder(media) {
   }
   return queue;
 }
-const sourceURL = (route, d) => route.compact ? streamURL(route.host, d, route.abbreviated) : sources[route.host](d);
+function sourceURL(route, demo) {
+  if (route.compact) return streamURL(route.host, demo, route.abbreviated);
+  const item = route.abbreviated ? {...demo, mediaRevision:demo.mediaRevision.slice(0, 7)} : demo;
+  return sources[route.host](item);
+}
 
 function setPoster(image, demo) {
   const fallback = ['cdn', 'gcore'];
@@ -164,7 +171,7 @@ function createPlayback(media) {
       if (isFilm) {
         setMessage('switching');
         if (sourcePicker.value === 'auto' && !route.compact) {
-          for (const option of queue) if (option.host !== 'webm') option.compact = true;
+          for (const option of queue) if (option.host !== 'webm' && !option.abbreviated) option.compact = true;
         }
       }
       attempt();
@@ -184,7 +191,8 @@ function createPlayback(media) {
     media.onerror = () => {
       if (!media.error || token !== serial) return;
       // Some CDN edges cache a failed response for one spelling of the commit.
-      if (route.compact && route.host === 'cdn' && !route.abbreviated) {
+      const mirrored = route.host === 'cdn' || route.host === 'gcore';
+      if (mirrored && (route.compact || demo.mediaRevision) && !route.abbreviated) {
         queue.unshift({...route, abbreviated:true});
       }
       next();
