@@ -483,7 +483,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=22').then(r => {
+fetch('catalog.json?v=23').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
