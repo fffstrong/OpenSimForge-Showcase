@@ -287,16 +287,6 @@
       "mediaRevision": "26b568edc9e5e71196ab493d9c18e82c193becb3"
     },
     {
-      "id": "N9_03_G36_gravel_sand_segregation_sieve",
-      "group": "grain",
-      "zh": "振筛分离砂石",
-      "en": "Sieving sand and gravel",
-      "seconds": 4.33,
-      "width": 1280,
-      "height": 720,
-      "rev": "07eb8db15c29abed78"
-    },
-    {
       "id": "N9_04_U1b_sculpted_tshirt_fold_gl",
       "group": "fabric",
       "zh": "折叠条纹 T 恤",
@@ -369,16 +359,6 @@
       "mediaRevision": "776be0075a269680cbed06ecaaa5364ae82e6af4"
     },
     {
-      "id": "N9_03_G35_steel_rice_flakes_contrast",
-      "group": "grain",
-      "zh": "钢珠、香米与玉米片",
-      "en": "Steel beads, rice and flakes",
-      "seconds": 4.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "767cce6b054d85ba81"
-    },
-    {
       "id": "N9_04_U1e_denim_jacket_fold_rtx",
       "group": "fabric",
       "zh": "折叠牛仔夹克",
@@ -387,16 +367,6 @@
       "width": 1280,
       "height": 720,
       "rev": "d126ce6eb409c1ff0e"
-    },
-    {
-      "id": "N9_03_G38_macaroni_interlocking_scoop",
-      "group": "grain",
-      "zh": "铲取通心粉",
-      "en": "Scooping pasta",
-      "seconds": 4.67,
-      "width": 1280,
-      "height": 720,
-      "rev": "b1dd123e6e8256fe6e"
     },
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
@@ -470,16 +440,6 @@
       "rev": "1ee9e29691839bfa37"
     },
     {
-      "id": "N9_03_G44_franka_brimming_rice_jar_pour",
-      "group": "grain",
-      "zh": "倾倒长粒米",
-      "en": "Pouring rice",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "a88de0cb1aa9a00e61"
-    },
-    {
       "id": "N9_02_E03_wind_aerodynamics_coherence",
       "group": "field",
       "zh": "风场中的旗帜与火焰",
@@ -518,16 +478,6 @@
       "width": 1280,
       "height": 720,
       "rev": "d63ac945d6806a75cb"
-    },
-    {
-      "id": "N9_03_G42_cat_litter_wet_clump_sift",
-      "group": "grain",
-      "zh": "猫砂结团与筛分",
-      "en": "Clumping and sifting",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "02236f61762ad5cff5"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
@@ -772,16 +722,6 @@
       "rev": "7c6ccba486489680e9"
     },
     {
-      "id": "N9_03_G31b_glass_beads_vs_quartz_repose",
-      "group": "grain",
-      "zh": "玻璃珠与石英砂堆积",
-      "en": "Glass beads and sand",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "477e6ca88abeea92b1"
-    },
-    {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
       "group": "grain",
       "zh": "干湿砂切分",
@@ -801,16 +741,6 @@
       "width": 1280,
       "height": 720,
       "rev": "e5abf79136593bd779"
-    },
-    {
-      "id": "N9_03_G33_coffee_beans_and_hex_nuts",
-      "group": "grain",
-      "zh": "咖啡豆与六角螺母",
-      "en": "Coffee beans and nuts",
-      "seconds": 4.67,
-      "width": 1280,
-      "height": 720,
-      "rev": "dbc8fafc862644eee2"
     },
     {
       "id": "N9_03_G34_sizzling_droplets_and_dissolving_sugar",
@@ -841,17 +771,6 @@
       "width": 1280,
       "height": 720,
       "rev": "935e36aeeeddc7bf49"
-    },
-    {
-      "id": "N9_03_G41_soil_clods_crush_and_wet",
-      "group": "grain",
-      "zh": "压碎土块与浇水",
-      "en": "Crushing and wetting soil",
-      "seconds": 4.83,
-      "width": 1280,
-      "height": 720,
-      "rev": "804300e7d856c1323e",
-      "mediaRevision": "c590a842cc4425c33d56ed86e436831d78a1ce8a"
     },
     {
       "id": "N9_04_P1_soft_bag_empty_compare",
