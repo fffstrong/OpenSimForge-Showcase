@@ -59,11 +59,11 @@
       "group": "bag",
       "zh": "撕袋倒薯片",
       "en": "Tear and pour",
-      "seconds": 10.33,
+      "seconds": 10.67,
       "width": 1280,
       "height": 720,
-      "rev": "178f87b7afc5bbabff",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "b8914b293591ef0f21",
+      "mediaRevision": "39a4f707a03eb88e9cdf12522e2b64ede87b08ea"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
@@ -147,12 +147,11 @@
       "group": "coupled",
       "zh": "明火煎牛排",
       "en": "Flame-seared steak",
-      "seconds": 6.17,
+      "seconds": 12.0,
       "width": 1280,
       "height": 720,
-      "rev": "daa070e026d23c6631",
-      "previewStart": 3.26,
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "d70babde421da41228",
+      "mediaRevision": "39a4f707a03eb88e9cdf12522e2b64ede87b08ea"
     },
     {
       "id": "N9_03_G45_12k_sand_deep_bed_excavation",
@@ -304,8 +303,8 @@
       "seconds": 10.0,
       "width": 1280,
       "height": 720,
-      "rev": "631b01868ac3622c10",
-      "mediaRevision": "26b568edc9e5e71196ab493d9c18e82c193becb3"
+      "rev": "6641d9f59203a805ab",
+      "mediaRevision": "39a4f707a03eb88e9cdf12522e2b64ede87b08ea"
     },
     {
       "id": "N9_04_U1b_sculpted_tshirt_fold_gl",
