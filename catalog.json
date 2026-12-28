@@ -723,7 +723,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "b6bea0f22adc37c786"
+      "rev": "0a338b8fa706127370",
+      "mediaRevision": "905358b75a31788322ca6b62c2fa5373505aad30"
     },
     {
       "id": "N9_02_E02c_lighter_alcohol_torch",
@@ -733,7 +734,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "80b2ee35150271dc6f"
+      "rev": "b449b89e4b8179ff87",
+      "mediaRevision": "905358b75a31788322ca6b62c2fa5373505aad30"
     },
     {
       "id": "N9_02_E02d_flame_zone_thermometry",
@@ -753,7 +755,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "765b4785a4cc931992"
+      "rev": "32bff81d569058fa5d",
+      "mediaRevision": "905358b75a31788322ca6b62c2fa5373505aad30"
     },
     {
       "id": "N9_02_E02g_causal_ignition_chain",
@@ -783,7 +786,8 @@
       "seconds": 4.67,
       "width": 1280,
       "height": 720,
-      "rev": "43038aed86e66992bf"
+      "rev": "2949bf19b8d4cb4f7d",
+      "mediaRevision": "905358b75a31788322ca6b62c2fa5373505aad30"
     },
     {
       "id": "N9_03_G32b_cohesive_potting_soil_mold",
