@@ -67,7 +67,8 @@
       "seconds": 10.0,
       "width": 1280,
       "height": 720,
-      "rev": "678b17bff6c9475466"
+      "rev": "1db2d32161137b8276",
+      "mediaRevision": "2e130eab28baf4e1c30ba220c4a6cd4f4aee04f7"
     },
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
@@ -452,8 +453,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "b038f3b5ba0befad6f",
-      "mediaRevision": "c590a842cc4425c33d56ed86e436831d78a1ce8a"
+      "rev": "a246207f5fdfdc3515",
+      "mediaRevision": "2e130eab28baf4e1c30ba220c4a6cd4f4aee04f7"
     },
     {
       "id": "N9_04_U1c_sculpted_trousers_fold_gl",
