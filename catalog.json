@@ -176,9 +176,10 @@
       "zh": "双臂拉紧绳结",
       "en": "Tightening a knot",
       "seconds": 5.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "4acb9853728a554650"
+      "width": 1280,
+      "height": 720,
+      "rev": "caded716c0bd597f75",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P11_tearable_chips_bag_compare",
@@ -186,9 +187,10 @@
       "zh": "锯齿袋口斜撕",
       "en": "Diagonal tear",
       "seconds": 6.8,
-      "width": 1928,
-      "height": 584,
-      "rev": "d05d25a1f7211abfe3"
+      "width": 1280,
+      "height": 720,
+      "rev": "ffcd77f3f74247adcb",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_02_E05_stefan_ice_melt",
@@ -596,9 +598,10 @@
       "zh": "三种线缆绕鼓",
       "en": "Cable winding",
       "seconds": 7.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "3b4885f15d31e5b37c"
+      "width": 1280,
+      "height": 720,
+      "rev": "64dcd8c4c57c592af9",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41e_vanilla_vs_patchB_compare",
@@ -606,9 +609,10 @@
       "zh": "弹簧电话线回卷",
       "en": "Coiled cord recoil",
       "seconds": 5.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "df22d4b3fbf9f380ab"
+      "width": 1280,
+      "height": 720,
+      "rev": "8c1194caf2bba65d2b",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -836,9 +840,10 @@
       "zh": "软包装空袋搬运",
       "en": "Empty flexible pouch",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "97192f380c443d4d98"
+      "width": 1280,
+      "height": 720,
+      "rev": "31348fa4c63aa03447",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P2_soft_bag_filled_compare",
@@ -846,9 +851,10 @@
       "zh": "软包装装载搬运",
       "en": "Loaded flexible pouch",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "0e7620ed9d20c6df81"
+      "width": 1280,
+      "height": 720,
+      "rev": "cd850e80334b1c4f42",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P3_stiff_bag_empty_compare",
@@ -856,9 +862,10 @@
       "zh": "硬包装空袋搬运",
       "en": "Empty stiff pouch",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "1a1381a4f7a0b2efc9"
+      "width": 1280,
+      "height": 720,
+      "rev": "5e27fa3e1b904d1cbe",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P4_stiff_bag_filled_compare",
@@ -866,9 +873,10 @@
       "zh": "硬包装装载搬运",
       "en": "Loaded stiff pouch",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "491ee447b644a235dc"
+      "width": 1280,
+      "height": 720,
+      "rev": "796e4c5443b7d00128",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P5_plastic_bag_empty_compare",
@@ -876,9 +884,10 @@
       "zh": "双臂展开塑料袋",
       "en": "Opening a plastic bag",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "f506f5b6f165c7bde8"
+      "width": 1280,
+      "height": 720,
+      "rev": "03e996ee21083f5d25",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P6_plastic_bag_filled_compare",
@@ -886,9 +895,10 @@
       "zh": "塑料袋装载与提起",
       "en": "Lifting a loaded bag",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "eed73d15b7496d7d7a"
+      "width": 1280,
+      "height": 720,
+      "rev": "3be3c493b0d66bcdaa",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P8_plastic_bag_mass_scaling_compare",
@@ -906,9 +916,10 @@
       "zh": "撕开铝箔复合袋",
       "en": "Tearing foil packaging",
       "seconds": 6.8,
-      "width": 1928,
-      "height": 584,
-      "rev": "ad2258f16646337a7d"
+      "width": 1280,
+      "height": 720,
+      "rev": "1f9e7917fafd2bf4fb",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_P10_tearable_pe_bag_compare",
@@ -916,9 +927,10 @@
       "zh": "撕开印刷薄膜袋",
       "en": "Tearing a printed pouch",
       "seconds": 6.8,
-      "width": 1928,
-      "height": 584,
-      "rev": "2d89bbfd602481b99b"
+      "width": 1280,
+      "height": 720,
+      "rev": "72e8c05c45b4d5b9a8",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41c_vanilla_vs_patchB_compare",
@@ -926,9 +938,10 @@
       "zh": "线缆卷轴收卷",
       "en": "Reeling a cable",
       "seconds": 5.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "807c69c6b2a5787d20"
+      "width": 1280,
+      "height": 720,
+      "rev": "e40ddcdc0bca54320f",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41d_vanilla_vs_patchB_compare",
@@ -936,9 +949,10 @@
       "zh": "麻绳与硅胶管盘绕",
       "en": "Rope and tubing coils",
       "seconds": 5.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "9658b986217a1cc987"
+      "width": 1280,
+      "height": 720,
+      "rev": "95b5c824faca1afb2d",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41f_vanilla_vs_patchB_compare",
@@ -946,9 +960,10 @@
       "zh": "铜丝弯折定型",
       "en": "Bending copper wire",
       "seconds": 5.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "7d8d069616701c9905"
+      "width": 1280,
+      "height": 720,
+      "rev": "ee04e221c7ec781f4b",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41g_vanilla_vs_patchB_compare",
@@ -956,9 +971,10 @@
       "zh": "扁平排线扭转",
       "en": "Twisting ribbon cables",
       "seconds": 5.33,
-      "width": 1928,
-      "height": 584,
-      "rev": "c9a80345c1663169d1"
+      "width": 1280,
+      "height": 720,
+      "rev": "5e1b46d2a36ec8f36f",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41h_vanilla_vs_patchB_compare",
@@ -966,9 +982,10 @@
       "zh": "线缆绕轴定型",
       "en": "Cable forming",
       "seconds": 5.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "05c666b54795332309"
+      "width": 1280,
+      "height": 720,
+      "rev": "80f56327b679e8f873",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D42b_vanilla_vs_patchA_compare",
@@ -976,9 +993,10 @@
       "zh": "三种面料垂坠",
       "en": "Fabric drape",
       "seconds": 5.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "b63980a374b7643491"
+      "width": 1280,
+      "height": 720,
+      "rev": "56d2064dd8f1d48841",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
@@ -986,9 +1004,10 @@
       "zh": "双臂聚拢毛巾",
       "en": "Gathering a towel",
       "seconds": 5.33,
-      "width": 1928,
-      "height": 584,
-      "rev": "9e3446108b2b4b247f"
+      "width": 1280,
+      "height": 720,
+      "rev": "eca0d2b6eae9f999ee",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D43b_vanilla_vs_patchD_compare",
@@ -996,9 +1015,10 @@
       "zh": "薄膜撕裂",
       "en": "Film fracture",
       "seconds": 5.0,
-      "width": 1928,
-      "height": 584,
-      "rev": "e0f705e2f4faef671b"
+      "width": 1280,
+      "height": 720,
+      "rev": "ee5d0bc9226b134acb",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D41i_vanilla_vs_patchB_compare",
@@ -1016,9 +1036,10 @@
       "zh": "气枕压缩与放气",
       "en": "Air cushion deflation",
       "seconds": 5.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "834a0126a24247bb57"
+      "width": 1280,
+      "height": 720,
+      "rev": "ad3baa51c9eb048676",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D44a_vanilla_vs_patchC_compare",
@@ -1026,9 +1047,10 @@
       "zh": "面团塑性压痕",
       "en": "Dough deformation",
       "seconds": 6.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "1ee3b49ca5dfca3428"
+      "width": 1280,
+      "height": 720,
+      "rev": "4aa5ff55059d4cfb84",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_04_D44b_vanilla_vs_patchC_compare",
@@ -1036,9 +1058,10 @@
       "zh": "缓冲泡棉压缩",
       "en": "Compressing foam",
       "seconds": 4.83,
-      "width": 1928,
-      "height": 584,
-      "rev": "88b70c38747b39873d"
+      "width": 1280,
+      "height": 720,
+      "rev": "dc99609b394970e1f5",
+      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
     },
     {
       "id": "N9_05_R54_magnets_and_tribology_ramp",

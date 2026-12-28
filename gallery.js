@@ -45,11 +45,11 @@ function button(caption, click) {
 }
 // The two mirrors use the same committed MP4s as the Pages site.
 const mirrorRevision = 'f8658b366bd72d3e371d820a7c038940af2282dc';
-const mirror = host => 'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + (host === 'cdn' ? mirrorRevision.slice(0, 7) : mirrorRevision) + '/';
+const mirror = (host, demo) => 'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + (demo.mediaRevision || (host === 'cdn' ? mirrorRevision.slice(0, 7) : mirrorRevision)) + '/';
 const sources = {
   pages: d => video(d),
-  cdn: d => mirror('cdn') + video(d).split('?')[0],
-  gcore: d => mirror('gcore') + video(d).split('?')[0],
+  cdn: d => mirror('cdn', d) + video(d).split('?')[0],
+  gcore: d => mirror('gcore', d) + video(d).split('?')[0],
   webm: d => 'videos/compat/' + d.id + '.webm?v=' + d.rev
 };
 const sourcePicker = $('#source');
@@ -57,7 +57,8 @@ const sourcePicker = $('#source');
 const hosts = ['pages', 'cdn', 'gcore'];
 const streamRevision = 'eccc3b4a8b7a3085b2b4ab8e2864a05ac5ced390';
 const streamURL = (host, d, abbreviated = false) => {
-  const revision = abbreviated ? streamRevision.slice(0, 7) : streamRevision;
+  const pin = d.mediaRevision || streamRevision;
+  const revision = abbreviated ? pin.slice(0, 7) : pin;
   const path = 'videos/stream/' + d.id + '.mp4';
   return host === 'pages' ? path + '?v=' + d.rev :
     'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + revision + '/' + path;
@@ -122,7 +123,7 @@ const sourceURL = (route, d) => route.compact ? streamURL(route.host, d, route.a
 function setPoster(image, demo) {
   const fallback = ['cdn', 'gcore'];
   image.onerror = () => {
-    if (fallback.length) image.src = mirror(fallback.shift()) + poster(demo).split('?')[0];
+    if (fallback.length) image.src = mirror(fallback.shift(), demo) + poster(demo).split('?')[0];
     else image.onerror = null;
   };
   image.src = poster(demo);
@@ -474,7 +475,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=9').then(r => {
+fetch('catalog.json?v=13').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
