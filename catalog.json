@@ -14,8 +14,8 @@
       "en": "Liquids"
     },
     "field": {
-      "zh": "元素与场",
-      "en": "Fields"
+      "zh": "元素 · 火与风",
+      "en": "Fire & Wind"
     },
     "grain": {
       "zh": "颗粒",
@@ -205,17 +205,6 @@
       "width": 1280,
       "height": 720,
       "rev": "ecfc356c374394ae2c",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
-      "id": "N9_02_E05_stefan_ice_melt",
-      "group": "field",
-      "zh": "不同表面上的融冰",
-      "en": "Ice on different surfaces",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "d67cab45eae4541aee",
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
@@ -549,17 +538,6 @@
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
-      "id": "N9_02_E04_thermal_conduction_bars",
-      "group": "field",
-      "zh": "金属导热与熔蜡",
-      "en": "Conduction and wax melting",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "f6dfb9639116b8b4c4",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_02_E02f_shadow_hand_cigarette",
       "group": "field",
       "zh": "灵巧手持烟点火",
@@ -712,17 +690,6 @@
       "height": 720,
       "rev": "bbe37d9249c0390c12",
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
-      "id": "N9_02_E01_optics_prism_lens",
-      "group": "field",
-      "zh": "棱镜色散与透镜聚焦",
-      "en": "Dispersion and focus",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "0a338b8fa706127370",
-      "mediaRevision": "905358b75a31788322ca6b62c2fa5373505aad30"
     },
     {
       "id": "N9_02_E02c_lighter_alcohol_torch",
