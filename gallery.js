@@ -12,6 +12,7 @@ const labels = {
   copied: ['链接已复制','Link copied'], pause: ['暂停预览','Pause preview'], play: ['播放预览','Play preview'],
   none: ['没有匹配的演示','No matching demos'], error: ['载入失败，点击重试','Load failed. Try again'],
   source: ['播放线路','Video source'], auto: ['自动选源','Auto'], webm: ['兼容播放','WebM'],
+  fast: ['流畅','Fast'], high: ['原画','Original quality'],
   original: ['原片','Original'], retry: ['重试','Retry'], tap: ['请点播放','Press play'],
   switching: ['正在切换线路…','Switching source…'],
   failed: ['加载失败','Playback failed'], lang: ['Switch to English','切换至中文'],
@@ -52,16 +53,72 @@ const sources = {
   webm: d => 'videos/compat/' + d.id + '.webm?v=' + d.rev
 };
 const sourcePicker = $('#source');
-let lastGood = '';
-function sourceOrder(media) {
-  if (media === film && sourcePicker.value !== 'auto') return [sourcePicker.value];
-  const routes = ['pages', 'cdn', 'gcore'];
-  if (media.canPlayType('video/webm; codecs="vp9"')) {
-    if (media.canPlayType('video/mp4; codecs="avc1.64001F"')) routes.push('webm');
-    else routes.unshift('webm');
-  }
-  return lastGood && routes.includes(lastGood) ? [lastGood, ...routes.filter(x => x !== lastGood)] : routes;
+// Use one bounded request per route at startup, never three full video downloads.
+const hosts = ['pages', 'cdn', 'gcore'];
+const streamRevision = 'eccc3b4a8b7a3085b2b4ab8e2864a05ac5ced390';
+const streamURL = (host, d, abbreviated = false) => {
+  const revision = abbreviated ? streamRevision.slice(0, 7) : streamRevision;
+  const path = 'videos/stream/' + d.id + '.mp4';
+  return host === 'pages' ? path + '?v=' + d.rev :
+    'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + revision + '/' + path;
+};
+const connection = navigator.connection;
+const timings = new Map();
+let best = '', tested = false, previewReady = false;
+try {
+  const cached = JSON.parse(sessionStorage.getItem('route'));
+  if (cached && hosts.includes(cached.host) && Date.now() - cached.at < 600000) best = cached.host;
+} catch { /* Storage may be disabled. */ }
+function remember(host) {
+  if (!hosts.includes(host)) return;
+  best = host;
+  try { sessionStorage.setItem('route', JSON.stringify({host, at:Date.now()})); } catch {}
 }
+async function probe(demo) {
+  const abort = new AbortController();
+  const limit = setTimeout(() => abort.abort(), 3200);
+  const start = performance.now();
+  await Promise.allSettled(hosts.map(async host => {
+    const r = await fetch(streamURL(host, demo), {
+      headers: {Range:'bytes=0-32767'}, cache:'no-store', signal:abort.signal
+    });
+    if (r.status !== 206) { await r.body?.cancel(); return; }
+    const chunk = new Uint8Array(await r.arrayBuffer());
+    if (chunk.length !== 32768 || String.fromCharCode(...chunk.slice(4,8)) !== 'ftyp') return;
+    const ms = performance.now() - start;
+    timings.set(host, ms);
+    if (!tested) {
+      tested = true;
+      remember(host);
+      movie.upgrade(host);
+      trailer.upgrade(host);
+      enablePreview();
+    }
+  }));
+  clearTimeout(limit);
+}
+function rankedHosts() {
+  const score = host => host === best ? 0 : timings.get(host) ?? Infinity;
+  return hosts.slice().sort((a,b) => score(a) - score(b));
+}
+function sourceOrder(media) {
+  const preference = media === film ? sourcePicker.value : 'fast';
+  if (preference in sources) return [{host:preference, compact:false}];
+  const ranked = rankedHosts();
+  const slow = connection?.saveData || connection?.downlink < 5 || !tested || timings.get(ranked[0]) > 300;
+  const compact = preference === 'fast' || (preference === 'auto' && slow);
+  const queue = ranked.map(host => ({host, compact}));
+  // Keep an original available even if a mirror hasn't cached the smaller file.
+  if (compact) queue.push({host:ranked[0], compact:false});
+  if (media.canPlayType('video/webm; codecs="vp9"')) {
+    const fallback = {host:'webm', compact:false};
+    if (media.canPlayType('video/mp4; codecs="avc1.64001F"')) queue.push(fallback);
+    else queue.unshift(fallback);
+  }
+  return queue;
+}
+const sourceURL = (route, d) => route.compact ? streamURL(route.host, d, route.abbreviated) : sources[route.host](d);
+
 function setPoster(image, demo) {
   const fallback = ['cdn', 'gcore'];
   image.onerror = () => {
@@ -77,7 +134,7 @@ function setMessage(key) {
 // Keep timers and callbacks scoped to one element and one active request.
 function createPlayback(media) {
   const isFilm = media === film;
-  let timer, demo, queue, resumeAt, serial = 0;
+  let timer, demo, queue, resumeAt, currentRoute, serial = 0;
   function active() {
     return isFilm ? player.open : visible && !paused && !player.open && !about.open && !document.hidden;
   }
@@ -93,7 +150,7 @@ function createPlayback(media) {
   function attempt() {
     const token = ++serial;
     clearTimeout(timer);
-    const route = queue.shift();
+    const route = currentRoute = queue.shift();
     if (!route) {
       stop();
       if (isFilm) setMessage('failed');
@@ -103,27 +160,53 @@ function createPlayback(media) {
     function next() {
       if (token !== serial) return;
       if (media.currentTime > 0) resumeAt = media.currentTime;
-      if (isFilm) setMessage('switching');
+      if (isFilm) {
+        setMessage('switching');
+        if (sourcePicker.value === 'auto' && !route.compact) {
+          for (const option of queue) if (option.host !== 'webm') option.compact = true;
+        }
+      }
       attempt();
     }
     function watch() {
       clearTimeout(timer);
       if (!active()) return;
+      // Quickly abandon a silent host, but allow a stream already receiving data to buffer.
+      const starting = media.readyState === 0;
+      const timeout = starting && queue.length ? 1650 : queue.length ? 5000 : 15000;
       timer = setTimeout(() => {
-        if (active() && media.readyState < 3) next();
-      }, queue.length ? 5500 : 15000);
+        if (!active() || media.readyState >= 3 || token !== serial) return;
+        if (starting && media.readyState > 0) watch();
+        else next();
+      }, timeout);
     }
-    media.onerror = () => { if (media.error) next(); };
+    media.onerror = () => {
+      if (!media.error || token !== serial) return;
+      // Some CDN edges cache a failed response for one spelling of the commit.
+      if (route.compact && route.host === 'cdn' && !route.abbreviated) {
+        queue.unshift({...route, abbreviated:true});
+      }
+      next();
+    };
     media.onwaiting = media.onplay = watch;
     media.onpause = () => { if (media.paused) clearTimeout(timer); };
     media.onplaying = () => {
       if (token !== serial || media.readyState < 2) return;
       clearTimeout(timer);
-      if (!isFilm || sourcePicker.value === 'auto') lastGood = route;
+      if (isFilm && !hosts.includes(sourcePicker.value)) remember(route.host);
       if (isFilm) setMessage('');
     };
-    media.src = sources[route](demo);
-    media.load();
+    const src = sourceURL(route, demo);
+    media.preload = active() ? 'auto' : 'none';
+    if (media.getAttribute('src') !== src || media.error) {
+      media.src = src;
+      media.load();
+    }
+    if (isFilm) {
+      const size = route.compact ? (demo.width === 1280 ? '960 × 540' : '1440 × 436')
+        : demo.width + ' × ' + demo.height;
+      text('#details', [data.groups[demo.group][lang], size, duration(demo)].join('   ·   '));
+    }
     if (resumeAt) media.currentTime = resumeAt;
     if (active()) play();
   }
@@ -140,10 +223,21 @@ function createPlayback(media) {
     });
   }
   return {
+    upgrade(host) {
+      if (!demo || !active() || media.readyState > 0 || currentRoute.host === host ||
+          currentRoute.host === 'webm' || !queue.length) return;
+      const i = queue.findIndex(r => r.host === host);
+      if (i < 0) return;
+      queue.unshift(queue.splice(i,1)[0]);
+      attempt();
+    },
     start(item, time = 0) {
-      stop();
+      const order = sourceOrder(media);
+      const warm = isFilm && !demo && !media.error &&
+        media.getAttribute('src') === sourceURL(order[0], item);
+      if (!warm) stop();
       demo = item;
-      queue = sourceOrder(media);
+      queue = order;
       resumeAt = time;
       media.poster = poster(item);
       if (isFilm) {
@@ -163,10 +257,15 @@ function createPlayback(media) {
 const trailer = createPlayback(preview);
 const movie = createPlayback(film);
 
+function enablePreview() {
+  if (previewReady) return;
+  previewReady = true;
+  syncPreview();
+}
 function syncPreview() {
   label($('#motion'), paused ? 'play' : 'pause');
   $('#motion use').setAttribute('href', paused ? '#play' : '#pause');
-  trailer.sync();
+  if (previewReady) trailer.sync();
 }
 function feature(i) {
   const demo = featured[current = i];
@@ -174,10 +273,29 @@ function feature(i) {
   text('#featureGroup', data.groups[demo.group][lang]);
   text('#position', pad(i + 1) + ' / ' + pad(featured.length));
   text('.meta time', duration(demo));
-  trailer.start(demo, demo.previewStart);
+  if (previewReady) trailer.start(demo, demo.previewStart);
+  else preview.poster = poster(demo);
   Array.from($('.rail').children).forEach((el, n) => el.setAttribute('aria-pressed', n === i));
   syncPreview();
 }
+// Start just one native metadata request on deliberate intent. Reuse the same
+// element and response on click. Touch devices don't download on scroll.
+let intentTimer;
+function anticipate(item) {
+  clearTimeout(intentTimer);
+  if (connection?.saveData || player.open || about.open) return;
+  const src = sourceURL(sourceOrder(film)[0], item);
+  if (film.getAttribute('src') === src) return;
+  film.preload = 'metadata';
+  film.src = src;
+}
+const posterObserver = new IntersectionObserver(entries => {
+  for (const {target, isIntersecting} of entries) {
+    if (!isIntersecting || !target.isConnected) continue;
+    posterObserver.unobserve(target);
+    setPoster(target.querySelector('img'), target.demo);
+  }
+}, {rootMargin:'100px 0px'});
 function filter() {
   const term = query.value.trim().toLowerCase();
   results = data.demos.filter(d => {
@@ -191,10 +309,18 @@ function filter() {
   text('#count', results.length);
   text('.heading [data-text]', selected === 'all' ? tr('gallery') : data.groups[selected][lang]);
   for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === selected);
+  clearTimeout(intentTimer);
+  posterObserver.disconnect();
   const cards = document.createDocumentFragment();
   for (const demo of results) {
     const card = $('#tile').content.firstElementChild.cloneNode(true);
-    setPoster(card.querySelector('img'), demo);
+    card.onpointerenter = e => {
+      if (e.pointerType === 'mouse') intentTimer = setTimeout(() => anticipate(demo), 170);
+    };
+    card.onpointerleave = () => clearTimeout(intentTimer);
+    card.onpointerdown = () => anticipate(demo);
+    card.onfocus = () => anticipate(demo);
+    posterObserver.observe(card);
     card.querySelector('strong').textContent = demo[lang];
     card.querySelector('small').textContent = data.groups[demo.group][lang];
     card.querySelector('time').textContent = duration(demo);
@@ -255,13 +381,13 @@ function showFilm(index) {
   playing = (index + playlist.length) % playlist.length;
   const d = playlist[playing];
   text('#playing', d[lang]);
-  text('#details', [data.groups[d.group][lang], d.width + ' × ' + d.height, duration(d)].join('   ·   '));
   sequence();
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
   film.style.aspectRatio = d.width + ' / ' + d.height;
   movie.start(d);
 }
 function openFilm(demo, list) {
+  clearTimeout(intentTimer);
   playlist = list;
   if (!player.showModal) { location.href = video(demo); return; }
   if (!player.open) player.showModal();
@@ -281,9 +407,12 @@ function route() {
 function setup(catalog) {
   data = catalog;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
+  probe(featured[0]);
+  setTimeout(enablePreview, 500);
   translate();
   $('#language').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; translate(); };
-  $('#motion').onclick = () => { paused = !paused; syncPreview(); };
+  $('#motion').onclick = () => { paused = !paused; previewReady = true; syncPreview(); };
+  $('#watch').onpointerdown = () => anticipate(featured[current]);
   $('#watch').onclick = () => openFilm(featured[current], featured);
   $('#clear').onclick = () => { selected = 'all'; query.value = ''; filter(); };
   query.oninput = filter;
