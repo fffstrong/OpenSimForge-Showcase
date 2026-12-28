@@ -11,7 +11,10 @@ const labels = {
   search: ['搜索演示','Search demos'], close: ['关闭','Close'], share: ['复制链接','Copy link'],
   copied: ['链接已复制','Link copied'], pause: ['暂停预览','Pause preview'], play: ['播放预览','Play preview'],
   none: ['没有匹配的演示','No matching demos'], error: ['载入失败，点击重试','Load failed. Try again'],
-  failed: ['视频加载失败','Video unavailable'], lang: ['Switch to English','切换至中文'],
+  source: ['播放线路','Video source'], auto: ['自动选源','Auto'], webm: ['兼容播放','WebM'],
+  original: ['原片','Original'], retry: ['重试','Retry'], tap: ['请点播放','Press play'],
+  switching: ['正在切换线路…','Switching source…'],
+  failed: ['加载失败','Playback failed'], lang: ['Switch to English','切换至中文'],
   title: ['物理仿真演示库','Simulation gallery']
 };
 const layers = [
@@ -39,14 +42,131 @@ function button(caption, click) {
   b.onclick = click;
   return b;
 }
+// The two mirrors use the same committed MP4s as the Pages site.
+const mirrorRevision = 'f8658b366bd72d3e371d820a7c038940af2282dc';
+const mirror = host => 'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + (host === 'cdn' ? mirrorRevision.slice(0, 7) : mirrorRevision) + '/';
+const sources = {
+  pages: d => video(d),
+  cdn: d => mirror('cdn') + video(d).split('?')[0],
+  gcore: d => mirror('gcore') + video(d).split('?')[0],
+  webm: d => 'videos/compat/' + d.id + '.webm?v=' + d.rev
+};
+const sourcePicker = $('#source');
+let lastGood = '';
+function sourceOrder(media) {
+  if (media === film && sourcePicker.value !== 'auto') return [sourcePicker.value];
+  const routes = ['pages', 'cdn', 'gcore'];
+  if (media.canPlayType('video/webm; codecs="vp9"')) {
+    if (media.canPlayType('video/mp4; codecs="avc1.64001F"')) routes.push('webm');
+    else routes.unshift('webm');
+  }
+  return lastGood && routes.includes(lastGood) ? [lastGood, ...routes.filter(x => x !== lastGood)] : routes;
+}
+function setPoster(image, demo) {
+  const fallback = ['cdn', 'gcore'];
+  image.onerror = () => {
+    if (fallback.length) image.src = mirror(fallback.shift()) + poster(demo).split('?')[0];
+    else image.onerror = null;
+  };
+  image.src = poster(demo);
+}
+function setMessage(key) {
+  text('#message', key ? tr(key) : '');
+  $('#retry').hidden = key !== 'failed';
+}
+// Keep timers and callbacks scoped to one element and one active request.
+function createPlayback(media) {
+  const isFilm = media === film;
+  let timer, demo, queue, resumeAt, serial = 0;
+  function active() {
+    return isFilm ? player.open : visible && !paused && !player.open && !about.open && !document.hidden;
+  }
+  function stop() {
+    serial++;
+    clearTimeout(timer);
+    media.onwaiting = media.onerror = media.onplaying = media.onpause = media.onplay = null;
+    media.pause();
+    media.removeAttribute('src');
+    media.load();
+    demo = null;
+  }
+  function attempt() {
+    const token = ++serial;
+    clearTimeout(timer);
+    const route = queue.shift();
+    if (!route) {
+      stop();
+      if (isFilm) setMessage('failed');
+      else { paused = true; syncPreview(); }
+      return;
+    }
+    function next() {
+      if (token !== serial) return;
+      if (media.currentTime > 0) resumeAt = media.currentTime;
+      if (isFilm) setMessage('switching');
+      attempt();
+    }
+    function watch() {
+      clearTimeout(timer);
+      if (!active()) return;
+      timer = setTimeout(() => {
+        if (active() && media.readyState < 3) next();
+      }, queue.length ? 5500 : 15000);
+    }
+    media.onerror = () => { if (media.error) next(); };
+    media.onwaiting = media.onplay = watch;
+    media.onpause = () => { if (media.paused) clearTimeout(timer); };
+    media.onplaying = () => {
+      if (token !== serial || media.readyState < 2) return;
+      clearTimeout(timer);
+      if (!isFilm || sourcePicker.value === 'auto') lastGood = route;
+      if (isFilm) setMessage('');
+    };
+    media.src = sources[route](demo);
+    media.load();
+    if (resumeAt) media.currentTime = resumeAt;
+    if (active()) play();
+  }
+  function play() {
+    if (!demo || !active()) return;
+    const token = serial;
+    media.play().catch(error => {
+      if (token !== serial || error.name === 'AbortError') return;
+      if (error.name === 'NotAllowedError') {
+        clearTimeout(timer);
+        if (isFilm) setMessage('tap');
+        else { paused = true; syncPreview(); }
+      } else if (media.onerror && media.error) media.onerror();
+    });
+  }
+  return {
+    start(item, time = 0) {
+      stop();
+      demo = item;
+      queue = sourceOrder(media);
+      resumeAt = time;
+      media.poster = poster(item);
+      if (isFilm) {
+        setMessage('');
+        $('#original').href = sources.pages(item);
+      }
+      attempt();
+    },
+    sync() {
+      if (!active()) { clearTimeout(timer); media.pause(); }
+      else if (!demo) this.start(featured[current], featured[current].previewStart);
+      else if (media.paused) play();
+    },
+    stop
+  };
+}
+const trailer = createPlayback(preview);
+const movie = createPlayback(film);
+
 function syncPreview() {
-  const run = !paused && visible && !document.hidden && !player.open && !about.open;
   label($('#motion'), paused ? 'play' : 'pause');
   $('#motion use').setAttribute('href', paused ? '#play' : '#pause');
-  if (!run) return preview.pause();
-  preview.play().catch(err => {
-    if (err.name !== 'AbortError') { paused = true; syncPreview(); }
-  });
+  trailer.sync();
 }
 function feature(i) {
   const demo = featured[current = i];
@@ -54,12 +174,7 @@ function feature(i) {
   text('#featureGroup', data.groups[demo.group][lang]);
   text('#position', pad(i + 1) + ' / ' + pad(featured.length));
   text('.meta time', duration(demo));
-  preview.poster = poster(demo);
-  if (preview.getAttribute('src') !== video(demo)) {
-    preview.src = video(demo);
-    preview.load();
-    if (demo.previewStart) preview.currentTime = demo.previewStart;
-  }
+  trailer.start(demo, demo.previewStart);
   Array.from($('.rail').children).forEach((el, n) => el.setAttribute('aria-pressed', n === i));
   syncPreview();
 }
@@ -79,7 +194,7 @@ function filter() {
   const cards = document.createDocumentFragment();
   for (const demo of results) {
     const card = $('#tile').content.firstElementChild.cloneNode(true);
-    card.querySelector('img').src = poster(demo);
+    setPoster(card.querySelector('img'), demo);
     card.querySelector('strong').textContent = demo[lang];
     card.querySelector('small').textContent = data.groups[demo.group][lang];
     card.querySelector('time').textContent = duration(demo);
@@ -103,6 +218,7 @@ function translate() {
   query.placeholder = tr('search');
   query.setAttribute('aria-label', tr('search'));
   label($('#share'), 'share');
+  label(sourcePicker, 'source');
   label($('#jump'), 'nav');
   $('#architecture ol').replaceChildren(...layers.map((item, i) => {
     const li = document.createElement('li'), no = document.createElement('b');
@@ -124,7 +240,7 @@ function translate() {
     const b = button('', () => feature(i));
     const img = new Image();
     img.alt = b.title = demo[lang];
-    img.src = poster(demo);
+    setPoster(img, demo);
     b.append(img);
     return b;
   }));
@@ -142,14 +258,13 @@ function showFilm(index) {
   text('#details', [data.groups[d.group][lang], d.width + ' × ' + d.height, duration(d)].join('   ·   '));
   sequence();
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
-  film.poster = poster(d);
   film.style.aspectRatio = d.width + ' / ' + d.height;
-  film.src = video(d);
-  film.play().catch(() => {}); // Autoplay may require a gesture when visiting a shared link.
+  movie.start(d);
 }
 function openFilm(demo, list) {
   playlist = list;
-  player.showModal();
+  if (!player.showModal) { location.href = video(demo); return; }
+  if (!player.open) player.showModal();
   syncPreview();
   showFilm(list.indexOf(demo));
 }
@@ -180,7 +295,11 @@ function setup(catalog) {
   };
   $('#prev').onclick = () => showFilm(playing - 1);
   $('#nextFilm').onclick = () => showFilm(playing + 1);
-  film.onerror = () => { if (player.open && film.hasAttribute('src')) text('#sequence', tr('failed')); };
+  sourcePicker.onchange = () => movie.start(playlist[playing], film.currentTime);
+  $('#retry').onclick = () => movie.start(playlist[playing]);
+  hero.onclick = e => {
+    if (!e.target.closest('button') && !e.target.closest('.rail')) openFilm(featured[current], featured);
+  };
   $('#share').onclick = async () => {
     const url = new URL(location.href);
     url.hash = playlist[playing].id;
@@ -202,9 +321,7 @@ function setup(catalog) {
     };
     dialog.onclose = () => {
       if (dialog === player) {
-        film.pause();
-        film.removeAttribute('src');
-        film.load();
+        movie.stop();
       }
       if (/^#(N9_|architecture)/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
       syncPreview();
@@ -212,7 +329,7 @@ function setup(catalog) {
   }
   document.addEventListener('keydown', e => {
     if (player.open) {
-      if (e.target !== film && playlist.length > 1 && ['ArrowLeft','ArrowRight'].includes(e.key)) {
+      if (e.target !== film && e.target !== sourcePicker && playlist.length > 1 && ['ArrowLeft','ArrowRight'].includes(e.key)) {
         showFilm(playing + (e.key === 'ArrowLeft' ? -1 : 1));
       }
     } else if (!about.open && e.key === '/' && e.target !== query && !e.ctrlKey && !e.metaKey) {

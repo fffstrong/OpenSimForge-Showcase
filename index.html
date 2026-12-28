@@ -9,9 +9,9 @@
   <meta property="og:title" content="create anything · Simulation Gallery">
   <meta property="og:image" content="https://fffstrong.github.io/OpenSimForge-Showcase/posters/featured.jpg">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=11">
   <link rel="preload" href="catalog.json?v=9" as="fetch" crossorigin>
-  <script src="gallery.js?v=10" defer></script>
+  <script src="gallery.js?v=11" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -69,7 +69,19 @@
       <button id="share" class="circle"><svg><use href="#copy"/></svg></button>
       <button class="circle dismiss"><svg><use href="#close"/></svg></button>
     </div>
-    <video id="film" controls playsinline loop preload="none"></video>
+    <video id="film" muted controls playsinline loop preload="none"></video>
+    <div class="playback">
+      <select id="source">
+        <option value="auto" data-text="auto">自动选源</option>
+        <option value="pages">GitHub Pages</option>
+        <option value="cdn">jsDelivr</option>
+        <option value="gcore">Gcore</option>
+        <option value="webm" data-text="webm">兼容播放</option>
+      </select>
+      <span id="message" role="status"></span>
+      <button id="retry" hidden data-text="retry">重试</button>
+      <a href="#" id="original" target="_blank" rel="noopener" data-text="original">原片</a>
+    </div>
     <div class="bar steps">
       <button id="prev"><svg><use href="#next"/></svg><span data-text="prev">上一条</span></button>
       <span id="sequence" role="status"></span>
