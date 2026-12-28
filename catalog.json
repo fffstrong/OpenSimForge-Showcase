@@ -118,7 +118,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "8c155151faab4c2060"
+      "rev": "64724b44fddc4b9373",
+      "mediaRevision": "47077e06f484df267ee322a043d6af3379bd5c4a"
     },
     {
       "id": "N9_P2_01_gear_mesh",
@@ -637,7 +638,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "41794a7cb9aad34760"
+      "rev": "97ddbe7874d5158e42",
+      "mediaRevision": "47077e06f484df267ee322a043d6af3379bd5c4a"
     },
     {
       "id": "N9_01_11c_espresso_vs_milk",
@@ -657,7 +659,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "350bfd6c643dbf6066"
+      "rev": "2d0bcaeea42afdf0c8",
+      "mediaRevision": "47077e06f484df267ee322a043d6af3379bd5c4a"
     },
     {
       "id": "N9_01_13_mercury_vs_water_pour",
