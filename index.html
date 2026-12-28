@@ -9,11 +9,11 @@
   <meta property="og:title" content="create anything · Simulation Gallery">
   <meta property="og:image" content="https://fffstrong.github.io/OpenSimForge-Showcase/posters/featured.jpg">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://gcore.jsdelivr.net" crossorigin>
-  <link rel="preload" href="catalog.json?v=34" as="fetch" crossorigin>
-  <script src="gallery.js?v=35" defer></script>
+  <link rel="preload" href="catalog.json?v=35" as="fetch" crossorigin>
+  <script src="gallery.js?v=36" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -58,7 +58,8 @@
         <h2><span data-text="gallery">全部演示</span> <span id="count"></span></h2>
         <button id="clear" hidden><span data-text="clear">清除筛选</span><svg><use href="#close"/></svg></button>
       </div>
-      <div class="filters"></div>
+      <div class="filters" role="group"></div>
+      <div class="branches" role="group" hidden></div>
       <div class="grid"></div>
       <p id="status" role="status">正在载入…</p>
     </section>

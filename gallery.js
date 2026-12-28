@@ -316,19 +316,35 @@ const posterObserver = new IntersectionObserver(entries => {
     setPoster(target.querySelector('img'), target.demo);
   }
 }, {rootMargin:'100px 0px'});
+function isFlexible(group) {
+  return data.deformables.children.includes(group);
+}
+function choose(group) {
+  selected = group;
+  const url = new URL(location.href);
+  if (group === 'all') url.searchParams.delete('group');
+  else url.searchParams.set('group', group);
+  history.replaceState(null, '', url);
+  filter();
+}
 function filter() {
   const term = query.value.trim().toLowerCase();
   results = data.demos.filter(d => {
-    if (selected !== 'all' && selected !== d.group) return false;
+    if (selected === 'deformables' ? !isFlexible(d.group) : selected !== 'all' && selected !== d.group) return false;
     const group = data.groups[d.group];
-    const index = [d.zh,d.en,d.id.replaceAll('_',' '),group.zh,group.en,...labels[edition(d)]].join(' ').toLowerCase();
+    const index = [d.zh,d.en,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...labels[edition(d)]].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
   hero.hidden = !!term;
   $('#clear').hidden = !term && selected === 'all';
   text('#count', results.length);
-  text('.heading [data-text]', selected === 'all' ? tr('gallery') : data.groups[selected][lang]);
-  for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === selected);
+  const parent = isFlexible(selected) ? 'deformables' : selected;
+  const flexible = parent === 'deformables';
+  text('.heading [data-text]', selected === 'all' ? tr('gallery') :
+    flexible ? data.deformables[lang] : data.groups[selected][lang]);
+  $('.branches').hidden = !flexible;
+  for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === parent);
+  for (const el of $('.branches').children) el.setAttribute('aria-pressed', el.dataset.group === selected);
   clearTimeout(intentTimer);
   posterObserver.disconnect();
   const cards = document.createDocumentFragment();
@@ -373,16 +389,22 @@ function translate() {
     li.append(no, item[lang === 'zh' ? 0 : 1]);
     return li;
   }));
-  $('.filters').replaceChildren(...['all', ...Object.keys(data.groups)].map(group => {
-    const b = button(group === 'all' ? tr('all') : data.groups[group][lang], () => {
+  const primary = [...new Set(Object.keys(data.groups).map(g => isFlexible(g) ? 'deformables' : g))];
+  function makeFilter(group, name) {
+    const b = button(name, () => {
       const atTop = gallery.getBoundingClientRect().top < 0;
-      selected = group;
-      filter();
+      choose(group);
       if (atTop) gallery.scrollIntoView({ behavior: 'instant' });
     });
     b.dataset.group = group;
     return b;
-  }));
+  }
+  $('.filters').setAttribute('aria-label', tr('gallery'));
+  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...primary.map(g =>
+    makeFilter(g, g === 'deformables' ? data.deformables[lang] : data.groups[g][lang])));
+  $('.branches').setAttribute('aria-label', data.deformables[lang]);
+  $('.branches').replaceChildren(makeFilter('deformables', tr('all')),
+    ...data.deformables.children.map(g => makeFilter(g, data.groups[g][lang])));
   $('.rail').replaceChildren(...featured.map((demo,i) => {
     const b = button('', () => feature(i));
     const img = new Image();
@@ -430,6 +452,8 @@ function route() {
 }
 function setup(catalog) {
   data = catalog;
+  const group = new URLSearchParams(location.search).get('group');
+  if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
   probe(featured[0]);
   setTimeout(enablePreview, 500);
@@ -438,7 +462,7 @@ function setup(catalog) {
   $('#motion').onclick = () => { paused = !paused; previewReady = true; syncPreview(); };
   $('#watch').onpointerdown = () => anticipate(featured[current]);
   $('#watch').onclick = () => openFilm(featured[current], featured);
-  $('#clear').onclick = () => { selected = 'all'; query.value = ''; filter(); };
+  $('#clear').onclick = () => { query.value = ''; choose('all'); };
   query.oninput = filter;
   new IntersectionObserver(entries => {
     $('#jump').hidden = entries[0].boundingClientRect.top >= 0 || entries[0].isIntersecting;
@@ -498,7 +522,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=34').then(r => {
+fetch('catalog.json?v=35').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {

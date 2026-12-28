@@ -22,20 +22,20 @@
       "en": "Particles"
     },
     "cable": {
-      "zh": "绳缆",
-      "en": "Cables"
+      "zh": "绳索、线缆与软管",
+      "en": "Ropes, cables & hoses"
     },
     "fabric": {
-      "zh": "织物",
-      "en": "Textiles"
+      "zh": "织物、衣物与窗帘",
+      "en": "Fabrics, clothing & curtains"
     },
     "soft": {
-      "zh": "软体",
-      "en": "Soft bodies"
+      "zh": "三维体积软体",
+      "en": "Volumetric soft bodies"
     },
     "bag": {
-      "zh": "包装袋",
-      "en": "Packaging"
+      "zh": "包装袋与薄壳",
+      "en": "Bags & thin shells"
     },
     "rigid": {
       "zh": "刚体",
@@ -101,13 +101,17 @@
     {
       "id": "N9_04_D41k_polyester_line",
       "group": "cable",
-      "zh": "双编聚酯绳",
-      "en": "Braided polyester line",
-      "seconds": 6.17,
+      "zh": "双编聚酯绳抓举",
+      "en": "Lifting a polyester line",
+      "seconds": 8.17,
       "width": 1280,
       "height": 720,
-      "rev": "cddc6a9c7be54e2abe",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "31b737af0b26f0bbe0",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "双编织",
+        "涤纶绳"
+      ]
     },
     {
       "id": "N9_04_F3_jelly_press",
@@ -188,13 +192,17 @@
     {
       "id": "N9_04_D41b_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "双臂拉紧绳结",
-      "en": "Tightening a knot",
-      "seconds": 5.5,
+      "zh": "双臂拉紧攀岩绳结",
+      "en": "Tightening a climbing rope knot",
+      "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "4105069b9d07393635",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "52864574fb3c877893",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "攀登绳",
+        "kernmantle"
+      ]
     },
     {
       "id": "N9_04_P11_tearable_chips_bag_compare",
@@ -320,13 +328,18 @@
     {
       "id": "N9_04_D41l_pu_air_tube",
       "group": "cable",
-      "zh": "聚氨酯气管",
-      "en": "Polyurethane tubing",
-      "seconds": 6.17,
+      "zh": "聚氨酯气管抓举",
+      "en": "Lifting a polyurethane air tube",
+      "seconds": 8.17,
       "width": 1280,
       "height": 720,
-      "rev": "3fe540758bcf21b73f",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "aa644468416c3cd9eb",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "PU",
+        "气动软管",
+        "零表压"
+      ]
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
@@ -397,13 +410,17 @@
     {
       "id": "N9_04_D41j_pp_hawser",
       "group": "cable",
-      "zh": "三股聚丙烯绳",
-      "en": "Three-strand rope",
-      "seconds": 6.17,
+      "zh": "三股聚丙烯绳抓举",
+      "en": "Lifting a polypropylene rope",
+      "seconds": 8.17,
       "width": 1280,
       "height": 720,
-      "rev": "0a0bdb801d97ffe691",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "df94a3c5484b52015d",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "PP",
+        "缆绳"
+      ]
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -573,13 +590,21 @@
     {
       "id": "N9_04_D41a_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "三种线缆绕鼓",
-      "en": "Cable winding",
+      "zh": "尼龙绳、铜芯线与同轴缆绕鼓",
+      "en": "Nylon, copper and coax around drums",
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "df2924d7837aa7c189",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "557112ed9db0a4128c",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "尼龙绳",
+        "硅胶铜芯线",
+        "铜芯塑性缆",
+        "铠装同轴电缆",
+        "armored",
+        "coax"
+      ]
     },
     {
       "id": "N9_04_D41e_vanilla_vs_patchB_compare",
@@ -589,8 +614,11 @@
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "4ad5fd32eb437be87c",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "878e82e1d660ed0945",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "螺旋弹簧线"
+      ]
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -892,57 +920,83 @@
     {
       "id": "N9_04_D41c_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "线缆卷轴收卷",
-      "en": "Reeling a cable",
+      "zh": "编织卷轴线缆收卷",
+      "en": "Winding a braided cable",
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "c0f0400f7c96885c01",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "39ceb0eead70ce7bae",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "编织线",
+        "线轴",
+        "卷盘",
+        "铜芯",
+        "spool"
+      ]
     },
     {
       "id": "N9_04_D41d_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "麻绳与硅胶管盘绕",
-      "en": "Rope and tubing coils",
+      "zh": "麻绳与硅胶线盘绕",
+      "en": "Coiling hemp rope and silicone cable",
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "6175d6f597a0f7d4b6",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "fa187a5ca408c887a5",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "麻绳",
+        "硅胶线缆"
+      ]
     },
     {
       "id": "N9_04_D41f_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "铜丝弯折定型",
-      "en": "Bending copper wire",
+      "zh": "铜芯线与橡胶软管弯折",
+      "en": "Bending copper wire and rubber hose",
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "1a4f796391d968f6fc",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "5c658e826e22be747b",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "铜丝",
+        "铜芯塑性线",
+        "橡胶管",
+        "Dahl"
+      ]
     },
     {
       "id": "N9_04_D41g_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "扁平排线扭转",
-      "en": "Twisting ribbon cables",
+      "zh": "扁鞋带绕柱与排线扭转",
+      "en": "Flat shoelace and ribbon cable",
       "seconds": 5.33,
       "width": 1280,
       "height": 720,
-      "rev": "561096948f9c2c2d21",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "391d29785a143b6b85",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "扁平鞋带",
+        "扁平数据排线",
+        "FFC"
+      ]
     },
     {
       "id": "N9_04_D41h_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "线缆绕轴定型",
-      "en": "Cable forming",
+      "zh": "编织线束绕轴定型",
+      "en": "Winding a braided harness",
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "a6259a138ca5b393e6",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "92277e62242a3c9c6f",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "线缆绕轴",
+        "高压硅胶线段"
+      ]
     },
     {
       "id": "N9_04_D42b_vanilla_vs_patchA_compare",
@@ -980,13 +1034,49 @@
     {
       "id": "N9_04_D41i_vanilla_vs_patchB_compare",
       "group": "cable",
-      "zh": "麻绳夹持对比",
-      "en": "Gripping a rope",
-      "seconds": 6.17,
+      "zh": "麻绳抓举与碰撞体对照",
+      "en": "Hemp rope lift and colliders",
+      "seconds": 7.17,
       "width": 1928,
       "height": 584,
-      "rev": "351c37c665fbb712bc",
-      "mediaRevision": "62912b00aca76e152751217db6b0e09d55bf9f16"
+      "rev": "99ea382c0961bd1a76",
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "tags": [
+        "夹持",
+        "麻绳",
+        "机械臂",
+        "Robotiq"
+      ]
+    },
+    {
+      "id": "N9_04_D41m_cotton_rope",
+      "group": "cable",
+      "rev": "8cfbed2d55f2ca85b0",
+      "width": 1280,
+      "height": 720,
+      "seconds": 8.17,
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "zh": "编织棉绳抓举",
+      "en": "Lifting a braided cotton rope",
+      "tags": [
+        "棉绳"
+      ]
+    },
+    {
+      "id": "N9_04_D41n_hv_silicone_cable",
+      "group": "cable",
+      "rev": "399a38759a0c8c7a5a",
+      "width": 1280,
+      "height": 720,
+      "seconds": 8.17,
+      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "zh": "高压硅胶线段抓举",
+      "en": "Lifting a high-voltage silicone cable",
+      "tags": [
+        "高压硅胶线缆",
+        "无接头",
+        "HV"
+      ]
     },
     {
       "id": "N9_04_D43c_vanilla_vs_patchD_compare",
@@ -1076,5 +1166,15 @@
       "rev": "0d49588823eff8087e",
       "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
     }
-  ]
+  ],
+  "deformables": {
+    "zh": "柔性物体",
+    "en": "Deformables",
+    "children": [
+      "cable",
+      "fabric",
+      "bag",
+      "soft"
+    ]
+  }
 }

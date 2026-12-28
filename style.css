@@ -190,3 +190,9 @@ li b{margin-right:24px;color:#cb4219;font:600 14px monospace}
   #film{max-height:calc(94dvh - 136px)}
   .playback{padding-top:4px}
 }
+
+.branches{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px;margin:-8px 0 22px;padding:8px 16px;background:var(--pale);border-radius:12px}
+.branches button{padding:8px 2px;font-weight:550;font-size:14px;color:var(--quiet);border-bottom:2px solid transparent;line-height:1.4}
+.branches button:hover{color:var(--ink)}
+.branches [aria-pressed=true]{color:var(--ink);border-color:var(--accent)}
+@media(max-width:650px){.branches{gap:2px 14px;padding:6px 12px;margin:-5px 0 18px}.branches button{font-size:13px}}
