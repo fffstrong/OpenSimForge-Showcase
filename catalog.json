@@ -57,7 +57,8 @@
       "seconds": 10.33,
       "width": 1280,
       "height": 720,
-      "rev": "43295314aa251fc535"
+      "rev": "178f87b7afc5bbabff",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
@@ -88,7 +89,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "0f536a1f1c624a67f0"
+      "rev": "6d7fd57240b134012c",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41k_polyester_line",
@@ -98,7 +100,8 @@
       "seconds": 6.17,
       "width": 1280,
       "height": 720,
-      "rev": "70c0c39602ea4ef7ea"
+      "rev": "cddc6a9c7be54e2abe",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_F3_jelly_press",
@@ -108,7 +111,8 @@
       "seconds": 13.0,
       "width": 1280,
       "height": 720,
-      "rev": "9885ebb076cd4123ae"
+      "rev": "5d5b9b6d91e53e2bed",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_12a_oil_vs_honey_viscosity",
@@ -129,7 +133,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "86d9711f5881329500"
+      "rev": "b7e5c91cf0e25f956d",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_08_C85b_stove_knob_contact_searing",
@@ -139,8 +144,9 @@
       "seconds": 6.17,
       "width": 1280,
       "height": 720,
-      "rev": "ad3a5230bfd1542500",
-      "previewStart": 3.26
+      "rev": "daa070e026d23c6631",
+      "previewStart": 3.26,
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_03_G45_12k_sand_deep_bed_excavation",
@@ -160,7 +166,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "a98c6749dda8bd3e67"
+      "rev": "09d6a4f8eb7c2de834",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P1_01_push_button_prototype",
@@ -170,7 +177,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "35ccd3d0f09a5e4e6b"
+      "rev": "77d259ed43afbd8e56",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41b_vanilla_vs_patchB_compare",
@@ -180,8 +188,8 @@
       "seconds": 5.5,
       "width": 1280,
       "height": 720,
-      "rev": "caded716c0bd597f75",
-      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
+      "rev": "4105069b9d07393635",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_P11_tearable_chips_bag_compare",
@@ -191,8 +199,8 @@
       "seconds": 6.8,
       "width": 1280,
       "height": 720,
-      "rev": "ffcd77f3f74247adcb",
-      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
+      "rev": "ecfc356c374394ae2c",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E05_stefan_ice_melt",
@@ -202,7 +210,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "79ceb4acd2cda09ec1"
+      "rev": "d67cab45eae4541aee",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_U4_mpm_clay_pinch_rtx",
@@ -222,7 +231,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "48dda8d2bc619c02dc"
+      "rev": "9d34b9cae07a2d0d75",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_03_G39_franka_magnet_iron_sand_separation",
@@ -232,7 +242,8 @@
       "seconds": 4.67,
       "width": 1280,
       "height": 720,
-      "rev": "15d397075de7cb1b5a"
+      "rev": "704515d099ae0e1f43",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_U3_pudding_unmold_plate_rtx",
@@ -242,7 +253,8 @@
       "seconds": 5.83,
       "width": 1280,
       "height": 720,
-      "rev": "5bfe7684f8a0c42d3e"
+      "rev": "7ac19f3a9dba5691d5",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -263,7 +275,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "10b50eaa5f885399c6"
+      "rev": "bfc5688ac5fc570899",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_P7_plastic_bag_unseen_rigids",
@@ -273,7 +286,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "468d89efb575d4e756"
+      "rev": "f8804ad43f1ee74a61",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_08_C85_flagship_cooking_franka",
@@ -294,7 +308,8 @@
       "seconds": 9.83,
       "width": 1280,
       "height": 720,
-      "rev": "3733b4aa1e8bf38e37"
+      "rev": "82ae21fde223b483ec",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
@@ -304,7 +319,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "80f91d4c06264d148a"
+      "rev": "f42d61d2b28e8dff2d",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41l_pu_air_tube",
@@ -314,7 +330,8 @@
       "seconds": 6.17,
       "width": 1280,
       "height": 720,
-      "rev": "abda602f590c69471f"
+      "rev": "3fe540758bcf21b73f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
@@ -324,8 +341,8 @@
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
-      "rev": "e4bab0bb04c5cb4c0a",
-      "mediaRevision": "9b462227f38cc5d3a9f38ed6c89f9cbc0d9675e2"
+      "rev": "ba348904007e86599d",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_F1_denim_sleeve",
@@ -335,7 +352,8 @@
       "seconds": 5.1,
       "width": 1280,
       "height": 720,
-      "rev": "65b354ba16f0ad1ea4"
+      "rev": "e95bf2b9934db82b32",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P2_02_glass_bottle_drop",
@@ -345,7 +363,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "95b73c8ce2f2cd09e6"
+      "rev": "cccb94fe91699b8c36",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_00_franka_robotiq_universal_5domains",
@@ -366,7 +385,8 @@
       "seconds": 11.4,
       "width": 1280,
       "height": 720,
-      "rev": "d126ce6eb409c1ff0e"
+      "rev": "9d7d7a4591ec2c680f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
@@ -376,7 +396,8 @@
       "seconds": 5.33,
       "width": 1280,
       "height": 720,
-      "rev": "c70c78bb7ed1235808"
+      "rev": "22c4a5c83db848c83f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41j_pp_hawser",
@@ -386,7 +407,8 @@
       "seconds": 6.17,
       "width": 1280,
       "height": 720,
-      "rev": "be159890684f53baaa"
+      "rev": "0a0bdb801d97ffe691",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -396,7 +418,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "fe3a191139859a71d4"
+      "rev": "4b5349e7b0beb69d25",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_P13_kraft_sack",
@@ -406,7 +429,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "2c35542b4582180268"
+      "rev": "cef8960f23e7df6e51",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P1_03_drawer_slide",
@@ -416,7 +440,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "6c8677cef176bb4e09"
+      "rev": "aa80c5178229e210b2",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_14a_ketchup_vs_toothpaste_yield",
@@ -437,7 +462,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "1ee9e29691839bfa37"
+      "rev": "cfd7fa1f92efcf362b",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E03_wind_aerodynamics_coherence",
@@ -447,7 +473,8 @@
       "seconds": 5.5,
       "width": 1280,
       "height": 720,
-      "rev": "a3be70a7242b938bf4"
+      "rev": "d97ef2a565e3fc004f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P1_04_gas_knob",
@@ -457,7 +484,8 @@
       "seconds": 11.0,
       "width": 1280,
       "height": 720,
-      "rev": "15213d3ec3b5a38414"
+      "rev": "224dc136b3a4cb5056",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_U1d_sculpted_skirt_fold_gl",
@@ -477,7 +505,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "d63ac945d6806a75cb"
+      "rev": "34209cde58f2965934",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
@@ -487,7 +516,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "66d4d98fe7634dddd3"
+      "rev": "99b20dfd261cc66641",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_15c_soda_vs_cola_pour",
@@ -508,7 +538,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "80cff91971e0584b18"
+      "rev": "ab3362e9d27d58608f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E04_thermal_conduction_bars",
@@ -518,7 +549,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "b825ea8ae8d4d6b777"
+      "rev": "f6dfb9639116b8b4c4",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E02f_shadow_hand_cigarette",
@@ -528,7 +560,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "16351bd5fe56649579"
+      "rev": "b9e3113cdecca08cc7",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_05_R55_optical_glassware_nesting",
@@ -548,7 +581,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "c9552a241fef3892ff"
+      "rev": "8741fc64f548269313",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41a_vanilla_vs_patchB_compare",
@@ -558,8 +592,8 @@
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "64dcd8c4c57c592af9",
-      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
+      "rev": "df2924d7837aa7c189",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_04_D41e_vanilla_vs_patchB_compare",
@@ -569,8 +603,8 @@
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "8c1194caf2bba65d2b",
-      "mediaRevision": "bc65b3a7a3a272faae71a75fe00455c168cb4479"
+      "rev": "4ad5fd32eb437be87c",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -580,7 +614,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "ddb05ec4267c8accd2"
+      "rev": "1d1a26ec534b50fe11",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_11b_water_vs_ethanol",
@@ -634,8 +669,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "faacc64abbb205b181",
-      "mediaRevision": "9b462227f38cc5d3a9f38ed6c89f9cbc0d9675e2"
+      "rev": "686f18e5503f028cc3",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_14c_batter_vs_whipped_cream",
@@ -656,7 +691,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "f62c5fcdc83b9ffbfb"
+      "rev": "fda39dfa09515fe12f",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_15a2_mercury_water_oil_column",
@@ -666,7 +702,8 @@
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "b3c798d8054996e181"
+      "rev": "bbe37d9249c0390c12",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E01_optics_prism_lens",
@@ -698,7 +735,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "84f517d1bc2ff4af27"
+      "rev": "da86a77194afd1f5ed",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_02_E02e_lighter_ignites_cigarette",
@@ -719,7 +757,8 @@
       "seconds": 5.5,
       "width": 1280,
       "height": 720,
-      "rev": "7c6ccba486489680e9"
+      "rev": "8a2bce366e0fa2b6ff",
+      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
