@@ -36,10 +36,13 @@
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
+      "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
+      "N9_01_13_mercury_vs_water_pour": "8aa2c108f0b5a45231",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
-      "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7"
+      "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3"
     }
   },
   "previousRevisions": {
@@ -70,10 +73,8 @@
     "N9_02_E03_wind_aerodynamics_coherence": "7fb6318cb2a4f9761c",
     "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
     "N9_02_E02f_shadow_hand_cigarette": "c357f6cc658c650469",
-    "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
     "N9_01_11c_espresso_vs_milk": "1a0e1852aaff92a30d",
     "N9_01_12b_syrup_vs_motor_oil": "0dd9a62b1bd3ea87bb",
-    "N9_01_13_mercury_vs_water_pour": "54d6dfdb829f86dd9d",
     "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
     "N9_01_14c_batter_vs_whipped_cream": "dca9f4c400c5050eb0",
     "N9_01_15a1_immiscible_vs_miscible": "be8ca4d3d9d71802f4",
@@ -82,7 +83,6 @@
     "N9_02_E02e_lighter_ignites_cigarette": "7df07119bf7c4c596b",
     "N9_02_E02g_causal_ignition_chain": "06b7ab54986182d291",
     "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
-    "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69",
     "N9_04_D42d_vanilla_vs_patchA_compare": "55eb57a64c93e372b3"
   },
   "groups": {
@@ -2736,8 +2736,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "ba1bf428359e629b7a",
-      "mediaRevision": "2ccc9f313989e9395524db274607f26cced9e35c",
+      "rev": "e5f0c92541cc5d4401",
+      "mediaRevision": "9d73ca302d1d45a4149bc6dee44a7f26358b828d",
       "tags": [
         "fluid_pure_water",
         "纯水",
@@ -2809,8 +2809,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "54d6dfdb829f86dd9d",
-      "mediaRevision": "2ccc9f313989e9395524db274607f26cced9e35c",
+      "rev": "8aa2c108f0b5a45231",
+      "mediaRevision": "9d73ca302d1d45a4149bc6dee44a7f26358b828d",
       "tags": [
         "fluid_pure_water",
         "纯水",
@@ -3043,11 +3043,11 @@
         "zh": "同时提起套筒，比较干砂和面粉摊开的范围。薄刃掠过面粉堆顶，松粉沿沟边滑落。",
         "en": "Lift both molds and compare how far sand and dry flour spread. A blade rakes the flour, leaving a groove as loose powder slips down the edges."
       },
-      "rev": "26f459250c5b809d69",
+      "rev": "c07a55cc83234c62e3",
       "width": 1280,
       "height": 720,
       "seconds": 7.0,
-      "mediaRevision": "9a54b99afcb56ba893d862330d0c19c5fd4f5771"
+      "mediaRevision": "9d73ca302d1d45a4149bc6dee44a7f26358b828d"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
