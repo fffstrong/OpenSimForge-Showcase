@@ -39,19 +39,19 @@
       "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
       "N9_04_U1e_denim_jacket_fold_rtx": "3e50e706055702dc39",
       "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
-      "N9_03_G43_franka_brimming_coffee_beans_scoop": "5dc812ead406f4d480",
       "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172",
       "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2",
-      "N9_03_G46_franka_potted_soil_excavation": "4c315996925e3382a8",
       "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "a5f88ea6090773adfb",
       "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e",
       "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
-      "N9_03_G32_dry_vs_wet_sand_cleavage": "01952979aaf8cfbc8b",
       "N9_03_G34b_hot_water_sugar_dissolution": "f7924b8222cfa447f2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae",
       "N9_P2_04_nonconvex_socket_insert": "f022a20e7569b2e504",
-      "N9_04_F2_velvet_draw": "2270954c528120326a"
+      "N9_04_F2_velvet_draw": "2270954c528120326a",
+      "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
+      "N9_03_G46_franka_potted_soil_excavation": "52c72399686162c0cb",
+      "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "3beef90a5b421b6cee"
     }
   },
   "previousRevisions": {
@@ -567,14 +567,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "钢铲卷起潮湿的土团，翻入浅盘。镜头回到陶盆时，留意铲痕两侧的土壁。",
-        "en": "A steel scoop lifts damp soil into a shallow tray. Watch how the sides of the trench hold up after the scoop leaves."
+        "zh": "钢铲卷起潮湿的土团，翻入浅盘。镜头回到陶盆后，观察静置时铲痕两侧的土壁。",
+        "en": "A steel scoop lifts damp soil into a shallow tray. Watch the walls of the trench settle after the scoop leaves."
       },
-      "rev": "4c315996925e3382a8",
+      "rev": "52c72399686162c0cb",
       "width": 1280,
       "height": 720,
-      "seconds": 8.2,
-      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
+      "seconds": 9.0,
+      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
     },
     {
       "id": "N9_04_U2_sliding_curtain_pull_wind_rtx",
@@ -1674,14 +1674,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "深勺从罐中舀起烘焙豆。勺口翻下时，观察椭圆豆粒如何相互挤压、翻滚，最后堆在瓷碗中。",
+        "zh": "深勺从罐中舀起烘焙豆。勺口翻下时，观察椭圆豆粒如何相互挤压、翻滚，最后在瓷碗中停稳。",
         "en": "Watch the oval beans jostle in the scoop, tumble over its lip and settle in the porcelain bowl."
       },
-      "rev": "5dc812ead406f4d480",
+      "rev": "d13be5d97b8791de7f",
       "width": 1280,
       "height": 720,
-      "seconds": 5.33,
-      "mediaRevision": "509b6c86d22584bd5c33b4feaec8ef262661abbb"
+      "seconds": 8.13,
+      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -1949,14 +1949,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "两筒各装 54,000 颗粒子。提筒后比较干砂与含水率 8% 的湿砂，再看双刀撤走后哪边还能留下切面。",
+        "zh": "两筒各装 54,000 颗粒子。提筒后比较干砂与含水率 8% 的湿砂，再看双刀撤走后，哪一侧能保留切面。",
         "en": "Each mold holds 54,000 particles. Compare dry sand with sand at 8% moisture as the molds lift and the blades withdraw."
       },
-      "rev": "01952979aaf8cfbc8b",
+      "rev": "5088611844564c603b",
       "width": 1280,
       "height": 720,
-      "seconds": 4.67,
-      "mediaRevision": "7f0e902865f97ee22e0d5a1b17295170f0a7b69c"
+      "seconds": 6.6,
+      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
     },
     {
       "id": "N9_03_G34_sizzling_oil_droplets",
@@ -2015,14 +2015,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "两份样品都没有加水。干砂散开后，看看面粉如何抱团，以及薄刃侧推后留下的断面。",
+        "zh": "两份样品都没有加水。干砂散开后，看看面粉如何抱团，以及薄刃侧推后留下的断面如何稳定下来。",
         "en": "Both samples are dry. Compare the spread of the sand with the way flour clings together as the blade pushes through."
       },
-      "rev": "a5f88ea6090773adfb",
+      "rev": "3beef90a5b421b6cee",
       "width": 1280,
       "height": 720,
-      "seconds": 4.5,
-      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
+      "seconds": 7.0,
+      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
