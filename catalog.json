@@ -28,7 +28,8 @@
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "40fea2e8456c6a153c",
       "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
-      "N9_04_R41h_harness_routing": "54700382df60fd2dd0"
+      "N9_04_R41h_harness_routing": "54700382df60fd2dd0",
+      "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63"
     }
   },
   "previousRevisions": {
@@ -133,24 +134,27 @@
     {
       "id": "N9_04_R41b_climbing_knot",
       "group": "cable",
-      "zh": "攀岩绳 · 双臂收紧预结",
-      "en": "Climbing rope · tightening a loose knot",
+      "zh": "攀岩绳 · 双臂从直绳打半结",
+      "en": "Climbing rope · tying a half knot",
       "tags": [
         "deform_climbing_rope",
+        "攀岩绳",
         "绳缆",
         "绳结",
-        "自接触",
-        "kernmantle"
+        "半结",
+        "双臂打结",
+        "kernmantle",
+        "half knot"
       ],
       "focus": {
-        "zh": "两臂向外拉紧预先打好的松结。看松爪后的交叉处，绳圈宽度从约 101 毫米缩到 26 毫米。",
-        "en": "The arms pull a pre-tied knot tight. Watch the crossing after release. The loop narrows from about 101 to 26 mm."
+        "zh": "从一根直绳开始，两处夹具固定中段。双臂交叉绳头，将一端从另一股下方送过，换抓后拉紧、松手。看近景里两股绳一上一下交叠，像系鞋带的第一步。",
+        "en": "Two fixtures hold the middle of a straight rope. The arms cross the ends, feed one underneath, regrasp, pull tight and release. Watch the two strands trade places, as in the first step of tying shoelaces."
       },
-      "rev": "1dd17f6f81b51bbb67",
+      "rev": "7e64a2162bafe54b63",
       "width": 1280,
       "height": 720,
-      "seconds": 7.0,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "seconds": 18.27,
+      "mediaRevision": "e97d1ab1be867af724ea2f9bb07eb766ae4dc876"
     },
     {
       "id": "N9_04_R41e_spring_recoil",
