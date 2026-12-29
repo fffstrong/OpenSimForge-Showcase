@@ -20,9 +20,6 @@
       "N9_01_15a2_mercury_water_oil_column": "bbb3de490ca5929086",
       "N9_01_15b_latte_stirring_rod": "10743722c6b0344901",
       "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f",
-      "N9_03_G31a_brass_hourglass_beverloo": "a29e3a59987a43a8ed",
-      "N9_03_G32_dry_vs_wet_sand_cleavage": "0ce09e5bc797cc9893",
-      "N9_03_G34b_hot_water_sugar_dissolution": "74a5fec15756dcda02",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
       "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
@@ -49,11 +46,13 @@
       "N9_03_G46_franka_potted_soil_excavation": "4c315996925e3382a8",
       "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "a5f88ea6090773adfb",
-      "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e"
+      "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e",
+      "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
+      "N9_03_G32_dry_vs_wet_sand_cleavage": "01952979aaf8cfbc8b",
+      "N9_03_G34b_hot_water_sugar_dissolution": "f7924b8222cfa447f2"
     }
   },
   "previousRevisions": {
-    "N9_03_G32_dry_vs_wet_sand_cleavage": "2949bf19b8d4cb4f7d",
     "N9_04_F3_jelly_press": "8c5669b70a936d69cf",
     "N9_04_U3_pudding_unmold_plate_rtx": "5fe6c9aea4db79ca5a",
     "N9_04_U4_mpm_clay_pinch_rtx": "0473a658bd0406bc69",
@@ -676,13 +675,24 @@
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
       "group": "grain",
-      "zh": "黄铜沙漏",
-      "en": "Brass hourglass",
-      "seconds": 8.5,
+      "zh": "干石英砂 · 沙漏里的细流",
+      "en": "Dry quartz · Hourglass flow",
+      "tags": [
+        "granular_dry_quartz",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "机械臂将沙漏翻转半周。看细砂穿过窄颈，再沿下方砂锥的斜面滑落。",
+        "en": "The arm inverts the hourglass. Follow the stream through the neck and down the slopes of the growing cone."
+      },
+      "rev": "5d078c6f546cb46d6a",
       "width": 1280,
       "height": 720,
-      "rev": "a29e3a59987a43a8ed",
-      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
+      "seconds": 8.5,
+      "mediaRevision": "7f0e902865f97ee22e0d5a1b17295170f0a7b69c"
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
@@ -1135,13 +1145,24 @@
     {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
       "group": "grain",
-      "zh": "干湿砂切分",
-      "en": "Cutting dry and wet sand",
-      "seconds": 4.67,
+      "zh": "湿砂 · 脱模与切分",
+      "en": "Wet sand · Holding a cut",
+      "tags": [
+        "granular_wet_sand",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "两筒各装 54,000 颗粒子。提筒后比较干砂与含水率 8% 的湿砂，再看双刀撤走后哪边还能留下切面。",
+        "en": "Each mold holds 54,000 particles. Compare dry sand with sand at 8% moisture as the molds lift and the blades withdraw."
+      },
+      "rev": "01952979aaf8cfbc8b",
       "width": 1280,
       "height": 720,
-      "rev": "0ce09e5bc797cc9893",
-      "mediaRevision": "71fc84fdfe2a55d1c6cbee8e1b252bfbb8bc7ebd"
+      "seconds": 4.67,
+      "mediaRevision": "7f0e902865f97ee22e0d5a1b17295170f0a7b69c"
     },
     {
       "id": "N9_03_G34_sizzling_oil_droplets",
@@ -1168,13 +1189,24 @@
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
       "group": "grain",
-      "zh": "热水溶糖",
-      "en": "Dissolving sugar",
-      "seconds": 10.2,
+      "zh": "原糖晶体 · 热水溶解",
+      "en": "Raw sugar · Dissolving in hot water",
+      "tags": [
+        "granular_dissolving_sugar",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "机械臂把 78°C 的水倒入烧杯。对照底部浸湿变深的石英砂，看有棱角的糖晶逐渐缩小。",
+        "en": "The arm pours water at 78°C into the beaker. The sugar crystals shrink while the quartz underneath darkens and remains visible."
+      },
+      "rev": "f7924b8222cfa447f2",
       "width": 1280,
       "height": 720,
-      "rev": "74a5fec15756dcda02",
-      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
+      "seconds": 10.2,
+      "mediaRevision": "7f0e902865f97ee22e0d5a1b17295170f0a7b69c"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
