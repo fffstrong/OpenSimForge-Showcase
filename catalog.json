@@ -1,7 +1,8 @@
 {
   "latest": {
     "added": {
-      "N9_03_G46_franka_potted_soil_excavation": "9b8e58778a6d383de7"
+      "N9_03_G46_franka_potted_soil_excavation": "9b8e58778a6d383de7",
+      "N9_04_U1f_utility_shorts_fold": "ed66846dfa37fc0f49"
     },
     "updated": {
       "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
@@ -29,7 +30,10 @@
       "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
       "N9_04_R41h_harness_routing": "54700382df60fd2dd0",
-      "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63"
+      "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
+      "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
+      "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
+      "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e"
     }
   },
   "previousRevisions": {
@@ -544,8 +548,8 @@
       "seconds": 5.1,
       "width": 1280,
       "height": 720,
-      "rev": "e95bf2b9934db82b32",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "cfbcabbb7018bd1d04",
+      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
     },
     {
       "id": "N9_P2_02_glass_bottle_drop",
@@ -638,13 +642,24 @@
     {
       "id": "N9_04_U1c_sculpted_trousers_fold_gl",
       "group": "fabric",
-      "zh": "折叠牛仔长裤",
+      "zh": "双臂叠牛仔长裤",
       "en": "Folding jeans",
-      "seconds": 6.0,
+      "seconds": 6.93,
       "width": 1280,
       "height": 720,
-      "rev": "cfd7fa1f92efcf362b",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "faece266ddffbdb2e3",
+      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
+    },
+    {
+      "id": "N9_04_U1f_utility_shorts_fold",
+      "group": "fabric",
+      "zh": "双臂叠卡其工装短裤",
+      "en": "Folding cargo shorts",
+      "rev": "ed66846dfa37fc0f49",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.93,
+      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
     },
     {
       "id": "N9_02_E03_wind_aerodynamics_coherence",
@@ -671,13 +686,13 @@
     {
       "id": "N9_04_U1d_sculpted_skirt_fold_gl",
       "group": "fabric",
-      "zh": "折叠百褶裙",
-      "en": "Folding a pleated skirt",
-      "seconds": 6.0,
+      "zh": "双臂叠碎花裙",
+      "en": "Folding a floral skirt",
+      "seconds": 6.93,
       "width": 1280,
       "height": 720,
-      "rev": "1f8596c0650e079fc6",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "63d63afe6e929a4d1e",
+      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
     },
     {
       "id": "N9_04_P12_wide_refill",
