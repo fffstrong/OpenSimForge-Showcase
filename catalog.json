@@ -37,7 +37,7 @@
       "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
       "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
       "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
-      "N9_04_U1e_denim_jacket_fold_rtx": "f8fd0dccc23cdf5d8c",
+      "N9_04_U1e_denim_jacket_fold_rtx": "3e50e706055702dc39",
       "N9_P2_04_nonconvex_socket_insert": "d0f87b0c22b0e99686",
       "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "5dc812ead406f4d480",
@@ -861,11 +861,11 @@
       "group": "fabric",
       "zh": "折叠牛仔夹克",
       "en": "Folding a denim jacket",
-      "seconds": 11.4,
+      "seconds": 15.13,
       "width": 1280,
       "height": 720,
-      "rev": "f8fd0dccc23cdf5d8c",
-      "mediaRevision": "a674fade1133286a8134df6733d3ed6867225295"
+      "rev": "3e50e706055702dc39",
+      "mediaRevision": "a2fa003308abb247fe22a529d33328e0cddcada1"
     },
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
