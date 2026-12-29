@@ -41,11 +41,11 @@
       "N9_04_P2_soft_bag_filled_compare": "32a007e41ec85175a6",
       "N9_04_P8_plastic_bag_mass_scaling_compare": "74e69d64f5a83951a0",
       "N9_04_P9_tearable_foil_bag_compare": "c49dec8a1ec1a7ef65",
-      "N9_04_P14_crisps_pour": "469a8cb3623652d5ec",
-      "N9_04_D43c_vanilla_vs_patchD_compare": "b84a1663c741911a81",
       "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
       "N9_04_U3_pudding_unmold_plate_rtx": "9894898a4cd12c5c58",
-      "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504"
+      "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
+      "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
+      "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a"
     }
   },
   "previousRevisions": {
@@ -201,14 +201,14 @@
         "packaging"
       ],
       "focus": {
-        "zh": "观察袋壁受压鼓起，锯齿封口撕破后卸压。双爪撤离，托架倾转，15 片薯片落入碗中。",
-        "en": "Watch the film bulge under pressure and vent as the serrated seal tears. Once the grippers move clear, the fixture tips 15 chips into the bowl."
+        "zh": "双爪撕开锯齿封口，袋内卸压。夹爪撤离后，托架升起、平移并倾转，15 片薯片靠重力落入碗中。",
+        "en": "The serrated seam tears and the bag vents. Once both hands clear the bag, a motorized tray lifts, slides and tilts it so all 15 chips fall into the bowl."
       },
-      "rev": "469a8cb3623652d5ec",
+      "rev": "5c02f654b52db317c5",
       "width": 1280,
       "height": 720,
       "seconds": 10.67,
-      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+      "mediaRevision": "846928219ef89b4e24f2e9c5dc554359524190e4"
     },
     {
       "id": "N9_04_D43c_vanilla_vs_patchD_compare",
@@ -222,14 +222,14 @@
         "packaging"
       ],
       "focus": {
-        "zh": "第一次按压时袋内密封，夹爪抬起后袋身回弹。开阀排气后再按一次，比较松开后的形状。",
-        "en": "The sealed cushion rebounds after the first press. Compare its shape after the valve opens and the gripper presses again."
+        "zh": "夹爪按压密封气袋，抬起后袋身回弹。观察夹爪撤离后，气袋如何随单向阀缓慢排气而逐渐变扁。",
+        "en": "The sealed cushion rebounds as the gripper lifts. Watch the film gradually settle onto the table as air escapes through a one-way valve."
       },
-      "rev": "b84a1663c741911a81",
+      "rev": "87ad8b89ca1a16c92a",
       "width": 1280,
       "height": 720,
       "seconds": 6.4,
-      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+      "mediaRevision": "846928219ef89b4e24f2e9c5dc554359524190e4"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
