@@ -35,7 +35,13 @@
       "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
       "N9_04_U1_tailored_shirt_fold_rtx": "17e7d73eea68c3ad16",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "14ba1b97638f96d377",
-      "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee"
+      "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee",
+      "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
+      "N9_04_P2_soft_bag_filled_compare": "32a007e41ec85175a6",
+      "N9_04_P8_plastic_bag_mass_scaling_compare": "74e69d64f5a83951a0",
+      "N9_04_P9_tearable_foil_bag_compare": "c49dec8a1ec1a7ef65",
+      "N9_04_P14_crisps_pour": "469a8cb3623652d5ec",
+      "N9_04_D43c_vanilla_vs_patchD_compare": "b84a1663c741911a81"
     }
   },
   "previousRevisions": {
@@ -94,15 +100,130 @@
   ],
   "demos": [
     {
-      "id": "N9_04_P14_crisps_pour",
+      "id": "N9_04_P4_stiff_bag_filled_compare",
       "group": "bag",
-      "zh": "撕袋倒薯片",
-      "en": "Tear and pour",
-      "seconds": 10.67,
+      "zh": "硬包装袋 · 装载搬运",
+      "en": "Stiff pouch · Loaded transfer",
+      "tags": [
+        "bag_stiff_foil_kraft_bag",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "观察夹爪捏合袋口时的折痕，再看放下后袋身能否保持直立。",
+        "en": "Watch the mouth crease as the gripper closes, then check how the pouch stands after release."
+      },
+      "rev": "9c0fcea4693eb91fba",
       "width": 1280,
       "height": 720,
-      "rev": "b7c1bd16c7b0f2cab4",
-      "mediaRevision": "c68ad595e952f0a340d27fb7a9715914052d7a6b"
+      "seconds": 6.5,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+    },
+    {
+      "id": "N9_04_P2_soft_bag_filled_compare",
+      "group": "bag",
+      "zh": "软包装袋 · 装载搬运",
+      "en": "Soft pouch · Loaded transfer",
+      "tags": [
+        "bag_soft_ldpe_pouch",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "同样装入苹果、纸盒和饮料罐，观察软膜如何贴住载荷，以及松爪后袋壁的变化。",
+        "en": "With the same apple, carton and can, watch the flexible film wrap the load and fold after release."
+      },
+      "rev": "32a007e41ec85175a6",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.5,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+    },
+    {
+      "id": "N9_04_P8_plastic_bag_mass_scaling_compare",
+      "group": "bag",
+      "zh": "塑料袋 · 三档负重",
+      "en": "Carrier bag · Three loads",
+      "tags": [
+        "bag_hdpe_plastic_tshirt_bag",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "从左到右分别装入 180 克、900 克和 3 千克砝码。比较袋底下垂和提手拉伸。演示关闭了超载破坏。",
+        "en": "Compare bottom sag and handle stretch under 180 g, 900 g and 3 kg, from left to right. Overload failure is disabled."
+      },
+      "rev": "74e69d64f5a83951a0",
+      "width": 1928,
+      "height": 584,
+      "seconds": 5.5,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+    },
+    {
+      "id": "N9_04_P9_tearable_foil_bag_compare",
+      "group": "bag",
+      "zh": "横撕包装袋 · 撕下封条",
+      "en": "Scored pouch · Peel the seal",
+      "tags": [
+        "bag_tearable_foil_pouch",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "双爪夹住密封袋，袋内表压升高。侧边缺口撕穿后卸压，右爪将封条放到绿色垫上。",
+        "en": "The squeeze raises the sealed pouch’s internal pressure. The cut vents it as the right gripper peels the strip onto the green pad."
+      },
+      "rev": "c49dec8a1ec1a7ef65",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.8,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+    },
+    {
+      "id": "N9_04_P14_crisps_pour",
+      "group": "bag",
+      "zh": "薯片袋 · 撕角倾倒",
+      "en": "Snack bag · Tear and pour",
+      "tags": [
+        "bag_tearable_crisps",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "观察袋壁受压鼓起，锯齿封口撕破后卸压。双爪撤离，托架倾转，15 片薯片落入碗中。",
+        "en": "Watch the film bulge under pressure and vent as the serrated seal tears. Once the grippers move clear, the fixture tips 15 chips into the bowl."
+      },
+      "rev": "469a8cb3623652d5ec",
+      "width": 1280,
+      "height": 720,
+      "seconds": 10.67,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+    },
+    {
+      "id": "N9_04_D43c_vanilla_vs_patchD_compare",
+      "group": "bag",
+      "zh": "充气袋 · 回弹与放气",
+      "en": "Air cushion · Rebound and vent",
+      "tags": [
+        "deform_pneumatic_pillow",
+        "包装袋",
+        "柔性物体",
+        "packaging"
+      ],
+      "focus": {
+        "zh": "第一次按压时袋内密封，夹爪抬起后袋身回弹。开阀排气后再按一次，比较松开后的形状。",
+        "en": "The sealed cushion rebounds after the first press. Compare its shape after the valve opens and the gripper presses again."
+      },
+      "rev": "b84a1663c741911a81",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.4,
+      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
@@ -387,17 +508,6 @@
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
-      "id": "N9_04_P11_tearable_chips_bag_compare",
-      "group": "bag",
-      "zh": "锯齿袋口斜撕",
-      "en": "Diagonal tear",
-      "seconds": 6.8,
-      "width": 1280,
-      "height": 720,
-      "rev": "ecfc356c374394ae2c",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_04_U4_mpm_clay_pinch_rtx",
       "group": "soft",
       "zh": "夹捏陶土",
@@ -462,17 +572,6 @@
       "height": 720,
       "rev": "10743722c6b0344901",
       "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363"
-    },
-    {
-      "id": "N9_04_P7_plastic_bag_unseen_rigids",
-      "group": "bag",
-      "zh": "塑料袋搬运异形物体",
-      "en": "Carrying irregular objects",
-      "seconds": 7.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "b4adb0092c91b20596",
-      "mediaRevision": "7b54bfac770ab50b04209d983ce42be731387e4e"
     },
     {
       "id": "N9_08_C85_flagship_cooking_franka",
@@ -585,17 +684,6 @@
       "mediaRevision": "e015b7115760de4d97c1dee944aef273381c86a4"
     },
     {
-      "id": "N9_04_P13_kraft_sack",
-      "group": "bag",
-      "zh": "方底牛皮纸袋",
-      "en": "Kraft paper sack",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "cef8960f23e7df6e51",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_P1_03_drawer_slide",
       "group": "joint",
       "zh": "抽屉推拉",
@@ -671,17 +759,6 @@
       "height": 720,
       "rev": "63d63afe6e929a4d1e",
       "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
-    },
-    {
-      "id": "N9_04_P12_wide_refill",
-      "group": "bag",
-      "zh": "宽口补充袋",
-      "en": "Wide refill pouch",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "34209cde58f2965934",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
@@ -948,105 +1025,6 @@
       "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
-      "id": "N9_04_P1_soft_bag_empty_compare",
-      "group": "bag",
-      "zh": "软包装空袋搬运",
-      "en": "Empty flexible pouch",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "8e8c337da219a44b5d",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P2_soft_bag_filled_compare",
-      "group": "bag",
-      "zh": "软包装装载搬运",
-      "en": "Loaded flexible pouch",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "0b98d193a9e06326a8",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P3_stiff_bag_empty_compare",
-      "group": "bag",
-      "zh": "硬包装空袋搬运",
-      "en": "Empty stiff pouch",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "881a845e29765ecb2e",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P4_stiff_bag_filled_compare",
-      "group": "bag",
-      "zh": "硬包装装载搬运",
-      "en": "Loaded stiff pouch",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "8bc05f48f88b425056",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P5_plastic_bag_empty_compare",
-      "group": "bag",
-      "zh": "双臂展开塑料袋",
-      "en": "Opening a plastic bag",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "cdb6d44a862129c462",
-      "mediaRevision": "e015b7115760de4d97c1dee944aef273381c86a4"
-    },
-    {
-      "id": "N9_04_P6_plastic_bag_filled_compare",
-      "group": "bag",
-      "zh": "塑料袋装载与提起",
-      "en": "Lifting a loaded bag",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "40b0e2acdf5b8fe097",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P8_plastic_bag_mass_scaling_compare",
-      "group": "bag",
-      "zh": "塑料袋负重对比",
-      "en": "Plastic bag load test",
-      "seconds": 5.5,
-      "width": 1928,
-      "height": 584,
-      "rev": "ccf6190b5777743e78",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P9_tearable_foil_bag_compare",
-      "group": "bag",
-      "zh": "撕开铝箔复合袋",
-      "en": "Tearing foil packaging",
-      "seconds": 6.8,
-      "width": 1280,
-      "height": 720,
-      "rev": "1cb8b76a0eac30d221",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_P10_tearable_pe_bag_compare",
-      "group": "bag",
-      "zh": "撕开印刷薄膜袋",
-      "en": "Tearing a printed pouch",
-      "seconds": 6.8,
-      "width": 1280,
-      "height": 720,
-      "rev": "31e29d215a9f66e0e6",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
       "group": "fabric",
       "zh": "双臂聚拢毛巾",
@@ -1055,28 +1033,6 @@
       "width": 1280,
       "height": 720,
       "rev": "55eb57a64c93e372b3",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_D43b_vanilla_vs_patchD_compare",
-      "group": "bag",
-      "zh": "薄膜撕裂",
-      "en": "Film fracture",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "981cea482240983338",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_D43c_vanilla_vs_patchD_compare",
-      "group": "bag",
-      "zh": "气枕压缩与放气",
-      "en": "Air cushion deflation",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "15cddd43dbf57849fa",
       "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
     },
     {
