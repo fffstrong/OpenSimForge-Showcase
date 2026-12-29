@@ -210,3 +210,19 @@ li b{margin-right:24px;color:#cb4219;font:600 14px monospace}
   #focus{padding:6px 12px 0;font-size:13px}
   #player:has(#focus:not([hidden])) #film{max-height:max(130px,calc(94dvh - 188px))}
 }
+
+#contact:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:11px 22px 9px;background:#212327;font:500 13px/1.4 system-ui,sans-serif}
+#contact label{display:grid;grid-template-columns:1fr auto;gap:6px;color:#d8dbdf}
+#contact b{font-variant-numeric:tabular-nums;color:white}
+#contact progress{grid-column:1/-1;width:100%;height:4px;border:0;border-radius:4px;overflow:hidden;appearance:none;background:#46494e;--fill:#9dd6ea}
+#contact progress::-webkit-progress-bar{background:#46494e}
+#contact progress::-webkit-progress-value{background:var(--fill)}
+#contact progress::-moz-progress-bar{background:var(--fill)}
+#contact #forceBar{--fill:#ff9667}
+#contact[data-direction=in] #forceBar{--fill:#70dbc0}
+#player:has(#contact:not([hidden])) #film{max-height:max(120px,calc(94dvh - 316px))}
+@media(max-width:680px){#contact:not([hidden]){padding:10px 12px;gap:16px;font-size:12px}}
+@media(max-height:480px) and (orientation:landscape){
+  #contact:not([hidden]){padding-block:4px;font-size:12px}
+  #player:has(#contact:not([hidden])) #film{max-height:max(90px,calc(94dvh - 234px))}
+}

@@ -456,6 +456,47 @@ function translate() {
 function sequence() {
   text('#sequence', (playing + 1) + ' / ' + playlist.length);
 }
+// The axial reaction is signed along the outward normal of the socket.
+// Samples share the presentation clock of all three encodings.
+const readout = $('#contact');
+let contactFrame;
+function updateContact(seconds) {
+  const trace = playlist[playing]?.contact;
+  if (!trace || !player.open) return;
+  const i = Math.max(0, Math.min(trace.depthMm.length - 1, Math.floor(seconds * trace.hz + 1e-5)));
+  const force = trace.axialN[i];
+  const direction = force > 0 ? '↑ ' : force < 0 ? '↓ ' : '';
+  text('#travel', trace.depthMm[i].toFixed(1) + ' mm');
+  text('#reaction', direction + Math.abs(force).toFixed(2) + ' N');
+  $('#travelBar').value = trace.depthMm[i];
+  $('#forceBar').value = Math.abs(force);
+  readout.dataset.direction = force > 0 ? 'out' : force < 0 ? 'in' : '';
+}
+function stopContact() {
+  if (contactFrame !== undefined) film.cancelVideoFrameCallback(contactFrame);
+  contactFrame = undefined;
+  readout.hidden = true;
+}
+function showContact(d) {
+  stopContact();
+  if (!d.contact) return;
+  readout.hidden = false;
+  text('#travelLabel', lang === 'zh' ? '插入深度' : 'Depth');
+  text('#reactionLabel', lang === 'zh' ? '簧片轴向力' : 'Clip force');
+  $('#travelBar').max = d.contact.lengthMm;
+  $('#forceBar').max = d.contact.scaleN;
+  updateContact(0);
+  if (film.requestVideoFrameCallback) {
+    const frame = (_, meta) => {
+      if (!player.open || readout.hidden) return;
+      updateContact(meta.mediaTime);
+      contactFrame = film.requestVideoFrameCallback(frame);
+    };
+    contactFrame = film.requestVideoFrameCallback(frame);
+  }
+}
+film.addEventListener('seeked', () => updateContact(film.currentTime));
+if (!film.requestVideoFrameCallback) film.addEventListener('timeupdate', () => updateContact(film.currentTime));
 function showFilm(index) {
   clearTimeout(notice);
   playing = (index + playlist.length) % playlist.length;
@@ -472,6 +513,7 @@ function showFilm(index) {
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
   film.style.aspectRatio = d.width + ' / ' + d.height;
   movie.start(d);
+  showContact(d);
 }
 function openFilm(demo, list) {
   clearTimeout(intentTimer);
@@ -541,6 +583,7 @@ function setup(catalog) {
     };
     dialog.onclose = () => {
       if (dialog === player) {
+        stopContact();
         movie.stop();
         loadPosters();
       }
@@ -566,7 +609,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=74').then(r => {
+fetch('catalog.json?v=75').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
