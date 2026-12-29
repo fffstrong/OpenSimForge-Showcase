@@ -19,13 +19,7 @@
       "N9_01_12a_oil_vs_honey_viscosity": "7687246eacb0450d45",
       "N9_01_12b_syrup_vs_motor_oil": "0dd9a62b1bd3ea87bb",
       "N9_01_13_mercury_vs_water_pour": "54d6dfdb829f86dd9d",
-      "N9_01_14a_ketchup_vs_toothpaste_yield": "ee551c8c903ba44623",
       "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
-      "N9_01_14c_batter_vs_whipped_cream": "a520c06d8bff2a2d46",
-      "N9_01_15a1_immiscible_vs_miscible": "7f12a8387960d2a87d",
-      "N9_01_15a2_mercury_water_oil_column": "bbb3de490ca5929086",
-      "N9_01_15b_latte_stirring_rod": "10743722c6b0344901",
-      "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
       "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
@@ -59,7 +53,13 @@
       "N9_03_G34b_hot_water_sugar_dissolution": "5200e85d97c86fdce3",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69",
       "N9_06_M1_fridge": "72021940bfdfec268b",
-      "N9_06_M2_push_drawer": "24e5e75a9213bdad1c"
+      "N9_06_M2_push_drawer": "24e5e75a9213bdad1c",
+      "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
+      "N9_01_14c_batter_vs_whipped_cream": "dca9f4c400c5050eb0",
+      "N9_01_15a1_immiscible_vs_miscible": "be8ca4d3d9d71802f4",
+      "N9_01_15a2_mercury_water_oil_column": "4d552a7ab4a46c2c56",
+      "N9_01_15b_latte_stirring_rod": "add6bb2e75cb100190",
+      "N9_01_15c_soda_vs_cola_pour": "59b1d0116e9138e45a"
     }
   },
   "previousRevisions": {
@@ -69,7 +69,13 @@
     "N9_P1_05_m20_bolt": "6b417e13ea83ba8822",
     "N9_05_R56_brittle_porcelain_shatter": "fef7b3ce9c66706c5d",
     "N9_05_R56b_brittle_glass_bottle_shatter": "b207cbcfc929d2235e",
-    "N9_P2_04_nonconvex_socket_insert": "f022a20e7569b2e504"
+    "N9_P2_04_nonconvex_socket_insert": "f022a20e7569b2e504",
+    "N9_01_14a_ketchup_vs_toothpaste_yield": "ee551c8c903ba44623",
+    "N9_01_14c_batter_vs_whipped_cream": "a520c06d8bff2a2d46",
+    "N9_01_15a1_immiscible_vs_miscible": "7f12a8387960d2a87d",
+    "N9_01_15a2_mercury_water_oil_column": "bbb3de490ca5929086",
+    "N9_01_15b_latte_stirring_rod": "10743722c6b0344901",
+    "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f"
   },
   "groups": {
     "coupled": {
@@ -756,13 +762,13 @@
     {
       "id": "N9_01_15b_latte_stirring_rod",
       "group": "liquid",
-      "zh": "搅拌拿铁",
-      "en": "Stirring a latte",
-      "seconds": 7.0,
+      "zh": "牛奶注入咖啡与连续搅拌",
+      "en": "Milk dispersing in stirred espresso",
+      "seconds": 11.0,
       "width": 1280,
       "height": 720,
-      "rev": "10743722c6b0344901",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "add6bb2e75cb100190",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_espresso",
         "浓缩咖啡",
@@ -770,7 +776,11 @@
         "fluid_steamed_milk",
         "蒸汽奶泡",
         "Steamed milk"
-      ]
+      ],
+      "focus": {
+        "zh": "先看奶流，再看搅拌棒如何把深浅条纹卷入杯内。提棒后对照液面和侧壁的颜色。",
+        "en": "Follow the milk stream, then watch the rod draw streaks into the liquid. Compare the surface and side after withdrawal."
+      }
     },
     {
       "id": "N9_08_C85_flagship_cooking_franka",
@@ -2589,13 +2599,13 @@
     {
       "id": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "group": "liquid",
-      "zh": "番茄酱与牙膏",
-      "en": "Ketchup and toothpaste",
+      "zh": "番茄酱瓶与牙膏管",
+      "en": "Ketchup bottle and toothpaste tube",
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "ee551c8c903ba44623",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "d33853c29c105a2c9d",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_ketchup",
         "番茄酱",
@@ -2603,7 +2613,11 @@
         "fluid_toothpaste",
         "牙膏",
         "Toothpaste"
-      ]
+      ],
+      "focus": {
+        "zh": "左边的酱瓶倾斜后，番茄酱落在盘中摊开。右边的牙膏管沿 S 形出料。对比停止供料后的铺展和保形。管身为刚体，管内按活塞行程供料。",
+        "en": "The tilted bottle releases ketchup onto the plate. The toothpaste tube traces an S. Compare spreading and shape retention when flow stops. A piston meters paste inside the rigid tube."
+      }
     },
     {
       "id": "N9_04_U1c_sculpted_trousers_fold_gl",
@@ -2663,13 +2677,13 @@
     {
       "id": "N9_01_15c_soda_vs_cola_pour",
       "group": "liquid",
-      "zh": "苏打水与可乐",
-      "en": "Soda and cola foam",
+      "zh": "苏打水与可乐的气泡和泡沫",
+      "en": "Rising bubbles and surface foam in soda and cola",
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "b0cc6b785c1726a16f",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "59b1d0116e9138e45a",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_soda_water",
         "苏打水",
@@ -2677,7 +2691,11 @@
         "fluid_carbonated_cola",
         "可乐",
         "Cola"
-      ]
+      ],
+      "focus": {
+        "zh": "停倒后镜头靠近杯壁。先从侧面看杯内气泡上浮，再从上方看泡沫的覆盖和消散。气泡采用气液单向耦合模型。",
+        "en": "The camera moves close after pouring. Watch bubbles rise from the side, then compare foam coverage and decay from above. The gas model uses one-way coupling."
+      }
     },
     {
       "id": "N9_02_E02f_shadow_hand_cigarette",
@@ -2804,13 +2822,13 @@
     {
       "id": "N9_01_14c_batter_vs_whipped_cream",
       "group": "liquid",
-      "zh": "面糊与奶油裱花",
-      "en": "Batter and whipped cream",
+      "zh": "面糊壶与奶油裱花袋",
+      "en": "Batter jug and cream piping bag",
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "a520c06d8bff2a2d46",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "dca9f4c400c5050eb0",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_pancake_batter",
         "松饼面糊",
@@ -2818,18 +2836,22 @@
         "fluid_whipped_cream",
         "打发奶油",
         "Whipped cream"
-      ]
+      ],
+      "focus": {
+        "zh": "左边用带柄壶的导流嘴倒出面糊，右边用裱花袋沿螺旋挤出奶油。袋身为刚体，内部采用定量供料。",
+        "en": "The spouted jug pours batter beside a piping bag depositing a spiral. The bag has a rigid shell and a metered internal feed."
+      }
     },
     {
       "id": "N9_01_15a1_immiscible_vs_miscible",
       "group": "liquid",
-      "zh": "液体分层与混合",
-      "en": "Separation and mixing",
+      "zh": "原油与水分层，牛奶与咖啡混合",
+      "en": "Oil separates from water as milk mixes with coffee",
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "7f12a8387960d2a87d",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "be8ca4d3d9d71802f4",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_pure_water",
         "纯水",
@@ -2843,18 +2865,22 @@
         "fluid_crude_oil",
         "原油",
         "Crude oil"
-      ]
+      ],
+      "focus": {
+        "zh": "两侧起始液量相同。左边看油层回到水面，右边看牛奶进入咖啡后形成的浓度变化。这里没有搅拌。",
+        "en": "Both sides start with equal volumes. On the left, watch the oil return to the surface. On the right, watch milk disperse in espresso without stirring."
+      }
     },
     {
       "id": "N9_01_15a2_mercury_water_oil_column",
       "group": "liquid",
-      "zh": "三层密度柱",
-      "en": "Three-layer density column",
+      "zh": "水银、水与原油的三层界面",
+      "en": "Three layers of mercury, water and oil",
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "bbb3de490ca5929086",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "4d552a7ab4a46c2c56",
+      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
       "tags": [
         "fluid_pure_water",
         "纯水",
@@ -2865,7 +2891,11 @@
         "fluid_mercury",
         "水银",
         "Mercury"
-      ]
+      ],
+      "focus": {
+        "zh": "先倒入水银，再倒入原油。最后从侧面看中央界面与杯壁附近的弯曲。接触角未经实物标定。",
+        "en": "Mercury enters the water first, then oil. The final side view shows the central interface and curvature near the wall. Contact angles are approximate."
+      }
     },
     {
       "id": "N9_02_E02c_lighter_alcohol_torch",
@@ -3068,8 +3098,8 @@
       "en": "Steamed milk",
       "demo": "N9_01_15b_latte_stirring_rod",
       "focus": {
-        "zh": "观察浅色奶泡注入咖啡后，搅拌棒怎样把分界线拉成旋纹。",
-        "en": "Follow the pale milk foam as the stirrer draws it into the espresso."
+        "zh": "看浅色奶流进入咖啡后怎样形成旋纹，提棒时观察液面能否保持均匀。",
+        "en": "Follow the pale stream into the espresso, then watch the surface as the rod leaves."
       }
     },
     {
@@ -3118,8 +3148,8 @@
       "en": "Crude oil",
       "demo": "N9_01_15a2_mercury_water_oil_column",
       "focus": {
-        "zh": "看深色原油在清水上方形成独立液层。",
-        "en": "Watch the dark crude oil form a separate layer above the water."
+        "zh": "左杯中，原油冲入水中再浮到上层。对比右杯中牛奶的扩散。",
+        "en": "Watch oil enter the water on the left and return to the surface. Compare it with the milk on the right."
       }
     },
     {
@@ -3138,8 +3168,8 @@
       "en": "Ketchup",
       "demo": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "focus": {
-        "zh": "左侧是番茄酱。观察拍击后流动和停止受力后的堆积。",
-        "en": "Left side. Watch the ketchup flow after a tap and form a mound."
+        "zh": "左边的收肩瓶倾斜后，注意番茄酱怎样通过窄口落到盘中。",
+        "en": "On the left, watch ketchup pass through the narrow neck and spread across the plate."
       }
     },
     {
@@ -3148,8 +3178,8 @@
       "en": "Toothpaste",
       "demo": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "focus": {
-        "zh": "右侧是牙膏。看喷嘴移开后，条状膏体如何保留轮廓。",
-        "en": "Right side. Follow the toothpaste ridge after the nozzle moves away."
+        "zh": "右侧牙膏管沿 S 形移动。观察停挤后膏体保留的轮廓。刚性管身，活塞供料。",
+        "en": "The tube on the right traces an S. Watch the paste hold its shape after the metered feed stops. The shell is rigid."
       }
     },
     {
@@ -3168,8 +3198,8 @@
       "en": "Pancake batter",
       "demo": "N9_01_14c_batter_vs_whipped_cream",
       "focus": {
-        "zh": "左侧是面糊。看挤出的料线怎样合并、摊开。",
-        "en": "Left side. Watch the lines of batter merge and spread."
+        "zh": "左侧带柄壶倾斜，面糊沿导流嘴流出，在盘中逐渐摊开。",
+        "en": "Follow the stream from the spouted jug on the left as the batter spreads across the plate."
       }
     },
     {
@@ -3178,8 +3208,8 @@
       "en": "Whipped cream",
       "demo": "N9_01_14c_batter_vs_whipped_cream",
       "focus": {
-        "zh": "右侧是奶油。观察停挤后保留的螺旋和层高。",
-        "en": "Right side. Observe the spiral ridges after piping stops."
+        "zh": "看右侧裱花袋沿螺旋挤出奶油和提起后的形状。袋身为刚体，内部定量供料。",
+        "en": "Watch the piping bag trace a spiral, then lift away from the cream. The model uses a rigid bag with a metered feed."
       }
     },
     {
@@ -3198,8 +3228,8 @@
       "en": "Soda water",
       "demo": "N9_01_15c_soda_vs_cola_pour",
       "focus": {
-        "zh": "左侧是苏打水。看气泡上浮和停倒后的消散。",
-        "en": "Left side. Watch bubbles rise and dissipate after the pour."
+        "zh": "约 4 秒时看左杯内气泡的亮边，再看俯视下逐渐露出的透明液面。",
+        "en": "At about 4 s, follow the bright arcs of bubbles rising in the left glass. Watch clear patches open in the foam."
       }
     },
     {
@@ -3208,8 +3238,8 @@
       "en": "Cola",
       "demo": "N9_01_15c_soda_vs_cola_pour",
       "focus": {
-        "zh": "右侧是可乐。对比两杯泡沫层形成和消退的速度。",
-        "en": "Right side. Compare foam buildup and decay with soda water."
+        "zh": "约 4 秒时看右杯内上升的琥珀色亮弧。比较可乐和苏打水表面泡沫的消散速度。",
+        "en": "Around 4 s, watch the amber arcs rise in the right glass. Compare the two foam layers as they break up."
       }
     },
     {
