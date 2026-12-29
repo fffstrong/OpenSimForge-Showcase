@@ -2,6 +2,11 @@
   "latest": {
     "added": {},
     "updated": {
+      "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
+      "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
+      "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
+      "N9_P1_03_drawer_slide": "5e489890af0ff95566",
+      "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950"
     }
   },
@@ -35,8 +40,6 @@
     "N9_04_U2_sliding_curtain_pull_wind_rtx": "52ac28ddeb13c868f6",
     "N9_04_W1_velvet_curtain_wind": "81829247dbea19fef9",
     "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
-    "N9_P1_01_push_button_prototype": "77d259ed43afbd8e56",
-    "N9_P1_02_cabinet_hinge": "9d34b9cae07a2d0d75",
     "N9_03_G39_franka_magnet_iron_sand_separation": "39ca440f74c216b63b",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
     "N9_01_15b_latte_stirring_rod": "add6bb2e75cb100190",
@@ -51,13 +54,10 @@
     "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae",
     "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2",
     "N9_P2_04_nonconvex_socket_insert": "2416f2b22aefb72c49",
-    "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
     "N9_04_U1e_denim_jacket_fold_rtx": "3e50e706055702dc39",
     "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
     "N9_04_F2_velvet_draw": "2270954c528120326a",
-    "N9_P1_03_drawer_slide": "aa80c5178229e210b2",
     "N9_06_M1_fridge": "72021940bfdfec268b",
-    "N9_06_M2_push_drawer": "24e5e75a9213bdad1c",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
     "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
     "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
@@ -720,8 +720,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "77d259ed43afbd8e56",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "90232a2312f5dced4e",
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_P1_02_cabinet_hinge",
@@ -731,8 +731,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "9d34b9cae07a2d0d75",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "039b38ff90bf15b6a8",
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_03_G39_franka_magnet_iron_sand_separation",
@@ -2510,11 +2510,11 @@
         "zh": "螺母起始时已啮合。夹爪转动再反转，螺母沿轴向进退。转角与位移由 2.5 毫米螺距约束关联。",
         "en": "The nut starts engaged. As the gripper turns and reverses, a 2.5 mm pitch constraint couples the rotation to axial travel along the bolt."
       },
-      "rev": "e0519d9a75571d145d",
+      "rev": "9381cf3f803a078ccb",
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_04_U1e_denim_jacket_fold_rtx",
@@ -2568,8 +2568,8 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "rev": "aa80c5178229e210b2",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "5e489890af0ff95566",
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_06_M1_fridge",
@@ -2587,11 +2587,11 @@
       "group": "joint",
       "zh": "反弹抽屉 · 轻按与解锁",
       "en": "Push-to-open drawer · tap vs press",
-      "rev": "24e5e75a9213bdad1c",
+      "rev": "013180a96dbfb999dc",
       "width": 1280,
       "height": 720,
       "seconds": 8.27,
-      "mediaRevision": "5df79a4767864ffcf907d2bc4d46ad827bd9bb1f"
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_06_M3_stapler",
