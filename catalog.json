@@ -48,7 +48,8 @@
       "N9_P2_04_nonconvex_socket_insert": "d0f87b0c22b0e99686",
       "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "5dc812ead406f4d480",
-      "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172"
+      "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172",
+      "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2"
     }
   },
   "previousRevisions": {
@@ -57,7 +58,8 @@
     "N9_04_U3_pudding_unmold_plate_rtx": "5fe6c9aea4db79ca5a",
     "N9_04_U4_mpm_clay_pinch_rtx": "0473a658bd0406bc69",
     "N9_P2_04_nonconvex_socket_insert": "99b20dfd261cc66641",
-    "N9_P1_05_m20_bolt": "6b417e13ea83ba8822"
+    "N9_P1_05_m20_bolt": "6b417e13ea83ba8822",
+    "N9_05_R56_brittle_porcelain_shatter": "fef7b3ce9c66706c5d"
   },
   "groups": {
     "coupled": {
@@ -761,11 +763,6 @@
       "group": "rigid",
       "zh": "陶瓷杯 · 冲击破碎",
       "en": "Porcelain mug · impact fracture",
-      "seconds": 20.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "fef7b3ce9c66706c5d",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb",
       "tags": [
         "陶瓷杯",
         "porcelain mug",
@@ -773,9 +770,14 @@
         "碎瓷"
       ],
       "focus": {
-        "zh": "同一只夹爪依次释放两只瓷杯。左杯保持完整，右杯从更高处落下，碎片在桌面上独立翻滚、碰撞。",
-        "en": "The gripper releases two mugs in succession. The first stays intact. After the higher drop on the right, watch the porcelain fragments tumble and collide independently."
-      }
+        "zh": "夹爪先把左杯抬高约 7 厘米，松手后杯子保持完整。再把右杯抬高约 25 厘米。留意落地后杯把和杯底的碎片怎样翻滚、碰撞并停下。",
+        "en": "The left mug stays intact after a 7 cm lift and release. The gripper lifts the right mug about 25 cm. Watch pieces of the handle and base tumble, collide and come to rest."
+      },
+      "rev": "a114b1e3336401e7f2",
+      "seconds": 20.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "1eb9f4a63f927682b2d191854ea50eb0962009a8"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
