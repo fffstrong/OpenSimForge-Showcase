@@ -246,8 +246,8 @@
       "seconds": 4.67,
       "width": 1280,
       "height": 720,
-      "rev": "704515d099ae0e1f43",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "999f016e6ab8c8ebb2",
+      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
     },
     {
       "id": "N9_04_U3_pudding_unmold_plate_rtx",
@@ -320,11 +320,11 @@
       "group": "grain",
       "zh": "黄铜沙漏",
       "en": "Brass hourglass",
-      "seconds": 5.0,
+      "seconds": 8.5,
       "width": 1280,
       "height": 720,
-      "rev": "f42d61d2b28e8dff2d",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "a29e3a59987a43a8ed",
+      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
     },
     {
       "id": "N9_04_D41l_pu_air_tube",
@@ -791,22 +791,22 @@
       "group": "grain",
       "zh": "热油飞溅与糖溶解",
       "en": "Hot oil and dissolving sugar",
-      "seconds": 5.0,
+      "seconds": 9.0,
       "width": 1280,
       "height": 720,
-      "rev": "4df9e7cab215ccbe9d",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "0b179061edde2ce63f",
+      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
     },
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
       "group": "grain",
       "zh": "热水溶糖",
       "en": "Dissolving sugar",
-      "seconds": 3.83,
+      "seconds": 10.2,
       "width": 1280,
       "height": 720,
-      "rev": "f6d809c21779ea9707",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "74a5fec15756dcda02",
+      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
