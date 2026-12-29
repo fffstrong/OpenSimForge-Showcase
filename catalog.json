@@ -3,12 +3,16 @@
     "added": {},
     "updated": {
       "N9_04_P8_plastic_bag_mass_scaling_compare": "cf597082c09cd7be2d",
+      "N9_04_U1_tailored_shirt_fold_rtx": "476a7ce9942f6a9642",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
       "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
+      "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
+      "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
+      "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
       "N9_P1_03_drawer_slide": "5e489890af0ff95566",
@@ -24,7 +28,6 @@
     "N9_04_P9_tearable_foil_bag_compare": "c49dec8a1ec1a7ef65",
     "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
     "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
-    "N9_04_U1_tailored_shirt_fold_rtx": "52c281e09c0f842221",
     "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
     "N9_04_R41e_spring_recoil": "ecbcff9d5804149902",
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
@@ -45,7 +48,6 @@
     "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
     "N9_03_G39_franka_magnet_iron_sand_separation": "39ca440f74c216b63b",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
-    "N9_01_15b_latte_stirring_rod": "add6bb2e75cb100190",
     "N9_08_C85_flagship_cooking_franka": "f96d556333f2051ecc",
     "N9_04_U1b_sculpted_tshirt_fold_gl": "2797a4137cb573122f",
     "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
@@ -54,8 +56,6 @@
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
     "N9_05_R54_n52_pair": "ac72e9ee5313c956c4",
     "N9_05_R54_eddy_ring": "9f478cded72be408ff",
-    "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae",
-    "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2",
     "N9_04_U1e_denim_jacket_fold_rtx": "3e50e706055702dc39",
     "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
     "N9_04_F2_velvet_draw": "2270954c528120326a",
@@ -269,8 +269,12 @@
       "seconds": 13.4,
       "width": 1280,
       "height": 720,
-      "rev": "52c281e09c0f842221",
-      "mediaRevision": "3321dee5c6519147a0d02c16b9ac83adc5afccc1"
+      "rev": "476a7ce9942f6a9642",
+      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e",
+      "focus": {
+        "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
+        "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
+      }
     },
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
@@ -775,8 +779,8 @@
       "seconds": 11.0,
       "width": 1280,
       "height": 720,
-      "rev": "add6bb2e75cb100190",
-      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
+      "rev": "760bf50c8d343b4e03",
+      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e",
       "tags": [
         "fluid_espresso",
         "浓缩咖啡",
@@ -924,11 +928,11 @@
         "zh": "左瓶抬高约 7 厘米后落下，保持完整。右瓶抬高约 23 厘米后落下，撞击桌面时碎成 32 片。留意瓶颈和瓶身碎片的飞散方向。",
         "en": "The bottle on the left survives a 7 cm lift and release. After a 23 cm lift, the second bottle hits the table and breaks into 32 pieces. Watch where the neck and sidewall fragments land."
       },
-      "rev": "302634b8345c9298ae",
+      "rev": "39d55255d95d7ec2a7",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "fae614b58a403a386715ebdc8c52e71d9961687c"
+      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e"
     },
     {
       "id": "N9_05_R56_brittle_porcelain_shatter",
@@ -945,11 +949,11 @@
         "zh": "夹爪先把左杯抬高约 7 厘米，松手后杯子保持完整。再把右杯抬高约 25 厘米。留意落地后杯把和杯底的碎片怎样翻滚、碰撞并停下。",
         "en": "The left mug stays intact after a 7 cm lift and release. The gripper lifts the right mug about 25 cm. Watch pieces of the handle and base tumble, collide and come to rest."
       },
-      "rev": "a114b1e3336401e7f2",
+      "rev": "1032c75942ae1e4e87",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "1eb9f4a63f927682b2d191854ea50eb0962009a8"
+      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
