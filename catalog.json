@@ -15,8 +15,10 @@
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
+      "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
+      "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
       "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
@@ -26,7 +28,8 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
-      "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1"
+      "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
+      "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7"
     }
   },
   "previousRevisions": {
@@ -52,11 +55,9 @@
     "N9_03_G39_franka_magnet_iron_sand_separation": "39ca440f74c216b63b",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
     "N9_08_C85_flagship_cooking_franka": "f96d556333f2051ecc",
-    "N9_04_U1b_sculpted_tshirt_fold_gl": "2797a4137cb573122f",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
-    "N9_05_R54_eddy_ring": "9f478cded72be408ff",
     "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
     "N9_04_F2_velvet_draw": "2270954c528120326a",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
@@ -81,7 +82,6 @@
     "N9_02_E02g_causal_ignition_chain": "06b7ab54986182d291",
     "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
     "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
-    "N9_03_G34b_hot_water_sugar_dissolution": "5200e85d97c86fdce3",
     "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69",
     "N9_04_D42d_vanilla_vs_patchA_compare": "55eb57a64c93e372b3"
   },
@@ -813,8 +813,12 @@
       "seconds": 13.4,
       "width": 1280,
       "height": 720,
-      "rev": "2797a4137cb573122f",
-      "mediaRevision": "22d1c88bfab3bd16bdc03c75e04334456d7736d3"
+      "rev": "feae1b8f40d50040c3",
+      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c",
+      "focus": {
+        "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
+        "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
+      }
     },
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
@@ -907,11 +911,11 @@
         "zh": "开头用慢动作看上环沿玻璃杆落下、反弹。两环同极相对，铜套中的涡流使振幅逐渐减小。最后两环表面相隔约 17.5 毫米。",
         "en": "The opening shows the first rebounds in slow motion. Like poles repel along the glass guide. Eddy currents in the copper sleeve damp the oscillations until the magnet faces settle about 17.5 mm apart."
       },
-      "rev": "9f478cded72be408ff",
+      "rev": "1f76e157cd335bc8a2",
       "seconds": 9.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
+      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c"
     },
     {
       "id": "N9_05_R56b_brittle_glass_bottle_shatter",
@@ -3017,11 +3021,11 @@
         "zh": "机械臂把 78°C 的热水倒在糖晶上。看水流冲开晶粒，晶粒逐渐缩小，最后露出透明杯底。",
         "en": "The arm pours water at 78°C over sugar crystals. Watch the flow scatter the grains as they shrink and the glass bottom clears."
       },
-      "rev": "5200e85d97c86fdce3",
+      "rev": "fd840cdd16ea7461f7",
       "width": 1280,
       "height": 720,
       "seconds": 10.2,
-      "mediaRevision": "9a54b99afcb56ba893d862330d0c19c5fd4f5771"
+      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
