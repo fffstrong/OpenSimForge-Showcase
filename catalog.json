@@ -2,7 +2,11 @@
   "latest": {
     "added": {},
     "updated": {
+      "N9_04_P8_plastic_bag_mass_scaling_compare": "cf597082c09cd7be2d",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
+      "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
+      "N9_01_17_soft_serve": "10b5f794565eba08ec",
+      "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
@@ -17,13 +21,11 @@
   "previousRevisions": {
     "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
     "N9_04_P2_soft_bag_filled_compare": "32a007e41ec85175a6",
-    "N9_04_P8_plastic_bag_mass_scaling_compare": "74e69d64f5a83951a0",
     "N9_04_P9_tearable_foil_bag_compare": "c49dec8a1ec1a7ef65",
     "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
     "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
     "N9_04_U1_tailored_shirt_fold_rtx": "52c281e09c0f842221",
     "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
-    "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
     "N9_04_R41e_spring_recoil": "ecbcff9d5804149902",
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
     "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
@@ -35,8 +37,6 @@
     "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
     "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
     "N9_01_16_glue": "b24dc50b8768afd180",
-    "N9_01_17_soft_serve": "e78d0811dd0849d8ce",
-    "N9_01_17_soft_serve_section": "ebecf1f81ded36c5a3",
     "N9_01_12a_oil_vs_honey_viscosity": "7687246eacb0450d45",
     "N9_08_C85b_stove_knob_contact_searing": "4e8578614df86a0aad",
     "N9_03_G46_franka_potted_soil_excavation": "52c72399686162c0cb",
@@ -192,11 +192,11 @@
         "zh": "从左到右分别装入 180 克、900 克和 3 千克砝码。比较袋底下垂和提手拉伸。演示关闭了超载破坏。",
         "en": "Compare bottom sag and handle stretch under 180 g, 900 g and 3 kg, from left to right. Overload failure is disabled."
       },
-      "rev": "74e69d64f5a83951a0",
+      "rev": "cf597082c09cd7be2d",
       "width": 1928,
       "height": 584,
       "seconds": 5.5,
-      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
     },
     {
       "id": "N9_04_P9_tearable_foil_bag_compare",
@@ -324,11 +324,11 @@
         "zh": "从一根直绳开始，两处夹具固定中段。双臂交叉绳头，将一端从另一股下方送过，换抓后拉紧、松手。看近景里两股绳一上一下交叠，像系鞋带的第一步。",
         "en": "Two fixtures hold the middle of a straight rope. The arms cross the ends, feed one underneath, regrasp, pull tight and release. Watch the two strands trade places, as in the first step of tying shoelaces."
       },
-      "rev": "7e64a2162bafe54b63",
+      "rev": "63b66f1c6cb9384a2e",
       "width": 1280,
       "height": 720,
       "seconds": 18.27,
-      "mediaRevision": "e97d1ab1be867af724ea2f9bb07eb766ae4dc876"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
     },
     {
       "id": "N9_04_R41e_spring_recoil",
@@ -583,7 +583,7 @@
         "zh": "夹爪靠接触抓起杯子，倒置后回正、松手。可切换剖面查看杯内运动。试验模型，未模拟融化。",
         "en": "The fingers grip, invert and release the cup. Switch views to see inside the cup. Experimental model without melting."
       },
-      "rev": "e78d0811dd0849d8ce",
+      "rev": "10b5f794565eba08ec",
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
@@ -597,7 +597,7 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "a1e1b5f669c1dfcdbb90330eee151542203c4982"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
     },
     {
       "id": "N9_01_17_soft_serve_section",
@@ -608,7 +608,7 @@
         "zh": "只隐藏靠镜头一侧的杯壁，碰撞边界完整。看倒置时材料相对杯底的位移。试验参数未经实物标定。",
         "en": "The near wall is hidden for viewing. The intact cup still confines the material. Watch the filling move relative to the base. Experimental parameters."
       },
-      "rev": "ebecf1f81ded36c5a3",
+      "rev": "09548e6bd05310b58b",
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
@@ -622,7 +622,7 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "a1e1b5f669c1dfcdbb90330eee151542203c4982"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
     },
     {
       "id": "N9_01_12a_oil_vs_honey_viscosity",
