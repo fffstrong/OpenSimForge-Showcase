@@ -49,7 +49,8 @@
       "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e",
       "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "01952979aaf8cfbc8b",
-      "N9_03_G34b_hot_water_sugar_dissolution": "f7924b8222cfa447f2"
+      "N9_03_G34b_hot_water_sugar_dissolution": "f7924b8222cfa447f2",
+      "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae"
     }
   },
   "previousRevisions": {
@@ -58,7 +59,8 @@
     "N9_04_U4_mpm_clay_pinch_rtx": "0473a658bd0406bc69",
     "N9_P2_04_nonconvex_socket_insert": "99b20dfd261cc66641",
     "N9_P1_05_m20_bolt": "6b417e13ea83ba8822",
-    "N9_05_R56_brittle_porcelain_shatter": "fef7b3ce9c66706c5d"
+    "N9_05_R56_brittle_porcelain_shatter": "fef7b3ce9c66706c5d",
+    "N9_05_R56b_brittle_glass_bottle_shatter": "b207cbcfc929d2235e"
   },
   "groups": {
     "coupled": {
@@ -774,11 +776,6 @@
       "group": "rigid",
       "zh": "玻璃瓶 · 低落差与高落差",
       "en": "Glass bottle · two drop heights",
-      "seconds": 20.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "b207cbcfc929d2235e",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb",
       "tags": [
         "玻璃瓶",
         "glass bottle",
@@ -786,9 +783,14 @@
         "Voronoi"
       ],
       "focus": {
-        "zh": "先看左瓶低处落下，再看右瓶从高处撞击桌面。留意瓶颈和瓶身碎片的飞散方向。",
-        "en": "The bottle on the left survives a short drop. Watch the neck and sidewall fragments scatter when the second bottle hits the table from higher up."
-      }
+        "zh": "左瓶抬高约 7 厘米后落下，保持完整。右瓶抬高约 23 厘米后落下，撞击桌面时碎成 32 片。留意瓶颈和瓶身碎片的飞散方向。",
+        "en": "The bottle on the left survives a 7 cm lift and release. After a 23 cm lift, the second bottle hits the table and breaks into 32 pieces. Watch where the neck and sidewall fragments land."
+      },
+      "rev": "302634b8345c9298ae",
+      "seconds": 20.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "fae614b58a403a386715ebdc8c52e71d9961687c"
     },
     {
       "id": "N9_05_R56_brittle_porcelain_shatter",
