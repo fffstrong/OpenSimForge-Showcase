@@ -52,14 +52,14 @@
       "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
       "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e",
       "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
-      "N9_03_G34b_hot_water_sugar_dissolution": "f7924b8222cfa447f2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae",
       "N9_04_F2_velvet_draw": "2270954c528120326a",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
       "N9_03_G46_franka_potted_soil_excavation": "52c72399686162c0cb",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "3beef90a5b421b6cee",
-      "N9_P2_04_nonconvex_socket_insert": "2416f2b22aefb72c49"
+      "N9_P2_04_nonconvex_socket_insert": "2416f2b22aefb72c49",
+      "N9_03_G34b_hot_water_sugar_dissolution": "5200e85d97c86fdce3",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69"
     }
   },
   "previousRevisions": {
@@ -2958,8 +2958,8 @@
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
       "group": "grain",
-      "zh": "原糖晶体 · 热水溶解",
-      "en": "Raw sugar · Dissolving in hot water",
+      "zh": "糖晶 · 热水溶解",
+      "en": "Sugar · Dissolving in hot water",
       "tags": [
         "granular_dissolving_sugar",
         "散体",
@@ -2968,20 +2968,20 @@
         "granular"
       ],
       "focus": {
-        "zh": "机械臂把 78°C 的水倒入烧杯。对照底部浸湿变深的石英砂，看有棱角的糖晶逐渐缩小。",
-        "en": "The arm pours water at 78°C into the beaker. The sugar crystals shrink while the quartz underneath darkens and remains visible."
+        "zh": "机械臂把 78°C 的热水倒在糖晶上。看水流冲开晶粒，晶粒逐渐缩小，最后露出透明杯底。",
+        "en": "The arm pours water at 78°C over sugar crystals. Watch the flow scatter the grains as they shrink and the glass bottom clears."
       },
-      "rev": "f7924b8222cfa447f2",
+      "rev": "5200e85d97c86fdce3",
       "width": 1280,
       "height": 720,
       "seconds": 10.2,
-      "mediaRevision": "7f0e902865f97ee22e0d5a1b17295170f0a7b69c"
+      "mediaRevision": "9a54b99afcb56ba893d862330d0c19c5fd4f5771"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
       "group": "grain",
-      "zh": "干面粉 · 粉粒抱团",
-      "en": "Dry flour · Powder cohesion",
+      "zh": "干面粉 · 塌落与留痕",
+      "en": "Dry flour · Slumping and raking",
       "tags": [
         "granular_fine_flour",
         "散体",
@@ -2990,14 +2990,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "两份样品都没有加水。干砂散开后，看看面粉如何抱团，以及薄刃侧推后留下的断面如何稳定下来。",
-        "en": "Both samples are dry. Compare the spread of the sand with the way flour clings together as the blade pushes through."
+        "zh": "同时提起套筒，比较干砂和面粉摊开的范围。薄刃掠过面粉堆顶，松粉沿沟边滑落。",
+        "en": "Lift both molds and compare how far sand and dry flour spread. A blade rakes the flour, leaving a groove as loose powder slips down the edges."
       },
-      "rev": "3beef90a5b421b6cee",
+      "rev": "26f459250c5b809d69",
       "width": 1280,
       "height": 720,
       "seconds": 7.0,
-      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
+      "mediaRevision": "9a54b99afcb56ba893d862330d0c19c5fd4f5771"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
