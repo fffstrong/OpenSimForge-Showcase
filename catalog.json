@@ -8,6 +8,7 @@
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
       "N9_04_R41l_pu_tube_flex": "87bc0133944aafe37b",
+      "N9_04_D41i_vanilla_vs_patchB_compare": "d1b06becf79e723ff5",
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
@@ -17,6 +18,7 @@
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_03_G39_franka_magnet_iron_sand_separation": "d6fed2be2d926d46e4",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
+      "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
@@ -33,6 +35,7 @@
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
+      "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7"
     }
   },
@@ -46,7 +49,6 @@
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
     "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
     "N9_04_R41r_rubber_recovery": "87fdb2cd1ad3249666",
-    "N9_04_D41i_vanilla_vs_patchB_compare": "2446e0c41e4115e8c9",
     "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
     "N9_04_U3_pudding_unmold_plate_rtx": "9894898a4cd12c5c58",
     "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
@@ -56,7 +58,6 @@
     "N9_04_W1_velvet_curtain_wind": "81829247dbea19fef9",
     "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
-    "N9_08_C85_flagship_cooking_franka": "f96d556333f2051ecc",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
@@ -81,7 +82,6 @@
     "N9_02_E02e_lighter_ignites_cigarette": "7df07119bf7c4c596b",
     "N9_02_E02g_causal_ignition_chain": "06b7ab54986182d291",
     "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
-    "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
     "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69",
     "N9_04_D42d_vanilla_vs_patchA_compare": "55eb57a64c93e372b3"
   },
@@ -464,11 +464,11 @@
         "zh": "左右两图同步展示同一次抓举。左图看绳身下垂和落桌堆叠，右图看指垫与绳索碰撞体何时分离。",
         "en": "Two views of one lift. Watch the rope fall into loose folds on the left and the finger pads separate from the rope colliders on the right."
       },
-      "rev": "2446e0c41e4115e8c9",
+      "rev": "d1b06becf79e723ff5",
       "width": 1928,
       "height": 584,
       "seconds": 7.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
     },
     {
       "id": "N9_04_F3_jelly_press",
@@ -802,8 +802,8 @@
       "seconds": 10.0,
       "width": 1280,
       "height": 720,
-      "rev": "f96d556333f2051ecc",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "a6f814505907a018ad",
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
     },
     {
       "id": "N9_04_U1b_sculpted_tshirt_fold_gl",
@@ -2999,11 +2999,11 @@
         "zh": "燃气灶给铸铁锅中的油膜加热。观察气泡出现后飞出的微滴，沿弧形玻璃挡板寻找撞击留下的油斑。",
         "en": "A gas flame heats a film of oil. Follow the droplets above the bubbling surface and look for spots on the curved glass guard."
       },
-      "rev": "09260ec84485049776",
+      "rev": "8b0abf569c29d75dff",
       "width": 1280,
       "height": 720,
       "seconds": 9.0,
-      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
     },
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
