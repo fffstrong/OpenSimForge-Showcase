@@ -4,7 +4,9 @@
       "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
       "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
       "N9_05_R54_n52_pair": "ac72e9ee5313c956c4",
-      "N9_05_R54_eddy_ring": "9f478cded72be408ff"
+      "N9_05_R54_eddy_ring": "9f478cded72be408ff",
+      "N9_04_W1_velvet_curtain_wind": "81829247dbea19fef9",
+      "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674"
     },
     "updated": {
       "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
@@ -586,6 +588,28 @@
       "height": 720,
       "rev": "52ac28ddeb13c868f6",
       "mediaRevision": "e015b7115760de4d97c1dee944aef273381c86a4"
+    },
+    {
+      "id": "N9_04_W1_velvet_curtain_wind",
+      "group": "fabric",
+      "zh": "阵风中的红色天鹅绒窗帘",
+      "en": "Velvet curtain in gusts",
+      "rev": "81829247dbea19fef9",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.5,
+      "mediaRevision": "28145509565069273bdc21d52024595066c04938"
+    },
+    {
+      "id": "N9_04_W2_floral_curtain_wind",
+      "group": "fabric",
+      "zh": "阵风中的碎花亚麻窗帘",
+      "en": "Floral linen curtain in gusts",
+      "rev": "1aab8edba07ede2674",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.5,
+      "mediaRevision": "28145509565069273bdc21d52024595066c04938"
     },
     {
       "id": "N9_P1_01_push_button_prototype",
