@@ -12,7 +12,8 @@ const labels = {
   copied: ['链接已复制','Link copied'], pause: ['暂停预览','Pause preview'], play: ['播放预览','Play preview'],
   none: ['没有匹配的演示','No matching demos'], error: ['载入失败，点击重试','Load failed. Try again'],
   source: ['播放线路','Video source'], auto: ['自动选源','Auto'], webm: ['兼容播放','WebM'],
-  currentRender: ['新版','New'], previousRender: ['旧版','Previous'],
+  latest: ['本次更新','Latest'], added: ['本次新增','New'],
+  updated: ['本次更新','Updated'], previousRender: ['旧版','Previous'],
   fast: ['流畅','Fast'], high: ['原画','Original quality'],
   original: ['原片','Original'], retry: ['重试','Retry'], tap: ['请点播放','Press play'],
   switching: ['正在切换线路…','Switching source…'],
@@ -34,13 +35,22 @@ const duration = d => pad(Math.floor(Math.round(d.seconds) / 60)) + ':' + pad(Ma
 const poster = d => 'posters/' + d.id + '.jpg?v=' + d.rev;
 const video = d => 'videos/newton_v9/' + d.id + '.mp4?v=' + d.rev;
 const text = (target, value) => { $(target).textContent = value; };
-// Tie the old label to the actual files so a replacement cannot inherit it.
+// Pin each badge to its media revision so replacements cannot inherit it.
 function edition(demo) {
-  return data.previousRevisions?.[demo.id] === demo.rev ? 'previousRender' : 'currentRender';
+  if (data.latest?.added?.[demo.id] === demo.rev) return 'added';
+  if (data.latest?.updated?.[demo.id] === demo.rev) return 'updated';
+  if (data.previousRevisions?.[demo.id] === demo.rev) return 'previousRender';
+  return null;
+}
+function isLatest(demo) {
+  const key = edition(demo);
+  return key === 'added' || key === 'updated';
 }
 function markEdition(el, demo) {
   const key = edition(demo);
-  el.textContent = tr(key);
+  el.hidden = !key;
+  el.textContent = key ? tr(key) : '';
+  el.classList.toggle('added', key === 'added');
   el.classList.toggle('previous', key === 'previousRender');
 }
 function label(el, key) {
@@ -329,18 +339,22 @@ function choose(group) {
 }
 function filter() {
   const term = query.value.trim().toLowerCase();
+  const latest = selected === 'latest';
   results = data.demos.filter(d => {
-    if (selected === 'deformables' ? !isFlexible(d.group) : selected !== 'all' && selected !== d.group) return false;
+    if (latest && !isLatest(d)) return false;
+    if (selected === 'deformables' && !isFlexible(d.group)) return false;
+    if (Object.hasOwn(data.groups, selected) && selected !== d.group) return false;
     const group = data.groups[d.group];
-    const index = [d.zh,d.en,d.id,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...labels[edition(d)]].join(' ').toLowerCase();
+    const index = [d.zh,d.en,d.id,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...(labels[edition(d)] || [])].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
-  hero.hidden = !!term;
+  if (latest) results.sort((a,b) => Number(edition(b) === 'added') - Number(edition(a) === 'added'));
+  hero.hidden = !!term || latest;
   $('#clear').hidden = !term && selected === 'all';
   text('#count', results.length);
   const parent = isFlexible(selected) ? 'deformables' : selected;
   const flexible = parent === 'deformables';
-  text('.heading [data-text]', selected === 'all' ? tr('gallery') :
+  text('.heading [data-text]', latest ? tr('latest') : selected === 'all' ? tr('gallery') :
     flexible ? data.deformables[lang] : data.groups[selected][lang]);
   $('.branches').hidden = !flexible;
   for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === parent);
@@ -400,7 +414,9 @@ function translate() {
     return b;
   }
   $('.filters').setAttribute('aria-label', tr('gallery'));
-  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...primary.map(g =>
+  const count = data.demos.filter(isLatest).length;
+  const recent = count ? [makeFilter('latest', tr('latest') + ' · ' + count)] : [];
+  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...recent, ...primary.map(g =>
     makeFilter(g, g === 'deformables' ? data.deformables[lang] : data.groups[g][lang])));
   $('.branches').setAttribute('aria-label', data.deformables[lang]);
   $('.branches').replaceChildren(makeFilter('deformables', tr('all')),
@@ -457,7 +473,8 @@ function route() {
 function setup(catalog) {
   data = catalog;
   const group = new URLSearchParams(location.search).get('group');
-  if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
+  if (group === 'latest' && data.demos.some(isLatest)) selected = group;
+  else if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
   probe(featured[0]);
   setTimeout(enablePreview, 500);
@@ -526,7 +543,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=52').then(r => {
+fetch('catalog.json?v=53').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {

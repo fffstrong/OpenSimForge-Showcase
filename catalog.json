@@ -1,4 +1,34 @@
 {
+  "latest": {
+    "added": {
+      "N9_03_G46_franka_potted_soil_excavation": "9b8e58778a6d383de7"
+    },
+    "updated": {
+      "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
+      "N9_01_11b_water_vs_ethanol": "ada7bae91cf036be4f",
+      "N9_01_11c_espresso_vs_milk": "1a0e1852aaff92a30d",
+      "N9_01_12a_oil_vs_honey_viscosity": "7687246eacb0450d45",
+      "N9_01_12b_syrup_vs_motor_oil": "0dd9a62b1bd3ea87bb",
+      "N9_01_13_mercury_vs_water_pour": "54d6dfdb829f86dd9d",
+      "N9_01_14a_ketchup_vs_toothpaste_yield": "ee551c8c903ba44623",
+      "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
+      "N9_01_14c_batter_vs_whipped_cream": "a520c06d8bff2a2d46",
+      "N9_01_15a1_immiscible_vs_miscible": "7f12a8387960d2a87d",
+      "N9_01_15a2_mercury_water_oil_column": "bbb3de490ca5929086",
+      "N9_01_15b_latte_stirring_rod": "10743722c6b0344901",
+      "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f",
+      "N9_03_G31a_brass_hourglass_beverloo": "a29e3a59987a43a8ed",
+      "N9_03_G32_dry_vs_wet_sand_cleavage": "0ce09e5bc797cc9893",
+      "N9_03_G32b_cohesive_potting_soil_mold": "03d074e3f75e6b3976",
+      "N9_03_G34_sizzling_droplets_and_dissolving_sugar": "0b179061edde2ce63f",
+      "N9_03_G34b_hot_water_sugar_dissolution": "74a5fec15756dcda02",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "15ee33e0a281d3dc7f",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "999f016e6ab8c8ebb2",
+      "N9_03_G40_thermal_popcorn_expansion": "43f6f6315cb50b2b53",
+      "N9_03_G43_franka_brimming_coffee_beans_scoop": "40fea2e8456c6a153c",
+      "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323"
+    }
+  },
   "previousRevisions": {
     "N9_03_G45_12k_sand_deep_bed_excavation": "2acba4e6f6144e0631",
     "N9_04_U4_mpm_clay_pinch_rtx": "b53a34a380d6dc2844",

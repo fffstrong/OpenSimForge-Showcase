@@ -66,6 +66,8 @@ h2{font-size:26px;letter-spacing:-.035em;line-height:1.25}
 .filters{gap:9px;flex-wrap:wrap;margin:0 0 24px}
 .filters button{white-space:nowrap;background:var(--pale);padding:8px clamp(13px,1.25vw,21px);font-size:14px;font-weight:550;border-radius:24px;min-height:37px}
 .filters button:hover{background:#e2e4e8}
+.filters [data-group="latest"]{background:#dcf5ea;color:#09533f}
+.filters [data-group="latest"]:hover{background:#c9efdf}
 .filters [aria-pressed=true],.filters [aria-pressed=true]:hover{background:var(--ink);color:white}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:30px var(--gap)}
 .card{display:block;min-width:0;text-align:left;border-radius:14px;align-self:start}
@@ -77,6 +79,7 @@ h2{font-size:26px;letter-spacing:-.035em;line-height:1.25}
 .wide .frame img,.wide .frame video{object-fit:contain;background:#141517}
 .edition{display:inline-block;padding:4px 8px;border-radius:6px;color:#fff;background:#11634f;font-size:12px;font-weight:650;line-height:1.2;letter-spacing:.02em;white-space:nowrap}
 .edition.previous{background:#ffe3a8;color:#643b00}
+.edition.added{background:#b7350a}
 .frame .edition{position:absolute;top:10px;left:10px;box-shadow:0 1px 4px #0002}
 #playing .edition{vertical-align:middle;margin-left:9px}
 .frame time{position:absolute;right:10px;bottom:9px;padding:3px 6px;background:#141415c9;backdrop-filter:blur(6px);color:white;border-radius:5px;font:600 12px/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums}
