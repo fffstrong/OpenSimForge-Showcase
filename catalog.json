@@ -6,8 +6,10 @@
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
       "N9_P1_03_drawer_slide": "5e489890af0ff95566",
+      "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
-      "N9_06_M3_stapler": "f40b9d5e259d37e950"
+      "N9_06_M3_stapler": "f40b9d5e259d37e950",
+      "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1"
     }
   },
   "previousRevisions": {
@@ -57,12 +59,10 @@
     "N9_04_U1e_denim_jacket_fold_rtx": "3e50e706055702dc39",
     "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
     "N9_04_F2_velvet_draw": "2270954c528120326a",
-    "N9_06_M1_fridge": "72021940bfdfec268b",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
     "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
     "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
     "N9_02_E03_wind_aerodynamics_coherence": "7fb6318cb2a4f9761c",
-    "N9_P1_04_gas_knob": "224dc136b3a4cb5056",
     "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
     "N9_01_15c_soda_vs_cola_pour": "59b1d0116e9138e45a",
     "N9_02_E02f_shadow_hand_cigarette": "c357f6cc658c650469",
@@ -2576,11 +2576,11 @@
       "group": "joint",
       "zh": "冰箱门 · 自动吸合与两次试拉",
       "en": "Self-closing fridge · two pull tests",
-      "rev": "72021940bfdfec268b",
+      "rev": "b3ee68fa3f8e844497",
       "width": 1280,
       "height": 720,
       "seconds": 15.23,
-      "mediaRevision": "5df79a4767864ffcf907d2bc4d46ad827bd9bb1f"
+      "mediaRevision": "207a2757a97ee690fe2c5af86fe973125a58e138"
     },
     {
       "id": "N9_06_M2_push_drawer",
@@ -2668,8 +2668,8 @@
       "seconds": 11.0,
       "width": 1280,
       "height": 720,
-      "rev": "224dc136b3a4cb5056",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "6f2d04d5be6cbb62f1",
+      "mediaRevision": "207a2757a97ee690fe2c5af86fe973125a58e138"
     },
     {
       "id": "N9_04_U1d_sculpted_skirt_fold_gl",
