@@ -2,6 +2,7 @@
   "latest": {
     "added": {},
     "updated": {
+      "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
       "N9_04_P2_soft_bag_filled_compare": "68284fe19af369a7a1",
       "N9_04_P8_plastic_bag_mass_scaling_compare": "cf597082c09cd7be2d",
       "N9_04_P9_tearable_foil_bag_compare": "48da3bffea1f951de7",
@@ -82,9 +83,7 @@
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce"
     }
   },
-  "previousRevisions": {
-    "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba"
-  },
+  "previousRevisions": {},
   "groups": {
     "coupled": {
       "zh": "跨域交互",
@@ -150,11 +149,11 @@
         "zh": "观察夹爪捏合袋口时的折痕，再看放下后袋身能否保持直立。",
         "en": "Watch the mouth crease as the gripper closes, then check how the pouch stands after release."
       },
-      "rev": "9c0fcea4693eb91fba",
+      "rev": "4ad29a233e955bd02c",
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+      "mediaRevision": "3a7b629907d598073638e94e067dbe6902389a7f"
     },
     {
       "id": "N9_04_P2_soft_bag_filled_compare",
