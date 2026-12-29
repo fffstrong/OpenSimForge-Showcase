@@ -29,13 +29,13 @@
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "40fea2e8456c6a153c",
       "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
-      "N9_04_R41h_harness_routing": "54700382df60fd2dd0",
       "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
       "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
       "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
       "N9_04_U1_tailored_shirt_fold_rtx": "17e7d73eea68c3ad16",
-      "N9_04_U1b_sculpted_tshirt_fold_gl": "14ba1b97638f96d377"
+      "N9_04_U1b_sculpted_tshirt_fold_gl": "14ba1b97638f96d377",
+      "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee"
     }
   },
   "previousRevisions": {
@@ -208,30 +208,6 @@
       "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
     },
     {
-      "id": "N9_04_R41h_harness_routing",
-      "group": "cable",
-      "zh": "编织护套线束 · 绕障入双槽",
-      "en": "Braided harness · routing through two guides",
-      "tags": [
-        "deform_braided_harness",
-        "绳缆",
-        "编织线束",
-        "布线",
-        "绕障",
-        "导槽",
-        "routing"
-      ],
-      "focus": {
-        "zh": "夹爪抬起线束，绕开立柱，再把线束放进两道开口导槽。看夹爪退出后，两处线束是否都留在槽内。",
-        "en": "The gripper lifts the harness past the post and lowers it into two open guides. Watch both sections stay in place as the gripper withdraws."
-      },
-      "rev": "54700382df60fd2dd0",
-      "width": 1280,
-      "height": 720,
-      "seconds": 5.93,
-      "mediaRevision": "d0b6a995b099e3346b08ecb5bb34802296a47b28"
-    },
-    {
       "id": "N9_04_R41f_copper_set",
       "group": "cable",
       "zh": "退火铜线 · 双向弯折与保形",
@@ -290,14 +266,14 @@
         "polyurethane"
       ],
       "focus": {
-        "zh": "从中点提起未加压的气管，横移后放开。两端平均比中点最多低约 149 毫米。看管子落桌后回直。",
-        "en": "The gripper lifts the unpressurized tube at its midpoint and moves sideways. Watch the ends sag and the tube straighten on landing."
+        "zh": "从中点提起未加压的气管，观察两端因自重下垂。夹爪横移后松开，约 4.2 秒时整根管子落回桌面，回直后保持静止。",
+        "en": "Watch the ends sag as the gripper lifts the unpressurized tube at its midpoint. After the sideways move and release, the tube straightens and settles on the table at about 4.2 s."
       },
-      "rev": "3de5109450a1b36fe6",
+      "rev": "f87c6d76d4bbfad5ee",
       "width": 1280,
       "height": 720,
       "seconds": 8.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "mediaRevision": "2368706fa4effb82e5f1b5c74e170c7c3681c7d4"
     },
     {
       "id": "N9_04_D41i_vanilla_vs_patchB_compare",
