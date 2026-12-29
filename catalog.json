@@ -26,7 +26,9 @@
       "N9_03_G39_franka_magnet_iron_sand_separation": "999f016e6ab8c8ebb2",
       "N9_03_G40_thermal_popcorn_expansion": "43f6f6315cb50b2b53",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "40fea2e8456c6a153c",
-      "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323"
+      "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323",
+      "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
+      "N9_04_R41h_harness_routing": "54700382df60fd2dd0"
     }
   },
   "previousRevisions": {
@@ -198,30 +200,32 @@
     {
       "id": "N9_04_R41h_harness_routing",
       "group": "cable",
-      "zh": "编织护套线束 · 绕轴成形",
-      "en": "Braided harness · forming around a spool",
+      "zh": "编织护套线束 · 绕障入双槽",
+      "en": "Braided harness · routing through two guides",
       "tags": [
         "deform_braided_harness",
         "绳缆",
-        "绕鼓",
         "编织线束",
-        "绕线"
+        "布线",
+        "绕障",
+        "导槽",
+        "routing"
       ],
       "focus": {
-        "zh": "线束一端固定，夹爪带着另一端绕轴弯曲。看夹爪撤离后，线束如何保持 U 形。",
-        "en": "One end stays fixed as the gripper guides the other around the spool. Watch the U-shaped bend hold after release."
+        "zh": "夹爪抬起线束，绕开立柱，再把线束放进两道开口导槽。看夹爪退出后，两处线束是否都留在槽内。",
+        "en": "The gripper lifts the harness past the post and lowers it into two open guides. Watch both sections stay in place as the gripper withdraws."
       },
-      "rev": "867215a251fe98e704",
+      "rev": "54700382df60fd2dd0",
       "width": 1280,
       "height": 720,
-      "seconds": 5.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "seconds": 5.93,
+      "mediaRevision": "d0b6a995b099e3346b08ecb5bb34802296a47b28"
     },
     {
       "id": "N9_04_R41f_copper_set",
       "group": "cable",
-      "zh": "退火铜线 · 绕柱后保形",
-      "en": "Annealed copper · permanent bend",
+      "zh": "退火铜线 · 双向弯折与保形",
+      "en": "Annealed copper · reverse bending",
       "tags": [
         "deform_copper_dahl_cable",
         "绳缆",
@@ -232,14 +236,14 @@
         "wire"
       ],
       "focus": {
-        "zh": "看夹爪离开后留在销柱旁的弯角。铜线相对初态的最大残余位移约 133 毫米，可与橡胶软管对照。",
-        "en": "Watch the bend stay around the post. The largest residual displacement is about 133 mm. Compare the rubber hose."
+        "zh": "夹爪把铜线绕左销弯折，再反向绕过右销。松爪后，线端仍停在起点右侧约 122 毫米处。",
+        "en": "The gripper bends the wire around the left pin, then reverses around the right pin. After release the tip stays about 122 mm to the right of its start."
       },
-      "rev": "55634245a783a7526e",
+      "rev": "fcf143a07ee3dedab1",
       "width": 1280,
       "height": 720,
-      "seconds": 5.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "seconds": 6.67,
+      "mediaRevision": "d0b6a995b099e3346b08ecb5bb34802296a47b28"
     },
     {
       "id": "N9_04_R41r_rubber_recovery",
@@ -253,8 +257,8 @@
         "弹性"
       ],
       "focus": {
-        "zh": "夹爪沿与铜线相同的轨迹弯管。看自由端弹回，软管相对初态的最大残余位移约 9 毫米。",
-        "en": "The gripper repeats the copper bend. Watch the free end spring back. The largest residual displacement is about 9 mm."
+        "zh": "夹爪绕销柱弯曲软管。松爪后自由端弹回，软管相对初态的最大残余位移约 9 毫米。",
+        "en": "The gripper bends the hose around a pin. The free end springs back on release, leaving a maximum residual displacement of about 9 mm."
       },
       "rev": "87fdb2cd1ad3249666",
       "width": 1280,
