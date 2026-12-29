@@ -25,7 +25,7 @@
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
       "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
       "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
-      "N9_04_U1_tailored_shirt_fold_rtx": "99679947b53012ef99",
+      "N9_04_U1_tailored_shirt_fold_rtx": "52c281e09c0f842221",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "6d093c581203834928",
       "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee",
       "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
@@ -241,11 +241,11 @@
       "group": "fabric",
       "zh": "双臂叠格纹长袖衬衫",
       "en": "Folding a plaid shirt",
-      "seconds": 10.93,
+      "seconds": 13.4,
       "width": 1280,
       "height": 720,
-      "rev": "99679947b53012ef99",
-      "mediaRevision": "a674fade1133286a8134df6733d3ed6867225295"
+      "rev": "52c281e09c0f842221",
+      "mediaRevision": "3321dee5c6519147a0d02c16b9ac83adc5afccc1"
     },
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
