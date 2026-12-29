@@ -2,19 +2,24 @@
   "latest": {
     "added": {},
     "updated": {
+      "N9_04_P2_soft_bag_filled_compare": "68284fe19af369a7a1",
       "N9_04_P8_plastic_bag_mass_scaling_compare": "cf597082c09cd7be2d",
       "N9_04_P14_crisps_pour": "83182bd5467c32adb5",
       "N9_04_U1_tailored_shirt_fold_rtx": "476a7ce9942f6a9642",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
+      "N9_04_R41f_copper_set": "06c7795e69d682d496",
       "N9_04_R41l_pu_tube_flex": "87bc0133944aafe37b",
       "N9_04_D41i_vanilla_vs_patchB_compare": "d1b06becf79e723ff5",
+      "N9_04_U3_pudding_unmold_plate_rtx": "ddb44373b4b8acc8c4",
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
       "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
       "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
+      "N9_04_W1_velvet_curtain_wind": "327172f9feff1c48ec",
+      "N9_04_W2_floral_curtain_wind": "bf0623652736058004",
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_03_G39_franka_magnet_iron_sand_separation": "d6fed2be2d926d46e4",
@@ -38,6 +43,7 @@
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
+      "N9_01_12b_syrup_vs_motor_oil": "84573b9b8b23f48a93",
       "N9_01_13_mercury_vs_water_pour": "8aa2c108f0b5a45231",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
@@ -47,21 +53,16 @@
   },
   "previousRevisions": {
     "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
-    "N9_04_P2_soft_bag_filled_compare": "32a007e41ec85175a6",
     "N9_04_P9_tearable_foil_bag_compare": "c49dec8a1ec1a7ef65",
     "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
     "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
     "N9_04_R41e_spring_recoil": "ecbcff9d5804149902",
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
-    "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
     "N9_04_R41r_rubber_recovery": "87fdb2cd1ad3249666",
     "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
-    "N9_04_U3_pudding_unmold_plate_rtx": "9894898a4cd12c5c58",
     "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
     "N9_01_16_glue": "b24dc50b8768afd180",
     "N9_04_U2_sliding_curtain_pull_wind_rtx": "52ac28ddeb13c868f6",
-    "N9_04_W1_velvet_curtain_wind": "81829247dbea19fef9",
-    "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
@@ -74,7 +75,6 @@
     "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
     "N9_02_E02f_shadow_hand_cigarette": "c357f6cc658c650469",
     "N9_01_11c_espresso_vs_milk": "1a0e1852aaff92a30d",
-    "N9_01_12b_syrup_vs_motor_oil": "0dd9a62b1bd3ea87bb",
     "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
     "N9_01_14c_batter_vs_whipped_cream": "dca9f4c400c5050eb0",
     "N9_01_15a1_immiscible_vs_miscible": "be8ca4d3d9d71802f4",
@@ -171,11 +171,11 @@
         "zh": "同样装入苹果、纸盒和饮料罐，观察软膜如何贴住载荷，以及松爪后袋壁的变化。",
         "en": "With the same apple, carton and can, watch the flexible film wrap the load and fold after release."
       },
-      "rev": "32a007e41ec85175a6",
+      "rev": "68284fe19af369a7a1",
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "5fd44dd8bc6a3db4c162066fa458582ea81ba210"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
     },
     {
       "id": "N9_04_P8_plastic_bag_mass_scaling_compare",
@@ -397,11 +397,11 @@
         "zh": "夹爪把铜线绕左销弯折，再反向绕过右销。松爪后，线端仍停在起点右侧约 122 毫米处。",
         "en": "The gripper bends the wire around the left pin, then reverses around the right pin. After release the tip stays about 122 mm to the right of its start."
       },
-      "rev": "fcf143a07ee3dedab1",
+      "rev": "06c7795e69d682d496",
       "width": 1280,
       "height": 720,
       "seconds": 6.67,
-      "mediaRevision": "d0b6a995b099e3346b08ecb5bb34802296a47b28"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
     },
     {
       "id": "N9_04_R41r_rubber_recovery",
@@ -508,11 +508,11 @@
         "zh": "夹爪把玻璃杯移到瓷盘上方。看杯口的布丁怎样滑出、落到盘里，再看空杯撤走后的形状。",
         "en": "The gripper turns the glass mold over the plate. Follow the custard as it slips past the rim, lands and settles while the empty mold moves away."
       },
-      "rev": "9894898a4cd12c5c58",
+      "rev": "ddb44373b4b8acc8c4",
       "seconds": 6.8,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "cedd622454d6c6346beaa2da5a8b8b1a6a468799"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
     },
     {
       "id": "N9_04_U4_mpm_clay_pinch_rtx",
@@ -699,22 +699,22 @@
       "group": "fabric",
       "zh": "阵风中的红色天鹅绒窗帘",
       "en": "Velvet curtain in gusts",
-      "rev": "81829247dbea19fef9",
+      "rev": "327172f9feff1c48ec",
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "28145509565069273bdc21d52024595066c04938"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
     },
     {
       "id": "N9_04_W2_floral_curtain_wind",
       "group": "fabric",
       "zh": "阵风中的碎花亚麻窗帘",
       "en": "Floral linen curtain in gusts",
-      "rev": "1aab8edba07ede2674",
+      "rev": "bf0623652736058004",
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "28145509565069273bdc21d52024595066c04938"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
     },
     {
       "id": "N9_P1_01_push_button_prototype",
@@ -2790,8 +2790,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "0dd9a62b1bd3ea87bb",
-      "mediaRevision": "2ccc9f313989e9395524db274607f26cced9e35c",
+      "rev": "84573b9b8b23f48a93",
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
       "tags": [
         "fluid_maple_syrup",
         "枫糖浆",
