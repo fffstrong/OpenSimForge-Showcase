@@ -6,6 +6,7 @@
       "N9_04_P8_plastic_bag_mass_scaling_compare": "cf597082c09cd7be2d",
       "N9_04_P9_tearable_foil_bag_compare": "48da3bffea1f951de7",
       "N9_04_P14_crisps_pour": "83182bd5467c32adb5",
+      "N9_04_D43c_vanilla_vs_patchD_compare": "f2603bc05fde9f17c2",
       "N9_04_U1_tailored_shirt_fold_rtx": "476a7ce9942f6a9642",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
@@ -25,6 +26,7 @@
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_03_G39_franka_magnet_iron_sand_separation": "d6fed2be2d926d46e4",
+      "N9_02_E02b_dual_ring_stove_throttle": "ec99d5504da28d3d88",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
@@ -45,13 +47,19 @@
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
+      "N9_02_E02f_shadow_hand_cigarette": "3371b19addd8e2ae78",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
       "N9_01_12b_syrup_vs_motor_oil": "84573b9b8b23f48a93",
       "N9_01_13_mercury_vs_water_pour": "8aa2c108f0b5a45231",
+      "N9_01_14b_oobleck_ball_drop": "afbc746565743a0f97",
+      "N9_01_14c_batter_vs_whipped_cream": "e70fae29485bc17c73",
       "N9_01_15a1_immiscible_vs_miscible": "cf14b024c130980de4",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
+      "N9_02_E02e_lighter_ignites_cigarette": "892ca5337ca0d3d517",
+      "N9_02_E02g_causal_ignition_chain": "e459b1ebc50e62893c",
+      "N9_03_G32_dry_vs_wet_sand_cleavage": "7fee937bbde3f02cd8",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3"
@@ -59,7 +67,6 @@
   },
   "previousRevisions": {
     "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
-    "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
     "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
     "N9_04_R41e_spring_recoil": "ecbcff9d5804149902",
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
@@ -67,7 +74,6 @@
     "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
     "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
     "N9_01_16_glue": "b24dc50b8768afd180",
-    "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
@@ -75,14 +81,8 @@
     "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
     "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
     "N9_02_E03_wind_aerodynamics_coherence": "7fb6318cb2a4f9761c",
-    "N9_02_E02f_shadow_hand_cigarette": "c357f6cc658c650469",
-    "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
-    "N9_01_14c_batter_vs_whipped_cream": "dca9f4c400c5050eb0",
     "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7",
     "N9_02_E02d_flame_zone_thermometry": "ad9825a79db5551648",
-    "N9_02_E02e_lighter_ignites_cigarette": "7df07119bf7c4c596b",
-    "N9_02_E02g_causal_ignition_chain": "06b7ab54986182d291",
-    "N9_03_G32_dry_vs_wet_sand_cleavage": "5088611844564c603b",
     "N9_04_D42d_vanilla_vs_patchA_compare": "55eb57a64c93e372b3"
   },
   "groups": {
@@ -255,11 +255,11 @@
         "zh": "夹爪按压密封气袋，抬起后袋身回弹。观察夹爪撤离后，气袋如何随单向阀缓慢排气而逐渐变扁。",
         "en": "The sealed cushion rebounds as the gripper lifts. Watch the film gradually settle onto the table as air escapes through a one-way valve."
       },
-      "rev": "87ad8b89ca1a16c92a",
+      "rev": "f2603bc05fde9f17c2",
       "width": 1280,
       "height": 720,
       "seconds": 6.4,
-      "mediaRevision": "846928219ef89b4e24f2e9c5dc554359524190e4"
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
@@ -768,8 +768,8 @@
       "seconds": 6.67,
       "width": 1280,
       "height": 720,
-      "rev": "b3b2415375c5587793",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "ec99d5504da28d3d88",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_01_15b_latte_stirring_rod",
@@ -2729,8 +2729,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "c357f6cc658c650469",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "3371b19addd8e2ae78",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -2835,8 +2835,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "1b50522310210eb407",
-      "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363",
+      "rev": "afbc746565743a0f97",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83",
       "tags": [
         "fluid_oobleck",
         "玉米淀粉悬浮液",
@@ -2851,8 +2851,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "dca9f4c400c5050eb0",
-      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
+      "rev": "e70fae29485bc17c73",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83",
       "tags": [
         "fluid_pancake_batter",
         "松饼面糊",
@@ -2951,8 +2951,8 @@
       "seconds": 6.5,
       "width": 1280,
       "height": 720,
-      "rev": "7df07119bf7c4c596b",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "892ca5337ca0d3d517",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_02_E02g_causal_ignition_chain",
@@ -2962,8 +2962,8 @@
       "seconds": 5.5,
       "width": 1280,
       "height": 720,
-      "rev": "06b7ab54986182d291",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "e459b1ebc50e62893c",
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
@@ -2981,11 +2981,11 @@
         "zh": "两筒各装 54,000 颗粒子。提筒后比较干砂与含水率 8% 的湿砂，再看双刀撤走后，哪一侧能保留切面。",
         "en": "Each mold holds 54,000 particles. Compare dry sand with sand at 8% moisture as the molds lift and the blades withdraw."
       },
-      "rev": "5088611844564c603b",
+      "rev": "7fee937bbde3f02cd8",
       "width": 1280,
       "height": 720,
       "seconds": 6.6,
-      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_03_G34_sizzling_oil_droplets",
