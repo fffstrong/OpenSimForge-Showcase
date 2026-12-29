@@ -111,7 +111,6 @@ async function probe(demo) {
     if (!tested) {
       tested = true;
       remember(host);
-      movie.upgrade(host);
       trailer.upgrade(host);
       enablePreview();
     }
@@ -222,8 +221,8 @@ function createPlayback(media) {
       // Quickly abandon a silent host, but allow a stream already receiving data to buffer.
       const starting = media.readyState === 0;
       // On a cold connection, the compact Pages stream can take several seconds to respond.
-      const startLimit = isFilm && route.compact && route.host === 'pages' ? 6000 : 1650;
-      const timeout = starting && queue.length ? startLimit : queue.length ? 5000 : 15000;
+      const startLimit = isFilm && route.host === 'pages' ? 12000 : 1650;
+      const timeout = starting && queue.length ? startLimit : queue.length && !isFilm ? 5000 : 15000;
       timer = setTimeout(() => {
         if (!active() || media.readyState >= 3 || token !== serial) return;
         if (starting && media.readyState > 0) watch();
@@ -498,7 +497,8 @@ function setup(catalog) {
   if (group === 'latest' && data.demos.some(isLatest)) selected = group;
   else if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
-  probe(featured[0]);
+  // A deep link should only download the requested clip.
+  if (!data.demos.some(d => location.hash === '#' + d.id)) probe(featured[0]);
   setTimeout(enablePreview, 500);
   translate();
   $('#language').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; translate(); };
