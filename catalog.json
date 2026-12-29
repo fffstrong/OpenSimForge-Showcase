@@ -8,12 +8,14 @@
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
       "N9_04_R41l_pu_tube_flex": "87bc0133944aafe37b",
+      "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
       "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "d6fed2be2d926d46e4",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
@@ -24,11 +26,13 @@
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
       "N9_04_U1e_denim_jacket_fold_rtx": "5ad48ee9bd6a6e075b",
+      "N9_03_G43_franka_brimming_coffee_beans_scoop": "d7c53046f2790d020c",
       "N9_P1_03_drawer_slide": "5e489890af0ff95566",
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
+      "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7"
     }
   },
@@ -45,20 +49,17 @@
     "N9_04_D41i_vanilla_vs_patchB_compare": "2446e0c41e4115e8c9",
     "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
     "N9_04_U3_pudding_unmold_plate_rtx": "9894898a4cd12c5c58",
-    "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
     "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
     "N9_01_16_glue": "b24dc50b8768afd180",
     "N9_01_12a_oil_vs_honey_viscosity": "7687246eacb0450d45",
     "N9_04_U2_sliding_curtain_pull_wind_rtx": "52ac28ddeb13c868f6",
     "N9_04_W1_velvet_curtain_wind": "81829247dbea19fef9",
     "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
-    "N9_03_G39_franka_magnet_iron_sand_separation": "39ca440f74c216b63b",
     "N9_02_E02b_dual_ring_stove_throttle": "b3b2415375c5587793",
     "N9_08_C85_flagship_cooking_franka": "f96d556333f2051ecc",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
-    "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
     "N9_04_F2_velvet_draw": "2270954c528120326a",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
     "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
@@ -75,7 +76,6 @@
     "N9_01_14b_oobleck_ball_drop": "1b50522310210eb407",
     "N9_01_14c_batter_vs_whipped_cream": "dca9f4c400c5050eb0",
     "N9_01_15a1_immiscible_vs_miscible": "be8ca4d3d9d71802f4",
-    "N9_01_15a2_mercury_water_oil_column": "4d552a7ab4a46c2c56",
     "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7",
     "N9_02_E02d_flame_zone_thermometry": "ad9825a79db5551648",
     "N9_02_E02e_lighter_ignites_cigarette": "7df07119bf7c4c596b",
@@ -530,11 +530,11 @@
         "zh": "夹爪依次捏后侧、前侧和中央，每次都完全松开。看前两次留下的指痕怎样改变第三次捏压后的轮廓。",
         "en": "The gripper pinches the back, front and center, opening between each pinch. Watch how the first two impressions shape the final ridge."
       },
-      "rev": "f177cb185157155504",
+      "rev": "5cc70a8e7b38b3fb92",
       "seconds": 7.8,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "cedd622454d6c6346beaa2da5a8b8b1a6a468799"
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
     },
     {
       "id": "N9_04_R44_epe_compression",
@@ -754,11 +754,11 @@
         "zh": "磁棒靠近后，铁屑从静止的砂床中聚起。机械臂带走 364 颗铁屑，原碗留下 56 颗铁屑和全部石英砂。",
         "en": "The magnet lifts 364 filings from the resting bed and carries them over the second bowl. The original dish retains 56 filings and all the quartz."
       },
-      "rev": "39ca440f74c216b63b",
+      "rev": "d6fed2be2d926d46e4",
       "width": 1280,
       "height": 720,
       "seconds": 7.2,
-      "mediaRevision": "70261e6645de5c8bc4d9c64e5e407ec4b3889f96"
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -2555,11 +2555,11 @@
         "zh": "深勺从罐中舀起烘焙豆。勺口翻下时，观察椭圆豆粒如何相互挤压、翻滚，最后在瓷碗中停稳。",
         "en": "Watch the oval beans jostle in the scoop, tumble over its lip and settle in the porcelain bowl."
       },
-      "rev": "d13be5d97b8791de7f",
+      "rev": "d7c53046f2790d020c",
       "width": 1280,
       "height": 720,
       "seconds": 8.13,
-      "mediaRevision": "93f33a898f7d41de5392c36b945e14a55aff7c04"
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -2899,8 +2899,8 @@
       "seconds": 7.5,
       "width": 1280,
       "height": 720,
-      "rev": "4d552a7ab4a46c2c56",
-      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
+      "rev": "2dbcc7dd23243fd489",
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f",
       "tags": [
         "fluid_pure_water",
         "纯水",
