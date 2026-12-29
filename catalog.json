@@ -10,11 +10,15 @@
       "N9_04_U1_tailored_shirt_fold_rtx": "476a7ce9942f6a9642",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
+      "N9_04_R41e_spring_recoil": "e37606ca8c4c223883",
       "N9_04_R41f_copper_set": "06c7795e69d682d496",
       "N9_04_R41l_pu_tube_flex": "87bc0133944aafe37b",
       "N9_04_D41i_vanilla_vs_patchB_compare": "d1b06becf79e723ff5",
+      "N9_04_F3_jelly_press": "2c33072a8b491d2215",
       "N9_04_U3_pudding_unmold_plate_rtx": "ddb44373b4b8acc8c4",
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
+      "N9_04_R44_epe_compression": "9c5a22c4566cd3428d",
+      "N9_01_16_glue": "5d43aa93033c1fe6de",
       "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
@@ -31,6 +35,7 @@
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
+      "N9_04_F1_denim_sleeve": "d3468a4e1c1493e026",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
       "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
@@ -44,6 +49,7 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
+      "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
@@ -57,33 +63,27 @@
       "N9_01_14c_batter_vs_whipped_cream": "e70fae29485bc17c73",
       "N9_01_15a1_immiscible_vs_miscible": "cf14b024c130980de4",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
+      "N9_02_E02d_flame_zone_thermometry": "497f8aea3e4e4990af",
       "N9_02_E02e_lighter_ignites_cigarette": "892ca5337ca0d3d517",
       "N9_02_E02g_causal_ignition_chain": "e459b1ebc50e62893c",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "7fee937bbde3f02cd8",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3"
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
+      "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce"
     }
   },
   "previousRevisions": {
     "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
     "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
-    "N9_04_R41e_spring_recoil": "ecbcff9d5804149902",
     "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
     "N9_04_R41r_rubber_recovery": "87fdb2cd1ad3249666",
-    "N9_04_F3_jelly_press": "d91542f916e4a7f30b",
-    "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
-    "N9_01_16_glue": "b24dc50b8768afd180",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
-    "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
     "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
     "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
-    "N9_02_E03_wind_aerodynamics_coherence": "7fb6318cb2a4f9761c",
-    "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7",
-    "N9_02_E02d_flame_zone_thermometry": "ad9825a79db5551648",
-    "N9_04_D42d_vanilla_vs_patchA_compare": "55eb57a64c93e372b3"
+    "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7"
   },
   "groups": {
     "coupled": {
@@ -350,11 +350,11 @@
         "zh": "左端固定，夹爪向外拉开线圈。两端最远相距约 419 毫米，松爪回卷后稳定在约 215 毫米。",
         "en": "Watch the gaps between coils close as the gripper lets go. The end-to-end distance falls from a peak of 419 mm to about 215 mm."
       },
-      "rev": "ecbcff9d5804149902",
+      "rev": "e37606ca8c4c223883",
       "width": 1280,
       "height": 720,
       "seconds": 5.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_04_R41g_ffc_twist",
@@ -486,11 +486,11 @@
         "zh": "看果冻顶部。指垫先轻压约 6 毫米，再深压约 10 毫米。两次松开后，顶部都回到了接近原来的高度。",
         "en": "Watch the top of the jelly. The pads press it down by about 6 mm, then 10 mm. It returns close to its original height after each press."
       },
-      "rev": "d91542f916e4a7f30b",
+      "rev": "2c33072a8b491d2215",
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "cedd622454d6c6346beaa2da5a8b8b1a6a468799"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_04_U3_pudding_unmold_plate_rtx",
@@ -552,11 +552,11 @@
         "zh": "闭合的指垫压入泡沫中央。抬起后，对比中间的凹陷和两边的高度。约 20 毫米的压缩留下约 18 毫米深的压痕。",
         "en": "The closed pads compress the center by about 20 mm. Compare it with the unpressed edges after release. The dent is still about 18 mm deep."
       },
-      "rev": "fe45a818ad7b83eeab",
+      "rev": "9c5a22c4566cd3428d",
       "seconds": 4.83,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "cedd622454d6c6346beaa2da5a8b8b1a6a468799"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_01_16_glue",
@@ -567,7 +567,7 @@
         "zh": "观察胶液落下时的折叠，以及断流后怎样铺平。示例参数未经实物标定，未模拟固化。",
         "en": "Watch the strand fold, break and level out. The illustrative model has no curing step or experimental calibration."
       },
-      "rev": "b24dc50b8768afd180",
+      "rev": "5d43aa93033c1fe6de",
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
@@ -576,7 +576,7 @@
         "未固化胶水",
         "Uncured glue"
       ],
-      "mediaRevision": "a1e1b5f669c1dfcdbb90330eee151542203c4982"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_01_17_soft_serve",
@@ -861,8 +861,8 @@
       "seconds": 5.1,
       "width": 1280,
       "height": 720,
-      "rev": "cfbcabbb7018bd1d04",
-      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
+      "rev": "d3468a4e1c1493e026",
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_00_franka_robotiq_universal_5domains",
@@ -2669,8 +2669,8 @@
       "seconds": 5.5,
       "width": 1280,
       "height": 720,
-      "rev": "7fb6318cb2a4f9761c",
-      "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
+      "rev": "7979261320fa63b5ba",
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_P1_04_gas_knob",
@@ -2940,8 +2940,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "ad9825a79db5551648",
-      "mediaRevision": "3d358d74ae47859441eecafeb708faed1b89fee9"
+      "rev": "497f8aea3e4e4990af",
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     },
     {
       "id": "N9_02_E02e_lighter_ignites_cigarette",
@@ -3061,8 +3061,8 @@
       "seconds": 5.33,
       "width": 1280,
       "height": 720,
-      "rev": "55eb57a64c93e372b3",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "628a491f2be858c3ce",
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
     }
   ],
   "deformables": {
