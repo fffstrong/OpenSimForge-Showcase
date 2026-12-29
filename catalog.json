@@ -330,8 +330,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "ca62c97184e42f0ce8",
-      "mediaRevision": "45c22f167f47efe6a8352ba3cd078ae6c08a1d45"
+      "rev": "46f4cb7f4e09797323",
+      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
@@ -880,8 +880,8 @@
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
-      "rev": "51c71a3dadc2650a0f",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "03d074e3f75e6b3976",
+      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
       "id": "N9_03_G34_sizzling_droplets_and_dissolving_sugar",
@@ -913,8 +913,8 @@
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
-      "rev": "40f60e3f9e2722401e",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "15ee33e0a281d3dc7f",
+      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
       "id": "N9_04_P1_soft_bag_empty_compare",
