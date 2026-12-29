@@ -26,7 +26,7 @@
       "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
       "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
       "N9_04_U1_tailored_shirt_fold_rtx": "52c281e09c0f842221",
-      "N9_04_U1b_sculpted_tshirt_fold_gl": "6d093c581203834928",
+      "N9_04_U1b_sculpted_tshirt_fold_gl": "2797a4137cb573122f",
       "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee",
       "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
       "N9_04_P2_soft_bag_filled_compare": "32a007e41ec85175a6",
@@ -666,11 +666,11 @@
       "group": "fabric",
       "zh": "双臂叠运动短袖",
       "en": "Folding a jersey T-shirt",
-      "seconds": 8.33,
+      "seconds": 13.4,
       "width": 1280,
       "height": 720,
-      "rev": "6d093c581203834928",
-      "mediaRevision": "78d39844a61b9f8f5a499d774185f2ed4da268c9"
+      "rev": "2797a4137cb573122f",
+      "mediaRevision": "22d1c88bfab3bd16bdc03c75e04334456d7736d3"
     },
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
