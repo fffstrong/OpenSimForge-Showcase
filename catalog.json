@@ -9,9 +9,12 @@
       "N9_04_D43c_vanilla_vs_patchD_compare": "f2603bc05fde9f17c2",
       "N9_04_U1_tailored_shirt_fold_rtx": "476a7ce9942f6a9642",
       "N9_03_G40_thermal_popcorn_expansion": "7809d7169c50e6553e",
+      "N9_02_E02_gas_stove_vs_hearth": "2da496e5a45c933210",
       "N9_04_R41b_climbing_knot": "63b66f1c6cb9384a2e",
       "N9_04_R41e_spring_recoil": "e37606ca8c4c223883",
+      "N9_04_R41g_ffc_twist": "4261c469886608ce5d",
       "N9_04_R41f_copper_set": "06c7795e69d682d496",
+      "N9_04_R41r_rubber_recovery": "df8aaaa55221ef363b",
       "N9_04_R41l_pu_tube_flex": "87bc0133944aafe37b",
       "N9_04_D41i_vanilla_vs_patchB_compare": "d1b06becf79e723ff5",
       "N9_04_F3_jelly_press": "2c33072a8b491d2215",
@@ -29,7 +32,7 @@
       "N9_04_W2_floral_curtain_wind": "bf0623652736058004",
       "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
       "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
-      "N9_03_G39_franka_magnet_iron_sand_separation": "d6fed2be2d926d46e4",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
       "N9_02_E02b_dual_ring_stove_throttle": "ec99d5504da28d3d88",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
@@ -49,6 +52,7 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
+      "N9_04_U1c_sculpted_trousers_fold_gl": "ec82108605a1cdf963",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
@@ -75,13 +79,9 @@
   },
   "previousRevisions": {
     "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
-    "N9_02_E02_gas_stove_vs_hearth": "34a01fe8c97e3ea3ad",
-    "N9_04_R41g_ffc_twist": "8c9baeb704f918f027",
-    "N9_04_R41r_rubber_recovery": "87fdb2cd1ad3249666",
     "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
     "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
-    "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
     "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
     "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7"
   },
@@ -306,8 +306,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "34a01fe8c97e3ea3ad",
-      "mediaRevision": "3d358d74ae47859441eecafeb708faed1b89fee9"
+      "rev": "2da496e5a45c933210",
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
     },
     {
       "id": "N9_04_R41b_climbing_knot",
@@ -373,11 +373,11 @@
         "zh": "左端固定，右侧夹爪转动。沿红边看夹爪附近的排线扭转约 270°，再看自由端落桌。",
         "en": "Follow the red edge near the gripper as the wrist turns about 270° against the fixed end. Watch the free end drop when the fingers open."
       },
-      "rev": "8c9baeb704f918f027",
+      "rev": "4261c469886608ce5d",
       "width": 1280,
       "height": 720,
       "seconds": 5.33,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
     },
     {
       "id": "N9_04_R41f_copper_set",
@@ -418,11 +418,11 @@
         "zh": "夹爪绕销柱弯曲软管。松爪后自由端弹回，软管相对初态的最大残余位移约 9 毫米。",
         "en": "The gripper bends the hose around a pin. The free end springs back on release, leaving a maximum residual displacement of about 9 mm."
       },
-      "rev": "87fdb2cd1ad3249666",
+      "rev": "df8aaaa55221ef363b",
       "width": 1280,
       "height": 720,
       "seconds": 5.17,
-      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
     },
     {
       "id": "N9_04_R41l_pu_tube_flex",
@@ -754,11 +754,11 @@
         "zh": "磁棒靠近后，铁屑从静止的砂床中聚起。机械臂带走 364 颗铁屑，原碗留下 56 颗铁屑和全部石英砂。",
         "en": "The magnet lifts 364 filings from the resting bed and carries them over the second bowl. The original dish retains 56 filings and all the quartz."
       },
-      "rev": "d6fed2be2d926d46e4",
+      "rev": "6bd95c6e310165b143",
       "width": 1280,
       "height": 720,
       "seconds": 7.2,
-      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -2644,11 +2644,11 @@
       "group": "fabric",
       "zh": "双臂叠牛仔长裤",
       "en": "Folding jeans",
-      "seconds": 6.93,
+      "seconds": 16.0,
       "width": 1280,
       "height": 720,
-      "rev": "faece266ddffbdb2e3",
-      "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
+      "rev": "ec82108605a1cdf963",
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
     },
     {
       "id": "N9_04_U1f_utility_shorts_fold",
