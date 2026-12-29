@@ -84,8 +84,8 @@
       "seconds": 17.0,
       "width": 1280,
       "height": 720,
-      "rev": "b9d76d02c74842808e",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
+      "rev": "43f6f6315cb50b2b53",
+      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
     },
     {
       "id": "N9_02_E02_gas_stove_vs_hearth",
@@ -167,6 +167,17 @@
       "height": 720,
       "rev": "ca62c97184e42f0ce8",
       "mediaRevision": "45c22f167f47efe6a8352ba3cd078ae6c08a1d45"
+    },
+    {
+      "id": "N9_03_G46_franka_potted_soil_excavation",
+      "group": "grain",
+      "zh": "机械臂挖取湿土",
+      "en": "Scooping moist soil",
+      "rev": "9b8e58778a6d383de7",
+      "width": 1280,
+      "height": 720,
+      "seconds": 8.2,
+      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
     },
     {
       "id": "N9_04_U2_sliding_curtain_pull_wind_rtx",
@@ -405,8 +416,8 @@
       "seconds": 5.33,
       "width": 1280,
       "height": 720,
-      "rev": "73d348156e5888ef69",
-      "mediaRevision": "c68ad595e952f0a340d27fb7a9715914052d7a6b"
+      "rev": "40fea2e8456c6a153c",
+      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
     },
     {
       "id": "N9_04_D41j_pp_hawser",
