@@ -9,7 +9,10 @@
       "N9_04_W2_floral_curtain_wind": "1aab8edba07ede2674",
       "N9_01_16_glue": "b24dc50b8768afd180",
       "N9_01_17_soft_serve": "e78d0811dd0849d8ce",
-      "N9_01_17_soft_serve_section": "ebecf1f81ded36c5a3"
+      "N9_01_17_soft_serve_section": "ebecf1f81ded36c5a3",
+      "N9_06_M1_fridge": "973d319590cc21475a",
+      "N9_06_M2_push_drawer": "6bb371984246e75c4e",
+      "N9_06_M3_stapler": "64b2bf32e407460d9d"
     },
     "updated": {
       "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
@@ -2549,6 +2552,39 @@
       "height": 720,
       "rev": "aa80c5178229e210b2",
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+    },
+    {
+      "id": "N9_06_M1_fridge",
+      "group": "joint",
+      "zh": "冰箱门 · 磁吸密封与压差",
+      "en": "Refrigerator door and magnetic seal",
+      "rev": "973d319590cc21475a",
+      "width": 1280,
+      "height": 720,
+      "seconds": 8.2,
+      "mediaRevision": "6a71701f0fbec6fd1e3514c2b74799bf7bf624df"
+    },
+    {
+      "id": "N9_06_M2_push_drawer",
+      "group": "joint",
+      "zh": "按压反弹抽屉 · 解锁与回扣",
+      "en": "Push-to-open drawer",
+      "rev": "6bb371984246e75c4e",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.8,
+      "mediaRevision": "6a71701f0fbec6fd1e3514c2b74799bf7bf624df"
+    },
+    {
+      "id": "N9_06_M3_stapler",
+      "group": "joint",
+      "zh": "订书机 · 压钉与回弹",
+      "en": "Spring-return stapler",
+      "rev": "64b2bf32e407460d9d",
+      "width": 1280,
+      "height": 720,
+      "seconds": 4.2,
+      "mediaRevision": "6a71701f0fbec6fd1e3514c2b74799bf7bf624df"
     },
     {
       "id": "N9_01_14a_ketchup_vs_toothpaste_yield",
