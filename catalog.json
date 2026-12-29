@@ -42,7 +42,6 @@
       "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172",
       "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2",
       "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
-      "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e",
       "N9_03_G31a_brass_hourglass_beverloo": "5d078c6f546cb46d6a",
       "N9_05_R56b_brittle_glass_bottle_shatter": "302634b8345c9298ae",
       "N9_04_F2_velvet_draw": "2270954c528120326a",
@@ -59,7 +58,8 @@
       "N9_01_15a1_immiscible_vs_miscible": "be8ca4d3d9d71802f4",
       "N9_01_15a2_mercury_water_oil_column": "4d552a7ab4a46c2c56",
       "N9_01_15b_latte_stirring_rod": "add6bb2e75cb100190",
-      "N9_01_15c_soda_vs_cola_pour": "59b1d0116e9138e45a"
+      "N9_01_15c_soda_vs_cola_pour": "59b1d0116e9138e45a",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "39ca440f74c216b63b"
     }
   },
   "previousRevisions": {
@@ -739,14 +739,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "机械臂让磁棒掠过砂床。420 颗铁屑中有 379 颗随磁棒移到接料碗上方，41 颗留在原碗，石英砂没有被带走。",
-        "en": "A magnet sweeps the bed. It carries 379 of the 420 filings over the second bowl. All the quartz and 41 filings remain in the first bowl."
+        "zh": "磁棒靠近后，铁屑从静止的砂床中聚起。机械臂带走 364 颗铁屑，原碗留下 56 颗铁屑和全部石英砂。",
+        "en": "The magnet lifts 364 filings from the resting bed and carries them over the second bowl. The original dish retains 56 filings and all the quartz."
       },
-      "rev": "8728291c32d3588b8e",
+      "rev": "39ca440f74c216b63b",
       "width": 1280,
       "height": 720,
-      "seconds": 4.67,
-      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
+      "seconds": 7.2,
+      "mediaRevision": "70261e6645de5c8bc4d9c64e5e407ec4b3889f96"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
