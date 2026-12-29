@@ -1,7 +1,6 @@
 {
   "latest": {
     "added": {
-      "N9_03_G46_franka_potted_soil_excavation": "9b8e58778a6d383de7",
       "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
       "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
       "N9_05_R54_n52_pair": "ac72e9ee5313c956c4",
@@ -23,10 +22,7 @@
       "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f",
       "N9_03_G31a_brass_hourglass_beverloo": "a29e3a59987a43a8ed",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "0ce09e5bc797cc9893",
-      "N9_03_G34_sizzling_droplets_and_dissolving_sugar": "0b179061edde2ce63f",
       "N9_03_G34b_hot_water_sugar_dissolution": "74a5fec15756dcda02",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "15ee33e0a281d3dc7f",
-      "N9_03_G39_franka_magnet_iron_sand_separation": "999f016e6ab8c8ebb2",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
       "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
@@ -49,7 +45,11 @@
       "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "5dc812ead406f4d480",
       "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172",
-      "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2"
+      "N9_05_R56_brittle_porcelain_shatter": "a114b1e3336401e7f2",
+      "N9_03_G46_franka_potted_soil_excavation": "4c315996925e3382a8",
+      "N9_03_G34_sizzling_oil_droplets": "09260ec84485049776",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "a5f88ea6090773adfb",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "8728291c32d3588b8e"
     }
   },
   "previousRevisions": {
@@ -555,13 +555,24 @@
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
       "group": "grain",
-      "zh": "机械臂挖取湿土",
-      "en": "Scooping moist soil",
-      "rev": "9b8e58778a6d383de7",
+      "zh": "营养土 · 带土出铲",
+      "en": "Potting soil · Digging a trench",
+      "tags": [
+        "granular_potting_soil",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "钢铲卷起潮湿的土团，翻入浅盘。镜头回到陶盆时，留意铲痕两侧的土壁。",
+        "en": "A steel scoop lifts damp soil into a shallow tray. Watch how the sides of the trench hold up after the scoop leaves."
+      },
+      "rev": "4c315996925e3382a8",
       "width": 1280,
       "height": 720,
       "seconds": 8.2,
-      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
+      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
     },
     {
       "id": "N9_04_U2_sliding_curtain_pull_wind_rtx",
@@ -599,13 +610,24 @@
     {
       "id": "N9_03_G39_franka_magnet_iron_sand_separation",
       "group": "grain",
-      "zh": "磁棒分离铁砂",
-      "en": "Magnetic separation",
-      "seconds": 4.67,
+      "zh": "铁屑 · 磁力分选",
+      "en": "Iron filings · Magnetic separation",
+      "tags": [
+        "granular_iron_filings",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "机械臂让磁棒掠过砂床。420 颗铁屑中有 379 颗随磁棒移到接料碗上方，41 颗留在原碗，石英砂没有被带走。",
+        "en": "A magnet sweeps the bed. It carries 379 of the 420 filings over the second bowl. All the quartz and 41 filings remain in the first bowl."
+      },
+      "rev": "8728291c32d3588b8e",
       "width": 1280,
       "height": 720,
-      "rev": "999f016e6ab8c8ebb2",
-      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
+      "seconds": 4.67,
+      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -1122,15 +1144,26 @@
       "mediaRevision": "71fc84fdfe2a55d1c6cbee8e1b252bfbb8bc7ebd"
     },
     {
-      "id": "N9_03_G34_sizzling_droplets_and_dissolving_sugar",
+      "id": "N9_03_G34_sizzling_oil_droplets",
       "group": "grain",
-      "zh": "热油飞溅与糖溶解",
-      "en": "Hot oil and dissolving sugar",
-      "seconds": 9.0,
+      "zh": "热油微滴 · 起泡与飞溅",
+      "en": "Hot oil · Bubbles and splatter",
+      "tags": [
+        "granular_sizzling_drops",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "燃气灶给铸铁锅中的油膜加热。观察气泡出现后飞出的微滴，沿弧形玻璃挡板寻找撞击留下的油斑。",
+        "en": "A gas flame heats a film of oil. Follow the droplets above the bubbling surface and look for spots on the curved glass guard."
+      },
+      "rev": "09260ec84485049776",
       "width": 1280,
       "height": 720,
-      "rev": "0b179061edde2ce63f",
-      "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
+      "seconds": 9.0,
+      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
     },
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
@@ -1146,13 +1179,24 @@
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
       "group": "grain",
-      "zh": "面粉与石英砂",
-      "en": "Flour and quartz sand",
-      "seconds": 4.5,
+      "zh": "干面粉 · 粉粒抱团",
+      "en": "Dry flour · Powder cohesion",
+      "tags": [
+        "granular_fine_flour",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "两份样品都没有加水。干砂散开后，看看面粉如何抱团，以及薄刃侧推后留下的断面。",
+        "en": "Both samples are dry. Compare the spread of the sand with the way flour clings together as the blade pushes through."
+      },
+      "rev": "a5f88ea6090773adfb",
       "width": 1280,
       "height": 720,
-      "rev": "15ee33e0a281d3dc7f",
-      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
+      "seconds": 4.5,
+      "mediaRevision": "dc30770c46fc1c6ac04a38143053e1de43499f9b"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
