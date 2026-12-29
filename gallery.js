@@ -358,6 +358,32 @@ function choose(group) {
   history.replaceState(null, '', url);
   filter();
 }
+// One material can appear in several films. Keep comparisons intact and
+// make each material directly playable and shareable from the same page.
+function liquidDemo(asset) {
+  const demo = data.demos.find(d => d.id === asset.demo);
+  return { ...demo, subject: asset.id, zh: asset.zh, en: asset.en, focus: asset.focus };
+}
+function liquidIndex() {
+  const box = $('#materials');
+  box.hidden = selected !== 'liquid';
+  if (box.hidden) return;
+  const ids = new Set(results.map(d => d.id));
+  const clips = data.materials.filter(a => ids.has(a.demo)).map(liquidDemo);
+  box.hidden = !clips.length;
+  const heading = document.createElement('h3');
+  heading.textContent = lang === 'zh' ? '按资产观看 · ' + clips.length : 'Watch by material · ' + clips.length;
+  const choices = clips.map(d => {
+    const b = button(d[lang], () => openFilm(d, clips));
+    b.title = d.focus[lang];
+    b.dataset.material = d.subject;
+    b.setAttribute('aria-haspopup', 'dialog');
+    b.onpointerdown = () => anticipate(d);
+    return b;
+  });
+  box.replaceChildren(heading, ...choices);
+}
+
 function filter() {
   const term = query.value.trim().toLowerCase();
   const latest = selected === 'latest';
@@ -370,7 +396,7 @@ function filter() {
     return term.split(/\s+/).every(word => index.includes(word));
   });
   if (latest) results.sort((a,b) => Number(edition(b) === 'added') - Number(edition(a) === 'added'));
-  hero.hidden = !!term || latest;
+  hero.hidden = !!term || latest || selected === 'liquid';
   $('#clear').hidden = !term && selected === 'all';
   text('#count', results.length);
   const parent = isFlexible(selected) ? 'deformables' : selected;
@@ -402,6 +428,7 @@ function filter() {
     card.demo = demo;
     cards.append(card);
   }
+  liquidIndex();
   grid.replaceChildren(cards);
   statusLine.hidden = results.length > 0;
   statusLine.textContent = tr('none');
@@ -481,6 +508,19 @@ function showContact(d) {
   stopContact();
   if (!d.contact) return;
   readout.hidden = false;
+  const chapters = document.createElement('div');
+  chapters.id = 'chapters';
+  for (const [time, cn, en] of d.chapters) {
+    const jump = button(lang === 'zh' ? cn : en, () => {
+      film.currentTime = time;
+      film.play().catch(() => setMessage('tap'));
+    });
+    jump.dataset.seek = time;
+    chapters.append(jump);
+  }
+  readout.querySelector('#chapters')?.remove();
+  readout.append(chapters);
+
   text('#travelLabel', lang === 'zh' ? '插入深度' : 'Depth');
   text('#reactionLabel', lang === 'zh' ? '簧片轴向力' : 'Clip force');
   $('#travelBar').max = d.contact.lengthMm;
@@ -497,7 +537,7 @@ function showContact(d) {
 }
 film.addEventListener('seeked', () => updateContact(film.currentTime));
 if (!film.requestVideoFrameCallback) film.addEventListener('timeupdate', () => updateContact(film.currentTime));
-function showFilm(index) {
+function showFilm(index, resume = 0) {
   clearTimeout(notice);
   playing = (index + playlist.length) % playlist.length;
   const d = playlist[playing];
@@ -508,11 +548,27 @@ function showFilm(index) {
   const focus = $('#focus');
   focus.textContent = d.focus?.[lang] || '';
   focus.hidden = !focus.textContent;
+  if (d.alternate) {
+    const change = button(d.alternate[lang], () => {
+      const other = data.demos.find(item => item.id === d.alternate.id);
+      let next = playlist.findIndex(item => item.id === other.id);
+      if (next === -1) {
+        // A material playlist or a search can contain just one of the views.
+        playlist = playlist.slice();
+        playlist[playing] = other;
+        next = playing;
+      }
+      showFilm(next, film.currentTime);
+    });
+    change.id = 'otherView';
+    focus.prepend(change);
+  }
+
   film.setAttribute('aria-describedby', focus.hidden ? 'playing' : 'focus');
   sequence();
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
   film.style.aspectRatio = d.width + ' / ' + d.height;
-  movie.start(d);
+  movie.start(d, resume);
   showContact(d);
 }
 function openFilm(demo, list) {
@@ -530,6 +586,11 @@ function openAbout() {
 function route() {
   const key = location.hash.slice(1);
   const demo = data.demos.find(d => d.id === key);
+  if (key.startsWith('fluid_')) {
+    const films = data.materials.map(liquidDemo);
+    const selectedFilm = films.find(d => d.subject === key);
+    if (selectedFilm) openFilm(selectedFilm, films);
+  }
   if (key === 'architecture') openAbout();
   if (demo) openFilm(demo, results.includes(demo) ? results : data.demos);
 }
@@ -564,7 +625,7 @@ function setup(catalog) {
   };
   $('#share').onclick = async () => {
     const url = new URL(location.href);
-    url.hash = playlist[playing].id;
+    url.hash = playlist[playing].subject || playlist[playing].id;
     try {
       await navigator.clipboard.writeText(url.href);
       text('#sequence', tr('copied'));
@@ -587,7 +648,7 @@ function setup(catalog) {
         movie.stop();
         loadPosters();
       }
-      if (/^#(N9_|architecture)/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+      if (/^#(N9_|fluid_|architecture)/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
       syncPreview();
     };
   }
@@ -609,7 +670,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=78').then(r => {
+fetch('catalog.json?v=79').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
