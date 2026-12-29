@@ -23,14 +23,10 @@
       "N9_01_15c_soda_vs_cola_pour": "b0cc6b785c1726a16f",
       "N9_03_G31a_brass_hourglass_beverloo": "a29e3a59987a43a8ed",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "0ce09e5bc797cc9893",
-      "N9_03_G32b_cohesive_potting_soil_mold": "03d074e3f75e6b3976",
       "N9_03_G34_sizzling_droplets_and_dissolving_sugar": "0b179061edde2ce63f",
       "N9_03_G34b_hot_water_sugar_dissolution": "74a5fec15756dcda02",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "15ee33e0a281d3dc7f",
       "N9_03_G39_franka_magnet_iron_sand_separation": "999f016e6ab8c8ebb2",
-      "N9_03_G40_thermal_popcorn_expansion": "43f6f6315cb50b2b53",
-      "N9_03_G43_franka_brimming_coffee_beans_scoop": "40fea2e8456c6a153c",
-      "N9_03_G45_12k_sand_deep_bed_excavation": "46f4cb7f4e09797323",
       "N9_04_R41f_copper_set": "fcf143a07ee3dedab1",
       "N9_04_R41b_climbing_knot": "7e64a2162bafe54b63",
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
@@ -50,11 +46,12 @@
       "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
       "N9_04_U1e_denim_jacket_fold_rtx": "f8fd0dccc23cdf5d8c",
       "N9_P2_04_nonconvex_socket_insert": "d0f87b0c22b0e99686",
-      "N9_P1_05_m20_bolt": "e0519d9a75571d145d"
+      "N9_P1_05_m20_bolt": "e0519d9a75571d145d",
+      "N9_03_G43_franka_brimming_coffee_beans_scoop": "5dc812ead406f4d480",
+      "N9_03_G40_thermal_popcorn_expansion": "5a5a9d87688ef81172"
     }
   },
   "previousRevisions": {
-    "N9_03_G45_12k_sand_deep_bed_excavation": "2acba4e6f6144e0631",
     "N9_03_G32_dry_vs_wet_sand_cleavage": "2949bf19b8d4cb4f7d",
     "N9_04_F3_jelly_press": "8c5669b70a936d69cf",
     "N9_04_U3_pudding_unmold_plate_rtx": "5fe6c9aea4db79ca5a",
@@ -252,13 +249,24 @@
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
       "group": "grain",
-      "zh": "玻璃锅爆米花",
-      "en": "Popping corn",
-      "seconds": 17.0,
+      "zh": "玉米粒 · 受热爆开",
+      "en": "Popcorn · Heat-driven expansion",
+      "tags": [
+        "granular_popcorn",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "透过玻璃锅观察玉米粒先后爆开。慢镜头里可以看到白色花瓣展开，撞上邻近的玉米再落回锅底。",
+        "en": "Through the glass, watch individual kernels burst. Slow motion reveals the white lobes unfolding and bumping into nearby kernels."
+      },
+      "rev": "5a5a9d87688ef81172",
       "width": 1280,
       "height": 720,
-      "rev": "43f6f6315cb50b2b53",
-      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
+      "seconds": 17.0,
+      "mediaRevision": "509b6c86d22584bd5c33b4feaec8ef262661abbb"
     },
     {
       "id": "N9_02_E02_gas_stove_vs_hearth",
@@ -541,17 +549,6 @@
       "height": 720,
       "rev": "4e8578614df86a0aad",
       "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
-    },
-    {
-      "id": "N9_03_G45_12k_sand_deep_bed_excavation",
-      "group": "grain",
-      "zh": "深砂床挖掘",
-      "en": "Digging in sand",
-      "seconds": 5.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "46f4cb7f4e09797323",
-      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
@@ -839,13 +836,24 @@
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
       "group": "grain",
-      "zh": "深罐舀取咖啡豆",
-      "en": "Scooping coffee beans",
-      "seconds": 5.33,
+      "zh": "咖啡豆 · 舀取与翻滚",
+      "en": "Coffee beans · Scooping and rolling",
+      "tags": [
+        "granular_coffee_beans",
+        "散体",
+        "颗粒",
+        "粒子",
+        "granular"
+      ],
+      "focus": {
+        "zh": "深勺从罐中舀起烘焙豆。勺口翻下时，观察椭圆豆粒如何相互挤压、翻滚，最后堆在瓷碗中。",
+        "en": "Watch the oval beans jostle in the scoop, tumble over its lip and settle in the porcelain bowl."
+      },
+      "rev": "5dc812ead406f4d480",
       "width": 1280,
       "height": 720,
-      "rev": "40fea2e8456c6a153c",
-      "mediaRevision": "f8d67a4b74caeac6d009d7dfa24aaa4495245805"
+      "seconds": 5.33,
+      "mediaRevision": "509b6c86d22584bd5c33b4feaec8ef262661abbb"
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -1110,17 +1118,6 @@
       "height": 720,
       "rev": "0ce09e5bc797cc9893",
       "mediaRevision": "71fc84fdfe2a55d1c6cbee8e1b252bfbb8bc7ebd"
-    },
-    {
-      "id": "N9_03_G32b_cohesive_potting_soil_mold",
-      "group": "grain",
-      "zh": "湿土脱模",
-      "en": "Damp soil molding",
-      "seconds": 4.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "03d074e3f75e6b3976",
-      "mediaRevision": "252bc3feb06081e83612c9e49f3f45eaf0aa2340"
     },
     {
       "id": "N9_03_G34_sizzling_droplets_and_dissolving_sugar",
