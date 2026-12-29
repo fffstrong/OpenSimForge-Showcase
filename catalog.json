@@ -38,7 +38,9 @@
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
+      "N9_02_E02f_franka_water_quenches_candle": "b787cc0247efff0256",
       "N9_04_F1_denim_sleeve": "d3468a4e1c1493e026",
+      "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
       "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
@@ -52,7 +54,9 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
+      "N9_01_14a_ketchup_vs_toothpaste_yield": "94980cab531aae10b7",
       "N9_04_U1c_sculpted_trousers_fold_gl": "ec82108605a1cdf963",
+      "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
@@ -67,6 +71,7 @@
       "N9_01_14c_batter_vs_whipped_cream": "e70fae29485bc17c73",
       "N9_01_15a1_immiscible_vs_miscible": "cf14b024c130980de4",
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
+      "N9_02_E02c_lighter_alcohol_torch": "5a6662898dec8b92c7",
       "N9_02_E02d_flame_zone_thermometry": "497f8aea3e4e4990af",
       "N9_02_E02e_lighter_ignites_cigarette": "892ca5337ca0d3d517",
       "N9_02_E02g_causal_ignition_chain": "e459b1ebc50e62893c",
@@ -78,12 +83,7 @@
     }
   },
   "previousRevisions": {
-    "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
-    "N9_02_E02f_franka_water_quenches_candle": "79d4fa42128b36389a",
-    "N9_00_franka_robotiq_universal_5domains": "51c3b1c97b26f3406b",
-    "N9_01_14a_ketchup_vs_toothpaste_yield": "d33853c29c105a2c9d",
-    "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
-    "N9_02_E02c_lighter_alcohol_torch": "c89179d3f9cc079de7"
+    "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba"
   },
   "groups": {
     "coupled": {
@@ -850,8 +850,8 @@
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
-      "rev": "79d4fa42128b36389a",
-      "mediaRevision": "3d358d74ae47859441eecafeb708faed1b89fee9"
+      "rev": "b787cc0247efff0256",
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
     },
     {
       "id": "N9_04_F1_denim_sleeve",
@@ -872,8 +872,8 @@
       "seconds": 4.0,
       "width": 1280,
       "height": 720,
-      "rev": "51c3b1c97b26f3406b",
-      "mediaRevision": "776be0075a269680cbed06ecaaa5364ae82e6af4"
+      "rev": "f9cee0470b0b26f747",
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
     },
     {
       "id": "N9_05_R54_n52_pair",
@@ -2624,8 +2624,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "d33853c29c105a2c9d",
-      "mediaRevision": "993587478e661a058efd40ae09b28e0f27b5c754",
+      "rev": "94980cab531aae10b7",
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
       "tags": [
         "fluid_ketchup",
         "番茄酱",
@@ -2655,11 +2655,11 @@
       "group": "fabric",
       "zh": "双臂叠卡其工装短裤",
       "en": "Folding cargo shorts",
-      "rev": "92103982b1896c508e",
+      "rev": "74a6807d41d8fabbda",
       "width": 1280,
       "height": 720,
-      "seconds": 6.93,
-      "mediaRevision": "78d39844a61b9f8f5a499d774185f2ed4da268c9"
+      "seconds": 16.0,
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
     },
     {
       "id": "N9_02_E03_wind_aerodynamics_coherence",
@@ -2929,8 +2929,8 @@
       "seconds": 5.0,
       "width": 1280,
       "height": 720,
-      "rev": "c89179d3f9cc079de7",
-      "mediaRevision": "3d358d74ae47859441eecafeb708faed1b89fee9"
+      "rev": "5a6662898dec8b92c7",
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
     },
     {
       "id": "N9_02_E02d_flame_zone_thermometry",
