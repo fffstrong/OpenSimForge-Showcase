@@ -196,3 +196,14 @@ li b{margin-right:24px;color:#cb4219;font:600 14px monospace}
 .branches button:hover{color:var(--ink)}
 .branches [aria-pressed=true]{color:var(--ink);border-color:var(--accent)}
 @media(max-width:650px){.branches{gap:2px 14px;padding:6px 12px;margin:-5px 0 18px}.branches button{font-size:13px}}
+
+@media(min-width:1121px){
+  .branches:has([data-group="cable"][aria-pressed="true"]) + .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+#focus{margin:0;padding:12px 22px 0;font-size:15px;line-height:1.55;color:#efefef}
+#player:has(#focus:not([hidden])) #film{max-height:max(145px,calc(94dvh - 264px))}
+@media(max-width:680px){#focus{padding:10px 12px 0;font-size:14px}}
+@media(max-height:480px) and (orientation:landscape){
+  #focus{padding:6px 12px 0;font-size:13px}
+  #player:has(#focus:not([hidden])) #film{max-height:max(130px,calc(94dvh - 188px))}
+}

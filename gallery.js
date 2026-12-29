@@ -332,7 +332,7 @@ function filter() {
   results = data.demos.filter(d => {
     if (selected === 'deformables' ? !isFlexible(d.group) : selected !== 'all' && selected !== d.group) return false;
     const group = data.groups[d.group];
-    const index = [d.zh,d.en,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...labels[edition(d)]].join(' ').toLowerCase();
+    const index = [d.zh,d.en,d.id,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...labels[edition(d)]].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
   hero.hidden = !!term;
@@ -427,6 +427,10 @@ function showFilm(index) {
   badge.className = 'edition';
   markEdition(badge, d);
   $('#playing').replaceChildren(d[lang], badge);
+  const focus = $('#focus');
+  focus.textContent = d.focus?.[lang] || '';
+  focus.hidden = !focus.textContent;
+  film.setAttribute('aria-describedby', focus.hidden ? 'playing' : 'focus');
   sequence();
   $('#prev').disabled = $('#nextFilm').disabled = playlist.length < 2;
   film.style.aspectRatio = d.width + ' / ' + d.height;
@@ -448,7 +452,7 @@ function route() {
   const key = location.hash.slice(1);
   const demo = data.demos.find(d => d.id === key);
   if (key === 'architecture') openAbout();
-  if (demo) openFilm(demo, data.demos);
+  if (demo) openFilm(demo, results.includes(demo) ? results : data.demos);
 }
 function setup(catalog) {
   data = catalog;
@@ -522,7 +526,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=48').then(r => {
+fetch('catalog.json?v=49').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {

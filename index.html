@@ -9,11 +9,11 @@
   <meta property="og:title" content="create anything · Simulation Gallery">
   <meta property="og:image" content="https://fffstrong.github.io/OpenSimForge-Showcase/posters/featured.jpg">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://gcore.jsdelivr.net" crossorigin>
-  <link rel="preload" href="catalog.json?v=48" as="fetch" crossorigin>
-  <script src="gallery.js?v=49" defer></script>
+  <link rel="preload" href="catalog.json?v=49" as="fetch" crossorigin>
+  <script src="gallery.js?v=50" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -73,6 +73,7 @@
       <button class="circle dismiss"><svg><use href="#close"/></svg></button>
     </div>
     <video id="film" muted controls playsinline loop preload="none"></video>
+    <p id="focus" hidden></p>
     <div class="playback">
       <select id="source">
         <option value="auto" data-text="auto">自动选源</option>

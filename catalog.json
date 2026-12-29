@@ -99,19 +99,184 @@
       "mediaRevision": "3d358d74ae47859441eecafeb708faed1b89fee9"
     },
     {
-      "id": "N9_04_D41k_polyester_line",
+      "id": "N9_04_R41b_climbing_knot",
       "group": "cable",
-      "zh": "双编聚酯绳抓举",
-      "en": "Lifting a polyester line",
-      "seconds": 8.17,
+      "zh": "攀岩绳 · 双臂收紧预结",
+      "en": "Climbing rope · tightening a loose knot",
+      "tags": [
+        "deform_climbing_rope",
+        "绳缆",
+        "绳结",
+        "自接触",
+        "kernmantle"
+      ],
+      "focus": {
+        "zh": "两臂向外拉紧预先打好的松结。看松爪后的交叉处，绳圈宽度从约 101 毫米缩到 26 毫米。",
+        "en": "The arms pull a pre-tied knot tight. Watch the crossing after release. The loop narrows from about 101 to 26 mm."
+      },
+      "rev": "1dd17f6f81b51bbb67",
       "width": 1280,
       "height": 720,
-      "rev": "31b737af0b26f0bbe0",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "seconds": 7.0,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41e_spring_recoil",
+      "group": "cable",
+      "zh": "螺旋弹簧线 · 拉伸与回卷",
+      "en": "Coiled cord · stretch and recoil",
       "tags": [
-        "双编织",
-        "涤纶绳"
-      ]
+        "deform_coiled_spring_cord",
+        "绳缆",
+        "电话线",
+        "弹簧绳",
+        "spring"
+      ],
+      "focus": {
+        "zh": "左端固定，夹爪向外拉开线圈。两端最远相距约 419 毫米，松爪回卷后稳定在约 215 毫米。",
+        "en": "Watch the gaps between coils close as the gripper lets go. The end-to-end distance falls from a peak of 419 mm to about 215 mm."
+      },
+      "rev": "ecbcff9d5804149902",
+      "width": 1280,
+      "height": 720,
+      "seconds": 5.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41g_ffc_twist",
+      "group": "cable",
+      "zh": "扁平排线 · 扭转与释放",
+      "en": "Flat ribbon cable · twist and release",
+      "tags": [
+        "deform_flat_data_ribbon",
+        "绳缆",
+        "FFC",
+        "数据线",
+        "扁平线缆",
+        "扭转"
+      ],
+      "focus": {
+        "zh": "左端固定，右侧夹爪转动。沿红边看夹爪附近的排线扭转约 270°，再看自由端落桌。",
+        "en": "Follow the red edge near the gripper as the wrist turns about 270° against the fixed end. Watch the free end drop when the fingers open."
+      },
+      "rev": "8c9baeb704f918f027",
+      "width": 1280,
+      "height": 720,
+      "seconds": 5.33,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41h_harness_routing",
+      "group": "cable",
+      "zh": "编织护套线束 · 绕轴成形",
+      "en": "Braided harness · forming around a spool",
+      "tags": [
+        "deform_braided_harness",
+        "绳缆",
+        "绕鼓",
+        "编织线束",
+        "绕线"
+      ],
+      "focus": {
+        "zh": "线束一端固定，夹爪带着另一端绕轴弯曲。看夹爪撤离后，线束如何保持 U 形。",
+        "en": "One end stays fixed as the gripper guides the other around the spool. Watch the U-shaped bend hold after release."
+      },
+      "rev": "867215a251fe98e704",
+      "width": 1280,
+      "height": 720,
+      "seconds": 5.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41f_copper_set",
+      "group": "cable",
+      "zh": "退火铜线 · 绕柱后保形",
+      "en": "Annealed copper · permanent bend",
+      "tags": [
+        "deform_copper_dahl_cable",
+        "绳缆",
+        "铜芯线",
+        "裸铜",
+        "塑性",
+        "Dahl",
+        "wire"
+      ],
+      "focus": {
+        "zh": "看夹爪离开后留在销柱旁的弯角。铜线相对初态的最大残余位移约 133 毫米，可与橡胶软管对照。",
+        "en": "Watch the bend stay around the post. The largest residual displacement is about 133 mm. Compare the rubber hose."
+      },
+      "rev": "55634245a783a7526e",
+      "width": 1280,
+      "height": 720,
+      "seconds": 5.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41r_rubber_recovery",
+      "group": "cable",
+      "zh": "橡胶软管 · 绕柱后回弹",
+      "en": "Rubber hose · elastic recovery",
+      "tags": [
+        "deform_rubber_hose",
+        "绳缆",
+        "橡胶管",
+        "弹性"
+      ],
+      "focus": {
+        "zh": "夹爪沿与铜线相同的轨迹弯管。看自由端弹回，软管相对初态的最大残余位移约 9 毫米。",
+        "en": "The gripper repeats the copper bend. Watch the free end spring back. The largest residual displacement is about 9 mm."
+      },
+      "rev": "87fdb2cd1ad3249666",
+      "width": 1280,
+      "height": 720,
+      "seconds": 5.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_R41l_pu_tube_flex",
+      "group": "cable",
+      "zh": "PU 气管 · 自重弯曲与回直",
+      "en": "PU tubing · sag and recovery",
+      "tags": [
+        "deform_pu_air_tube",
+        "绳缆",
+        "聚氨酯气管",
+        "PU软管",
+        "气动管",
+        "polyurethane"
+      ],
+      "focus": {
+        "zh": "从中点提起未加压的气管，横移后放开。两端平均比中点最多低约 149 毫米。看管子落桌后回直。",
+        "en": "The gripper lifts the unpressurized tube at its midpoint and moves sideways. Watch the ends sag and the tube straighten on landing."
+      },
+      "rev": "3de5109450a1b36fe6",
+      "width": 1280,
+      "height": 720,
+      "seconds": 8.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
+    },
+    {
+      "id": "N9_04_D41i_vanilla_vs_patchB_compare",
+      "group": "cable",
+      "zh": "麻绳 · 夹持与碰撞对照",
+      "en": "Hemp rope · grasp and collider view",
+      "tags": [
+        "deform_hemp_rope",
+        "绳缆",
+        "麻绳抓举",
+        "Franka",
+        "Robotiq",
+        "碰撞体"
+      ],
+      "focus": {
+        "zh": "左右两图同步展示同一次抓举。左图看绳身下垂和落桌堆叠，右图看指垫与绳索碰撞体何时分离。",
+        "en": "Two views of one lift. Watch the rope fall into loose folds on the left and the finger pads separate from the rope colliders on the right."
+      },
+      "rev": "2446e0c41e4115e8c9",
+      "width": 1928,
+      "height": 584,
+      "seconds": 7.17,
+      "mediaRevision": "a1a8f41cb06b91386fc9f2234fd7b396a84992ad"
     },
     {
       "id": "N9_04_F3_jelly_press",
@@ -189,21 +354,6 @@
       "height": 720,
       "rev": "77d259ed43afbd8e56",
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
-      "id": "N9_04_D41b_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "双臂拉紧攀岩绳结",
-      "en": "Tightening a climbing rope knot",
-      "seconds": 7.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "52864574fb3c877893",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "攀登绳",
-        "kernmantle"
-      ]
     },
     {
       "id": "N9_04_P11_tearable_chips_bag_compare",
@@ -327,22 +477,6 @@
       "mediaRevision": "547029be33dc6552500e8630d8527af67031fbd3"
     },
     {
-      "id": "N9_04_D41l_pu_air_tube",
-      "group": "cable",
-      "zh": "聚氨酯气管抓举",
-      "en": "Lifting a polyurethane air tube",
-      "seconds": 8.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "aa644468416c3cd9eb",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "PU",
-        "气动软管",
-        "零表压"
-      ]
-    },
-    {
       "id": "N9_02_E02f_franka_water_quenches_candle",
       "group": "field",
       "zh": "倒水熄灭蜡烛",
@@ -407,21 +541,6 @@
       "height": 720,
       "rev": "73d348156e5888ef69",
       "mediaRevision": "c68ad595e952f0a340d27fb7a9715914052d7a6b"
-    },
-    {
-      "id": "N9_04_D41j_pp_hawser",
-      "group": "cable",
-      "zh": "三股聚丙烯绳抓举",
-      "en": "Lifting a polypropylene rope",
-      "seconds": 8.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "df94a3c5484b52015d",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "PP",
-        "缆绳"
-      ]
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -587,39 +706,6 @@
       "height": 720,
       "rev": "8741fc64f548269313",
       "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
-      "id": "N9_04_D41a_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "尼龙绳、铜芯线与同轴缆绕鼓",
-      "en": "Nylon, copper and coax around drums",
-      "seconds": 7.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "557112ed9db0a4128c",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "尼龙绳",
-        "硅胶铜芯线",
-        "铜芯塑性缆",
-        "铠装同轴电缆",
-        "armored",
-        "coax"
-      ]
-    },
-    {
-      "id": "N9_04_D41e_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "弹簧电话线回卷",
-      "en": "Coiled cord recoil",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "878e82e1d660ed0945",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "螺旋弹簧线"
-      ]
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -919,87 +1005,6 @@
       "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
     },
     {
-      "id": "N9_04_D41c_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "编织卷轴线缆收卷",
-      "en": "Winding a braided cable",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "39ceb0eead70ce7bae",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "编织线",
-        "线轴",
-        "卷盘",
-        "铜芯",
-        "spool"
-      ]
-    },
-    {
-      "id": "N9_04_D41d_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "麻绳与硅胶线盘绕",
-      "en": "Coiling hemp rope and silicone cable",
-      "seconds": 7.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "fa187a5ca408c887a5",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "麻绳",
-        "硅胶线缆"
-      ]
-    },
-    {
-      "id": "N9_04_D41f_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "铜芯线与橡胶软管弯折",
-      "en": "Bending copper wire and rubber hose",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "5c658e826e22be747b",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "铜丝",
-        "铜芯塑性线",
-        "橡胶管",
-        "Dahl"
-      ]
-    },
-    {
-      "id": "N9_04_D41g_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "扁鞋带绕柱与排线扭转",
-      "en": "Flat shoelace and ribbon cable",
-      "seconds": 5.33,
-      "width": 1280,
-      "height": 720,
-      "rev": "391d29785a143b6b85",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "扁平鞋带",
-        "扁平数据排线",
-        "FFC"
-      ]
-    },
-    {
-      "id": "N9_04_D41h_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "编织线束绕轴定型",
-      "en": "Winding a braided harness",
-      "seconds": 5.17,
-      "width": 1280,
-      "height": 720,
-      "rev": "6c63b311ece70b2440",
-      "mediaRevision": "62eb3286de732b6b773a1329724f95b1e126d615",
-      "tags": [
-        "线缆绕轴",
-        "高压硅胶线段"
-      ]
-    },
-    {
       "id": "N9_04_D42b_vanilla_vs_patchA_compare",
       "group": "fabric",
       "zh": "三种面料垂坠",
@@ -1031,53 +1036,6 @@
       "height": 720,
       "rev": "981cea482240983338",
       "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_04_D41i_vanilla_vs_patchB_compare",
-      "group": "cable",
-      "zh": "麻绳抓举与碰撞体对照",
-      "en": "Hemp rope lift and colliders",
-      "seconds": 7.17,
-      "width": 1928,
-      "height": 584,
-      "rev": "99ea382c0961bd1a76",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "tags": [
-        "夹持",
-        "麻绳",
-        "机械臂",
-        "Robotiq"
-      ]
-    },
-    {
-      "id": "N9_04_D41m_cotton_rope",
-      "group": "cable",
-      "rev": "8cfbed2d55f2ca85b0",
-      "width": 1280,
-      "height": 720,
-      "seconds": 8.17,
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
-      "zh": "编织棉绳抓举",
-      "en": "Lifting a braided cotton rope",
-      "tags": [
-        "棉绳"
-      ]
-    },
-    {
-      "id": "N9_04_D41n_hv_silicone_cable",
-      "group": "cable",
-      "rev": "7d004cecee32508c96",
-      "width": 1280,
-      "height": 720,
-      "seconds": 8.17,
-      "mediaRevision": "62eb3286de732b6b773a1329724f95b1e126d615",
-      "zh": "高压硅胶线段抓举",
-      "en": "Lifting a high-voltage silicone cable",
-      "tags": [
-        "高压硅胶线缆",
-        "无接头",
-        "HV"
-      ]
     },
     {
       "id": "N9_04_D43c_vanilla_vs_patchD_compare",
