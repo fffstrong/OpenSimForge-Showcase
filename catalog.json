@@ -991,8 +991,8 @@
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "rev": "92277e62242a3c9c6f",
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "rev": "6c63b311ece70b2440",
+      "mediaRevision": "62eb3286de732b6b773a1329724f95b1e126d615",
       "tags": [
         "线缆绕轴",
         "高压硅胶线段"
@@ -1065,11 +1065,11 @@
     {
       "id": "N9_04_D41n_hv_silicone_cable",
       "group": "cable",
-      "rev": "399a38759a0c8c7a5a",
+      "rev": "7d004cecee32508c96",
       "width": 1280,
       "height": 720,
       "seconds": 8.17,
-      "mediaRevision": "16c5ceea2191fa61b690bb51306ef6b4707bada0",
+      "mediaRevision": "62eb3286de732b6b773a1329724f95b1e126d615",
       "zh": "高压硅胶线段抓举",
       "en": "Lifting a high-voltage silicone cable",
       "tags": [
