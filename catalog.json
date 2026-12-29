@@ -10,8 +10,6 @@
       "N9_01_16_glue": "b24dc50b8768afd180",
       "N9_01_17_soft_serve": "e78d0811dd0849d8ce",
       "N9_01_17_soft_serve_section": "ebecf1f81ded36c5a3",
-      "N9_06_M1_fridge": "973d319590cc21475a",
-      "N9_06_M2_push_drawer": "6bb371984246e75c4e",
       "N9_06_M3_stapler": "64b2bf32e407460d9d"
     },
     "updated": {
@@ -59,7 +57,9 @@
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "d13be5d97b8791de7f",
       "N9_P2_04_nonconvex_socket_insert": "2416f2b22aefb72c49",
       "N9_03_G34b_hot_water_sugar_dissolution": "5200e85d97c86fdce3",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69"
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "26f459250c5b809d69",
+      "N9_06_M1_fridge": "72021940bfdfec268b",
+      "N9_06_M2_push_drawer": "24e5e75a9213bdad1c"
     }
   },
   "previousRevisions": {
@@ -2556,24 +2556,24 @@
     {
       "id": "N9_06_M1_fridge",
       "group": "joint",
-      "zh": "冰箱门 · 磁吸密封与压差",
-      "en": "Refrigerator door and magnetic seal",
-      "rev": "973d319590cc21475a",
+      "zh": "冰箱门 · 自动吸合与两次试拉",
+      "en": "Self-closing fridge · two pull tests",
+      "rev": "72021940bfdfec268b",
       "width": 1280,
       "height": 720,
-      "seconds": 8.2,
-      "mediaRevision": "6a71701f0fbec6fd1e3514c2b74799bf7bf624df"
+      "seconds": 15.23,
+      "mediaRevision": "5df79a4767864ffcf907d2bc4d46ad827bd9bb1f"
     },
     {
       "id": "N9_06_M2_push_drawer",
       "group": "joint",
-      "zh": "按压反弹抽屉 · 解锁与回扣",
-      "en": "Push-to-open drawer",
-      "rev": "6bb371984246e75c4e",
+      "zh": "反弹抽屉 · 轻按与解锁",
+      "en": "Push-to-open drawer · tap vs press",
+      "rev": "24e5e75a9213bdad1c",
       "width": 1280,
       "height": 720,
-      "seconds": 6.8,
-      "mediaRevision": "6a71701f0fbec6fd1e3514c2b74799bf7bf624df"
+      "seconds": 8.27,
+      "mediaRevision": "5df79a4767864ffcf907d2bc4d46ad827bd9bb1f"
     },
     {
       "id": "N9_06_M3_stapler",
