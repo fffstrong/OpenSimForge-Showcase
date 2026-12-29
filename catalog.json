@@ -3,7 +3,9 @@
     "added": {
       "N9_03_G46_franka_potted_soil_excavation": "9b8e58778a6d383de7",
       "N9_04_U1f_utility_shorts_fold": "92103982b1896c508e",
-      "N9_04_R44_epe_compression": "fe45a818ad7b83eeab"
+      "N9_04_R44_epe_compression": "fe45a818ad7b83eeab",
+      "N9_05_R54_n52_pair": "ac72e9ee5313c956c4",
+      "N9_05_R54_eddy_ring": "9f478cded72be408ff"
     },
     "updated": {
       "N9_01_11a_water_square_glass": "ba1bf428359e629b7a",
@@ -46,7 +48,9 @@
       "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
       "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
       "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
-      "N9_04_U1e_denim_jacket_fold_rtx": "f8fd0dccc23cdf5d8c"
+      "N9_04_U1e_denim_jacket_fold_rtx": "f8fd0dccc23cdf5d8c",
+      "N9_P2_04_nonconvex_socket_insert": "d0f87b0c22b0e99686",
+      "N9_P1_05_m20_bolt": "e0519d9a75571d145d"
     }
   },
   "previousRevisions": {
@@ -54,7 +58,9 @@
     "N9_03_G32_dry_vs_wet_sand_cleavage": "2949bf19b8d4cb4f7d",
     "N9_04_F3_jelly_press": "8c5669b70a936d69cf",
     "N9_04_U3_pudding_unmold_plate_rtx": "5fe6c9aea4db79ca5a",
-    "N9_04_U4_mpm_clay_pinch_rtx": "0473a658bd0406bc69"
+    "N9_04_U4_mpm_clay_pinch_rtx": "0473a658bd0406bc69",
+    "N9_P2_04_nonconvex_socket_insert": "99b20dfd261cc66641",
+    "N9_P1_05_m20_bolt": "6b417e13ea83ba8822"
   },
   "groups": {
     "coupled": {
@@ -526,17 +532,6 @@
       "mediaRevision": "2ccc9f313989e9395524db274607f26cced9e35c"
     },
     {
-      "id": "N9_P2_01_gear_mesh",
-      "group": "joint",
-      "zh": "齿轮正反转",
-      "en": "Meshing gears",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "b7e5c91cf0e25f956d",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_08_C85b_stove_knob_contact_searing",
       "group": "coupled",
       "zh": "明火煎牛排",
@@ -691,17 +686,6 @@
       "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
     },
     {
-      "id": "N9_P2_02_glass_bottle_drop",
-      "group": "rigid",
-      "zh": "玻璃瓶跌落",
-      "en": "Dropping a bottle",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "cccb94fe91699b8c36",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_00_franka_robotiq_universal_5domains",
       "group": "coupled",
       "zh": "多物理交互工作台",
@@ -711,6 +695,135 @@
       "height": 720,
       "rev": "51c3b1c97b26f3406b",
       "mediaRevision": "776be0075a269680cbed06ecaaa5364ae82e6af4"
+    },
+    {
+      "id": "N9_05_R54_n52_pair",
+      "group": "rigid",
+      "zh": "N52 钕磁铁 · 推近与吸合",
+      "en": "N52 magnets · approach and capture",
+      "tags": [
+        "N52",
+        "钕磁铁",
+        "permanent magnet",
+        "magnetic attraction"
+      ],
+      "focus": {
+        "zh": "左侧磁铁固定。夹爪从右侧缓慢推动另一块磁铁，观察磁力怎样让它脱离指尖，自己走完最后一段距离。",
+        "en": "The left magnet is fixed. Watch the right bar pull away from the advancing fingers and close the last gap under magnetic attraction."
+      },
+      "rev": "ac72e9ee5313c956c4",
+      "seconds": 8.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
+    },
+    {
+      "id": "N9_05_R54_eddy_ring",
+      "group": "rigid",
+      "zh": "磁悬浮环 · 涡流阻尼",
+      "en": "Levitating ring · eddy-current damping",
+      "tags": [
+        "涡流阻尼",
+        "悬浮环",
+        "eddy current",
+        "levitation"
+      ],
+      "focus": {
+        "zh": "开头用慢动作看上环沿玻璃杆落下、反弹。两环同极相对，铜套中的涡流使振幅逐渐减小。最后两环表面相隔约 17.5 毫米。",
+        "en": "The opening shows the first rebounds in slow motion. Like poles repel along the glass guide. Eddy currents in the copper sleeve damp the oscillations until the magnet faces settle about 17.5 mm apart."
+      },
+      "rev": "9f478cded72be408ff",
+      "seconds": 9.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
+    },
+    {
+      "id": "N9_05_R56b_brittle_glass_bottle_shatter",
+      "group": "rigid",
+      "zh": "玻璃瓶 · 低落差与高落差",
+      "en": "Glass bottle · two drop heights",
+      "seconds": 20.0,
+      "width": 1280,
+      "height": 720,
+      "rev": "b207cbcfc929d2235e",
+      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb",
+      "tags": [
+        "玻璃瓶",
+        "glass bottle",
+        "fracture",
+        "Voronoi"
+      ],
+      "focus": {
+        "zh": "先看左瓶低处落下，再看右瓶从高处撞击桌面。留意瓶颈和瓶身碎片的飞散方向。",
+        "en": "The bottle on the left survives a short drop. Watch the neck and sidewall fragments scatter when the second bottle hits the table from higher up."
+      }
+    },
+    {
+      "id": "N9_05_R56_brittle_porcelain_shatter",
+      "group": "rigid",
+      "zh": "陶瓷杯 · 冲击破碎",
+      "en": "Porcelain mug · impact fracture",
+      "seconds": 20.0,
+      "width": 1280,
+      "height": 720,
+      "rev": "fef7b3ce9c66706c5d",
+      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb",
+      "tags": [
+        "陶瓷杯",
+        "porcelain mug",
+        "brittle impact",
+        "碎瓷"
+      ],
+      "focus": {
+        "zh": "同一只夹爪依次释放两只瓷杯。左杯保持完整，右杯从更高处落下，碎片在桌面上独立翻滚、碰撞。",
+        "en": "The gripper releases two mugs in succession. The first stays intact. After the higher drop on the right, watch the porcelain fragments tumble and collide independently."
+      }
+    },
+    {
+      "id": "N9_P2_04_nonconvex_socket_insert",
+      "group": "rigid",
+      "zh": "插头插座 · 对位与插入",
+      "en": "Plug and socket · alignment and insertion",
+      "tags": [
+        "插头",
+        "插座",
+        "socket",
+        "plug",
+        "insertion"
+      ],
+      "focus": {
+        "zh": "夹爪先在孔位旁试探，再抬高、横移并对准三个插孔。看插脚进入面板后，夹爪怎样张开撤离。",
+        "en": "The gripper first approaches off center, lifts the plug, and aligns the three pins. Watch the fingers open and withdraw after insertion."
+      },
+      "rev": "d0f87b0c22b0e99686",
+      "seconds": 8.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
+    },
+    {
+      "id": "N9_P1_05_m20_bolt",
+      "group": "rigid",
+      "zh": "M20 螺栓螺母 · 正反旋拧",
+      "en": "M20 fastener · forward and reverse turns",
+      "tags": [
+        "M20",
+        "螺丝",
+        "螺纹",
+        "bolt",
+        "nut",
+        "screw"
+      ],
+      "focus": {
+        "zh": "螺母起始时已啮合。夹爪转动再反转，螺母沿轴向进退。转角与位移由 2.5 毫米螺距约束关联。",
+        "en": "The nut starts engaged. As the gripper turns and reverses, a 2.5 mm pitch constraint couples the rotation to axial travel along the bolt."
+      },
+      "rev": "e0519d9a75571d145d",
+      "seconds": 8.0,
+      "width": 1280,
+      "height": 720,
+      "mediaRevision": "3a081a298397706852d18388c398dc46e869d6d1"
     },
     {
       "id": "N9_04_U1e_denim_jacket_fold_rtx",
@@ -823,17 +936,6 @@
       "mediaRevision": "ddaa8fe3496a9f7e4e99c29c29dd6eb2ff737ad1"
     },
     {
-      "id": "N9_P2_04_nonconvex_socket_insert",
-      "group": "rigid",
-      "zh": "插头对位插接",
-      "en": "Socket insertion",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "99b20dfd261cc66641",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_01_15c_soda_vs_cola_pour",
       "group": "liquid",
       "zh": "苏打水与可乐",
@@ -845,17 +947,6 @@
       "mediaRevision": "d8856aec0e9bb35ebe709181dc5f93cdea414363"
     },
     {
-      "id": "N9_P1_07_porcelain_mug_drop",
-      "group": "rigid",
-      "zh": "抓取与跌落陶瓷杯",
-      "en": "Dropping a mug",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "ab3362e9d27d58608f",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
-    },
-    {
       "id": "N9_02_E02f_shadow_hand_cigarette",
       "group": "field",
       "zh": "灵巧手持烟点火",
@@ -865,28 +956,6 @@
       "height": 720,
       "rev": "c357f6cc658c650469",
       "mediaRevision": "993d649ff9a3b1ad249452630b4311ba2eeb692f"
-    },
-    {
-      "id": "N9_05_R55_optical_glassware_nesting",
-      "group": "rigid",
-      "zh": "玻璃烧杯嵌套",
-      "en": "Nesting glassware",
-      "seconds": 24.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "659ce2d83b1471eda3",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_P2_05_eccentric_rolypoly",
-      "group": "rigid",
-      "zh": "偏心滚动体回正",
-      "en": "Self-righting toy",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "8741fc64f548269313",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -1095,61 +1164,6 @@
       "width": 1280,
       "height": 720,
       "rev": "55eb57a64c93e372b3",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_05_R54_magnets_and_tribology_ramp",
-      "group": "rigid",
-      "zh": "磁体、涡流与摩擦",
-      "en": "Magnets and friction",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "10c7397e1c6f94a6e8",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_05_R56_brittle_porcelain_shatter",
-      "group": "rigid",
-      "zh": "陶瓷杯破碎",
-      "en": "Porcelain fracture",
-      "seconds": 20.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "fef7b3ce9c66706c5d",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_05_R56b_brittle_glass_bottle_shatter",
-      "group": "rigid",
-      "zh": "玻璃瓶破碎",
-      "en": "Glass fracture",
-      "seconds": 20.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "b207cbcfc929d2235e",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_P1_05_m20_bolt",
-      "group": "rigid",
-      "zh": "旋拧 M20 螺母",
-      "en": "Threading an M20 nut",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "6b417e13ea83ba8822",
-      "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
-    },
-    {
-      "id": "N9_P2_03_thin_card_slide",
-      "group": "rigid",
-      "zh": "推卡与边缘夹取",
-      "en": "Gripping a thin card",
-      "seconds": 14.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "0d49588823eff8087e",
       "mediaRevision": "6d100fc47449fd95a87f80b72b98c3a406e1c7bb"
     }
   ],
