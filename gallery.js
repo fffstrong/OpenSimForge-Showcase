@@ -147,13 +147,33 @@ function sourceURL(route, demo) {
   return sources[route.host](item);
 }
 
+// Keep bandwidth available for the user's clip, especially on cold mobile loads.
+const posters = [];
+let loadingPosters = 0;
 function setPoster(image, demo) {
-  const fallback = ['cdn', 'gcore'];
-  image.onerror = () => {
-    if (fallback.length) image.src = mirror(fallback.shift(), demo) + poster(demo).split('?')[0];
-    else image.onerror = null;
-  };
-  image.src = poster(demo);
+  posters.push({image, demo});
+  queueMicrotask(loadPosters);
+}
+function loadPosters() {
+  while (!player.open && loadingPosters < 3 && posters.length) {
+    const {image, demo} = posters.shift();
+    if (!image.isConnected) continue;
+    loadingPosters++;
+    const fallback = ['cdn', 'gcore'];
+    const finish = () => {
+      image.onload = image.onerror = null;
+      loadingPosters--;
+      loadPosters();
+    };
+    image.fetchPriority = 'low';
+    image.onload = finish;
+    image.onerror = () => {
+      if (fallback.length && image.isConnected) {
+        image.src = mirror(fallback.shift(), demo) + poster(demo).split('?')[0];
+      } else finish();
+    };
+    image.src = poster(demo);
+  }
 }
 function setMessage(key) {
   text('#message', key ? tr(key) : '');
@@ -201,7 +221,9 @@ function createPlayback(media) {
       if (!active()) return;
       // Quickly abandon a silent host, but allow a stream already receiving data to buffer.
       const starting = media.readyState === 0;
-      const timeout = starting && queue.length ? 1650 : queue.length ? 5000 : 15000;
+      // On a cold connection, the compact Pages stream can take several seconds to respond.
+      const startLimit = isFilm && route.compact && route.host === 'pages' ? 6000 : 1650;
+      const timeout = starting && queue.length ? startLimit : queue.length ? 5000 : 15000;
       timer = setTimeout(() => {
         if (!active() || media.readyState >= 3 || token !== serial) return;
         if (starting && media.readyState > 0) watch();
@@ -520,6 +542,7 @@ function setup(catalog) {
     dialog.onclose = () => {
       if (dialog === player) {
         movie.stop();
+        loadPosters();
       }
       if (/^#(N9_|architecture)/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search);
       syncPreview();
@@ -543,7 +566,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=64').then(r => {
+fetch('catalog.json?v=65').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {

@@ -34,7 +34,7 @@
       "N9_04_F1_denim_sleeve": "cfbcabbb7018bd1d04",
       "N9_04_U1c_sculpted_trousers_fold_gl": "faece266ddffbdb2e3",
       "N9_04_U1d_sculpted_skirt_fold_gl": "63d63afe6e929a4d1e",
-      "N9_04_U1_tailored_shirt_fold_rtx": "e80a97bf149ae6b62a",
+      "N9_04_U1_tailored_shirt_fold_rtx": "99679947b53012ef99",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "6d093c581203834928",
       "N9_04_R41l_pu_tube_flex": "f87c6d76d4bbfad5ee",
       "N9_04_P4_stiff_bag_filled_compare": "9c0fcea4693eb91fba",
@@ -45,7 +45,8 @@
       "N9_04_U3_pudding_unmold_plate_rtx": "9894898a4cd12c5c58",
       "N9_04_U4_mpm_clay_pinch_rtx": "f177cb185157155504",
       "N9_04_P14_crisps_pour": "5c02f654b52db317c5",
-      "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a"
+      "N9_04_D43c_vanilla_vs_patchD_compare": "87ad8b89ca1a16c92a",
+      "N9_04_U1e_denim_jacket_fold_rtx": "f8fd0dccc23cdf5d8c"
     }
   },
   "previousRevisions": {
@@ -239,8 +240,8 @@
       "seconds": 10.93,
       "width": 1280,
       "height": 720,
-      "rev": "e80a97bf149ae6b62a",
-      "mediaRevision": "78d39844a61b9f8f5a499d774185f2ed4da268c9"
+      "rev": "99679947b53012ef99",
+      "mediaRevision": "a674fade1133286a8134df6733d3ed6867225295"
     },
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
@@ -719,8 +720,8 @@
       "seconds": 11.4,
       "width": 1280,
       "height": 720,
-      "rev": "9d7d7a4591ec2c680f",
-      "mediaRevision": "5d02c7ba7c917b1a5ab11379916398b657b45d67"
+      "rev": "f8fd0dccc23cdf5d8c",
+      "mediaRevision": "a674fade1133286a8134df6733d3ed6867225295"
     },
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
