@@ -50,7 +50,7 @@
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
       "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
       "N9_05_R56b_brittle_glass_bottle_shatter": "a5c4a391e512461ee9",
-      "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87",
+      "N9_05_R56_brittle_porcelain_shatter": "2fa64cab468e86f6e2",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
       "N9_04_U1e_denim_jacket_fold_rtx": "5ad48ee9bd6a6e075b",
@@ -100,7 +100,8 @@
     "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
     "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
     "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
-    "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7"
+    "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
+    "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87"
   },
   "groups": {
     "coupled": {
@@ -1214,14 +1215,14 @@
         "碎瓷"
       ],
       "focus": {
-        "zh": "夹爪先把左杯抬高约 7 厘米，松手后杯子保持完整。再把右杯抬高约 25 厘米。留意落地后杯把和杯底的碎片怎样翻滚、碰撞并停下。",
-        "en": "The left mug stays intact after a 7 cm lift and release. The gripper lifts the right mug about 25 cm. Watch pieces of the handle and base tumble, collide and come to rest."
+        "zh": "两个陶瓷杯质量均为 310 克，材料和断裂条件相同。左侧抬高约 7.3 厘米后落下，保持完整。右侧抬高约 33.2 厘米后落下，破裂成 37 片。",
+        "en": "Both samples weigh 310 g and share the same fracture model. The left porcelain mug stays intact after a 7.3 cm lift. The right one breaks into 37 pieces after a 33.2 cm lift."
       },
-      "rev": "1032c75942ae1e4e87",
+      "rev": "2fa64cab468e86f6e2",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e"
+      "mediaRevision": "6c92bff7e3abbb351419887bf69eaaaef3f6bb90"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
