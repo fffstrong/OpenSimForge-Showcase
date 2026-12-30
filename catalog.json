@@ -65,7 +65,7 @@
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
-      "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
+      "N9_01_15c_soda_vs_cola_pour": "9ed0cfdb27f2428c50",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
@@ -2815,8 +2815,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "58142b23650ad38b64",
-      "mediaRevision": "67f046ba0b94e3fe96db688776a7677a1b58a4cc",
+      "rev": "9ed0cfdb27f2428c50",
+      "mediaRevision": "e598ae01bc6b53da68f34e55ad7b380e40f566c3",
       "tags": [
         "fluid_soda_water",
         "苏打水",
@@ -2826,8 +2826,8 @@
         "Cola"
       ],
       "focus": {
-        "zh": "停倒后镜头靠近杯壁。先从侧面看杯内气泡上浮，再从上方看泡沫的覆盖和消散。气泡采用气液单向耦合模型。",
-        "en": "The camera moves close after pouring. Watch bubbles rise from the side, then compare foam coverage and decay from above. The gas model uses one-way coupling."
+        "zh": "左杯是苏打水，右杯是可乐。停倒后留意泡层厚度，再从上方看泡孔。泡沫随液体运动，气泡对液体的反作用未计入。",
+        "en": "Soda is on the left and cola on the right. Compare the thickness of the foam after pouring and the cells seen from above. Bubble transport uses one-way coupling."
       }
     },
     {
@@ -3328,8 +3328,8 @@
       "en": "Soda water",
       "demo": "N9_01_15c_soda_vs_cola_pour",
       "focus": {
-        "zh": "约 4 秒时看左杯内气泡的亮边，再看俯视下逐渐露出的透明液面。",
-        "en": "At about 4 s, follow the bright arcs of bubbles rising in the left glass. Watch clear patches open in the foam."
+        "zh": "看左杯的白沫怎样沿液面铺开，再观察它比右杯的泡层消散得多快。",
+        "en": "Watch the white foam spread over the left glass and thin out faster than the foam on the right."
       }
     },
     {
@@ -3338,8 +3338,8 @@
       "en": "Cola",
       "demo": "N9_01_15c_soda_vs_cola_pour",
       "focus": {
-        "zh": "约 4 秒时看右杯内上升的琥珀色亮弧。比较可乐和苏打水表面泡沫的消散速度。",
-        "en": "Around 4 s, watch the amber arcs rise in the right glass. Compare the two foam layers as they break up."
+        "zh": "看右杯浅奶色泡沫在倾倒时堆起。停倒后，对比两杯泡层的厚度和气泡上浮。",
+        "en": "Watch the pale tan foam build in the right glass. Compare the foam thickness and rising bubbles after the pour."
       }
     },
     {
