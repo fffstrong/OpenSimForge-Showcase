@@ -46,11 +46,11 @@
       "N9_03_G31a_brass_hourglass_beverloo": "9e8c0dcdf2a10397d6",
       "N9_02_E02f_franka_water_quenches_candle": "c93437c1564036df20",
       "N9_04_F1_denim_sleeve": "d3468a4e1c1493e026",
-      "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747",
+      "N9_00_franka_robotiq_universal_5domains": "571a81eb784768e9b1",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
       "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
-      "N9_05_R56b_brittle_glass_bottle_shatter": "a5c4a391e512461ee9",
-      "N9_05_R56_brittle_porcelain_shatter": "2fa64cab468e86f6e2",
+      "N9_05_R56b_brittle_glass_bottle_shatter": "871ab7271bfc5878b0",
+      "N9_05_R56_brittle_porcelain_shatter": "f7f83740d981dbceee",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
       "N9_04_U1e_denim_jacket_fold_rtx": "5ad48ee9bd6a6e075b",
@@ -100,8 +100,9 @@
     "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
     "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
     "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
-    "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
-    "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87"
+    "N9_05_R56b_brittle_glass_bottle_shatter": "a5c4a391e512461ee9",
+    "N9_05_R56_brittle_porcelain_shatter": "2fa64cab468e86f6e2",
+    "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747"
   },
   "groups": {
     "coupled": {
@@ -176,7 +177,9 @@
       "interaction": {
         "zh": "水流 × 铰链",
         "en": "Water × hinge"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "be9d57818dbfb9c8a4"
     },
     {
       "id": "N9_08_X02_wind_water",
@@ -200,7 +203,9 @@
       "interaction": {
         "zh": "风 × 液体",
         "en": "Wind × liquid"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "d0466dd40a69108b37"
     },
     {
       "id": "N9_08_X03_water_sheet",
@@ -225,7 +230,9 @@
       "interaction": {
         "zh": "液体 × 防水膜",
         "en": "Water × membrane"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "9188657f6301bb4468"
     },
     {
       "id": "N9_08_X04_flame_fabric",
@@ -249,7 +256,9 @@
       "interaction": {
         "zh": "火 × 织物",
         "en": "Flame × fabric"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "aa39df7869daf25bed"
     },
     {
       "id": "N9_08_X05_fabric_uptake",
@@ -274,7 +283,9 @@
       "interaction": {
         "zh": "液体 × 吸水织物",
         "en": "Water × absorbent cloth"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "fffefb97ce06e08261"
     },
     {
       "id": "N9_08_X06_wind_shelter",
@@ -298,7 +309,9 @@
       "interaction": {
         "zh": "风 × 刚体",
         "en": "Wind × rigid body"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "cad44d4070f9c4ef3c"
     },
     {
       "id": "N9_08_X07_thermal_shock",
@@ -322,7 +335,9 @@
       "interaction": {
         "zh": "火 × 玻璃",
         "en": "Flame × glass"
-      }
+      },
+      "renderProfile": "fine",
+      "renderProfileRev": "332a785b5c94ac4f7c"
     },
     {
       "id": "N9_08_X09_flame_rope",
@@ -348,7 +363,9 @@
       "interaction": {
         "zh": "火 × 麻绳",
         "en": "Flame × rope"
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "b01213054406231c4f"
     },
     {
       "id": "N9_08_X10_sponge_press",
@@ -376,7 +393,9 @@
       "interaction": {
         "zh": "水 × 海绵",
         "en": "Water × sponge"
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "7c7c11a257d4c72e56"
     },
     {
       "id": "N9_04_P4_stiff_bag_filled_compare",
@@ -397,7 +416,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "3a7b629907d598073638e94e067dbe6902389a7f"
+      "mediaRevision": "3a7b629907d598073638e94e067dbe6902389a7f",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "4ad29a233e955bd02c"
     },
     {
       "id": "N9_04_P2_soft_bag_filled_compare",
@@ -418,7 +439,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "68284fe19af369a7a1"
     },
     {
       "id": "N9_04_P8_plastic_bag_mass_scaling_compare",
@@ -439,7 +462,9 @@
       "width": 1928,
       "height": 584,
       "seconds": 5.5,
-      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022",
+      "renderProfile": "comparison",
+      "renderProfileRev": "cf597082c09cd7be2d"
     },
     {
       "id": "N9_04_P9_tearable_foil_bag_compare",
@@ -460,7 +485,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.8,
-      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7"
+      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "48da3bffea1f951de7"
     },
     {
       "id": "N9_04_P14_crisps_pour",
@@ -481,7 +508,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 10.67,
-      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872"
+      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "83182bd5467c32adb5"
     },
     {
       "id": "N9_04_D43c_vanilla_vs_patchD_compare",
@@ -502,7 +531,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.4,
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "f2603bc05fde9f17c2"
     },
     {
       "id": "N9_04_U1_tailored_shirt_fold_rtx",
@@ -517,7 +548,9 @@
       "focus": {
         "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
         "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "476a7ce9942f6a9642"
     },
     {
       "id": "N9_03_G40_thermal_popcorn_expansion",
@@ -539,7 +572,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 17.0,
-      "mediaRevision": "ede43608ef383f28bdcde55c1a2cfa211225672b"
+      "mediaRevision": "ede43608ef383f28bdcde55c1a2cfa211225672b",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "7809d7169c50e6553e"
     },
     {
       "id": "N9_02_E02_gas_stove_vs_hearth",
@@ -550,7 +585,9 @@
       "width": 1280,
       "height": 720,
       "rev": "2da496e5a45c933210",
-      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "2da496e5a45c933210"
     },
     {
       "id": "N9_04_R41b_climbing_knot",
@@ -575,7 +612,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 18.27,
-      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
+      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "63b66f1c6cb9384a2e"
     },
     {
       "id": "N9_04_R41e_spring_recoil",
@@ -597,7 +636,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 5.17,
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "e37606ca8c4c223883"
     },
     {
       "id": "N9_04_R41g_ffc_twist",
@@ -620,7 +661,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 5.33,
-      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "4261c469886608ce5d"
     },
     {
       "id": "N9_04_R41f_copper_set",
@@ -644,7 +687,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.67,
-      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "06c7795e69d682d496"
     },
     {
       "id": "N9_04_R41r_rubber_recovery",
@@ -665,7 +710,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 5.17,
-      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "df8aaaa55221ef363b"
     },
     {
       "id": "N9_04_R41l_pu_tube_flex",
@@ -688,7 +735,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 8.17,
-      "mediaRevision": "5e9d9c76f49444b44a50aa2b1cc8cae4bf4a8735"
+      "mediaRevision": "5e9d9c76f49444b44a50aa2b1cc8cae4bf4a8735",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "87bc0133944aafe37b"
     },
     {
       "id": "N9_04_D41i_vanilla_vs_patchB_compare",
@@ -711,7 +760,9 @@
       "width": 1928,
       "height": 584,
       "seconds": 7.17,
-      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd",
+      "renderProfile": "comparison",
+      "renderProfileRev": "d1b06becf79e723ff5"
     },
     {
       "id": "N9_04_F3_jelly_press",
@@ -733,7 +784,9 @@
       "seconds": 5.17,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "2c33072a8b491d2215"
     },
     {
       "id": "N9_04_U3_pudding_unmold_plate_rtx",
@@ -755,7 +808,9 @@
       "seconds": 6.8,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "ddb44373b4b8acc8c4"
     },
     {
       "id": "N9_04_U4_mpm_clay_pinch_rtx",
@@ -777,7 +832,9 @@
       "seconds": 7.8,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "5cc70a8e7b38b3fb92"
     },
     {
       "id": "N9_04_R44_epe_compression",
@@ -799,7 +856,9 @@
       "seconds": 4.83,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "9c5a22c4566cd3428d"
     },
     {
       "id": "N9_01_16_glue",
@@ -819,7 +878,9 @@
         "未固化胶水",
         "Uncured glue"
       ],
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "5d43aa93033c1fe6de"
     },
     {
       "id": "N9_01_17_soft_serve",
@@ -839,7 +900,9 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae",
+      "renderProfile": "preview",
+      "renderProfileRev": "0b246d885d54352135"
     },
     {
       "id": "N9_01_17_firm_serve",
@@ -862,7 +925,9 @@
         "Firm soft serve",
         "Vanilla"
       ],
-      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae",
+      "renderProfile": "preview",
+      "renderProfileRev": "8923e83fb700698e40"
     },
     {
       "id": "N9_01_17_soft_serve_section",
@@ -882,7 +947,9 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae",
+      "renderProfile": "preview",
+      "renderProfileRev": "93177408d17d999f88"
     },
     {
       "id": "N9_01_18_hard_ice_cream",
@@ -905,7 +972,9 @@
         "Strawberry",
         "Scoop"
       ],
-      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
+      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f",
+      "renderProfile": "preview",
+      "renderProfileRev": "b00a75d26a0c6e6b27"
     },
     {
       "id": "N9_01_12a_oil_vs_honey_viscosity",
@@ -927,7 +996,9 @@
         "fluid_honey",
         "蜂蜜",
         "Honey"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "3bb24ad1561c45db0e"
     },
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
@@ -949,7 +1020,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 9.0,
-      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c"
+      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c",
+      "renderProfile": "preview",
+      "renderProfileRev": "7189be260c22c57e96"
     },
     {
       "id": "N9_04_U2_sliding_curtain_pull_wind_rtx",
@@ -960,7 +1033,9 @@
       "width": 1280,
       "height": 720,
       "rev": "7bee41cae23030e4c0",
-      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7"
+      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "7bee41cae23030e4c0"
     },
     {
       "id": "N9_04_W1_velvet_curtain_wind",
@@ -971,7 +1046,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "327172f9feff1c48ec"
     },
     {
       "id": "N9_04_W2_floral_curtain_wind",
@@ -982,7 +1059,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.5,
-      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
+      "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "bf0623652736058004"
     },
     {
       "id": "N9_03_G39_franka_magnet_iron_sand_separation",
@@ -1004,7 +1083,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 7.2,
-      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd"
+      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd",
+      "renderProfile": "preview",
+      "renderProfileRev": "bc6b351709f2757b36"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -1015,7 +1096,9 @@
       "width": 1280,
       "height": 720,
       "rev": "ec99d5504da28d3d88",
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "ec99d5504da28d3d88"
     },
     {
       "id": "N9_01_15b_latte_stirring_rod",
@@ -1038,7 +1121,9 @@
       "focus": {
         "zh": "先看奶流，再看搅拌棒如何把深浅条纹卷入杯内。提棒后对照液面和侧壁的颜色。",
         "en": "Follow the milk stream, then watch the rod draw streaks into the liquid. Compare the surface and side after withdrawal."
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "4897fd4eea7b9f97c1"
     },
     {
       "id": "N9_08_C85_flagship_cooking_franka",
@@ -1053,7 +1138,9 @@
       "interaction": {
         "zh": "油 × 锅具 × 食材",
         "en": "Oil × pan × steak"
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "a6f814505907a018ad"
     },
     {
       "id": "N9_04_U1b_sculpted_tshirt_fold_gl",
@@ -1068,7 +1155,9 @@
       "focus": {
         "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
         "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "feae1b8f40d50040c3"
     },
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
@@ -1090,7 +1179,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 8.5,
-      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c"
+      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c",
+      "renderProfile": "preview",
+      "renderProfileRev": "9e8c0dcdf2a10397d6"
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
@@ -1111,7 +1202,9 @@
         "浇灭",
         "Water",
         "Fire"
-      ]
+      ],
+      "renderProfile": "preview",
+      "renderProfileRev": "c93437c1564036df20"
     },
     {
       "id": "N9_04_F1_denim_sleeve",
@@ -1122,23 +1215,27 @@
       "width": 1280,
       "height": 720,
       "rev": "d3468a4e1c1493e026",
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "d3468a4e1c1493e026"
     },
     {
       "id": "N9_00_franka_robotiq_universal_5domains",
       "group": "grain",
       "zh": "石英砂 · 工作台倒水浸砂",
       "en": "Quartz sand · wetting in the workcell",
-      "seconds": 4.0,
+      "seconds": 5.8,
       "width": 1280,
       "height": 720,
-      "rev": "f9cee0470b0b26f747",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "rev": "571a81eb784768e9b1",
+      "mediaRevision": "e91fbf38c87f5736b6cad11690f9d7ffac7c5f06",
       "tags": [
         "多物理交互工作台",
         "Multiphysics workcell",
         "浸砂"
-      ]
+      ],
+      "renderProfile": "preview",
+      "renderProfileRev": "571a81eb784768e9b1"
     },
     {
       "id": "N9_05_R54_n52_pair",
@@ -1159,7 +1256,9 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872"
+      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "24fe98bdf1cc8f1169"
     },
     {
       "id": "N9_05_R54_eddy_ring",
@@ -1180,7 +1279,9 @@
       "seconds": 9.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c"
+      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "1f76e157cd335bc8a2"
     },
     {
       "id": "N9_05_R56b_brittle_glass_bottle_shatter",
@@ -1194,14 +1295,16 @@
         "Voronoi"
       ],
       "focus": {
-        "zh": "两个玻璃瓶质量均为 310 克，材料和断裂条件相同。左侧抬高约 7.1 厘米后落下，保持完整。右侧抬高约 23.1 厘米后落下，破裂成 32 片。",
-        "en": "Both samples weigh 310 g and share the same fracture model. The left glass bottle stays intact after a 7.1 cm lift. The right one breaks into 32 pieces after a 23.1 cm lift."
+        "zh": "两个玻璃瓶质量均为 310 克，材料和断裂条件相同。左侧抬高约 7.0 厘米后落下，保持完整。右侧抬高约 23.1 厘米后落下，破裂成 32 片。",
+        "en": "Both samples weigh 310 g and share the same fracture model. The left glass bottle stays intact after a 7.0 cm lift. The right one breaks into 32 pieces after a 23.1 cm lift."
       },
-      "rev": "a5c4a391e512461ee9",
+      "rev": "871ab7271bfc5878b0",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "362bdf2436fe43656a27c71f7f12812b10a91e3e"
+      "mediaRevision": "e91fbf38c87f5736b6cad11690f9d7ffac7c5f06",
+      "renderProfile": "preview",
+      "renderProfileRev": "871ab7271bfc5878b0"
     },
     {
       "id": "N9_05_R56_brittle_porcelain_shatter",
@@ -1218,11 +1321,13 @@
         "zh": "两个陶瓷杯质量均为 310 克，材料和断裂条件相同。左侧抬高约 7.3 厘米后落下，保持完整。右侧抬高约 33.2 厘米后落下，破裂成 37 片。",
         "en": "Both samples weigh 310 g and share the same fracture model. The left porcelain mug stays intact after a 7.3 cm lift. The right one breaks into 37 pieces after a 33.2 cm lift."
       },
-      "rev": "2fa64cab468e86f6e2",
+      "rev": "f7f83740d981dbceee",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "6c92bff7e3abbb351419887bf69eaaaef3f6bb90"
+      "mediaRevision": "e91fbf38c87f5736b6cad11690f9d7ffac7c5f06",
+      "renderProfile": "preview",
+      "renderProfileRev": "f7f83740d981dbceee"
     },
     {
       "id": "N9_P2_04_nonconvex_socket_insert",
@@ -2764,7 +2869,9 @@
           "压回",
           "Reseat"
         ]
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "19108a486ecb9cc0c7"
     },
     {
       "id": "N9_P1_05_m20_bolt",
@@ -2787,7 +2894,9 @@
       "seconds": 8.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "9381cf3f803a078ccb"
     },
     {
       "id": "N9_04_U1e_denim_jacket_fold_rtx",
@@ -2802,7 +2911,9 @@
       "focus": {
         "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
         "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "5ad48ee9bd6a6e075b"
     },
     {
       "id": "N9_03_G43_franka_brimming_coffee_beans_scoop",
@@ -2824,7 +2935,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 8.13,
-      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f"
+      "mediaRevision": "6a5e1dc6de3f9d82cdd4588f0ad092c24ec1560f",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "d7c53046f2790d020c"
     },
     {
       "id": "N9_04_F2_velvet_draw",
@@ -2835,7 +2948,9 @@
       "width": 1280,
       "height": 720,
       "rev": "0bcaa13a81a546daa0",
-      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7"
+      "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "0bcaa13a81a546daa0"
     },
     {
       "id": "N9_06_M1_fridge",
@@ -2846,7 +2961,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 15.23,
-      "mediaRevision": "207a2757a97ee690fe2c5af86fe973125a58e138"
+      "mediaRevision": "207a2757a97ee690fe2c5af86fe973125a58e138",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "b3ee68fa3f8e844497"
     },
     {
       "id": "N9_06_M2_push_drawer",
@@ -2857,7 +2974,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 8.27,
-      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
+      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "013180a96dbfb999dc"
     },
     {
       "id": "N9_06_M3_stapler",
@@ -2868,7 +2987,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 4.2,
-      "mediaRevision": "cd6b044e50e6eb374ac19049cb63150c893528da"
+      "mediaRevision": "cd6b044e50e6eb374ac19049cb63150c893528da",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "f40b9d5e259d37e950"
     },
     {
       "id": "N9_01_14a_ketchup_vs_toothpaste_yield",
@@ -2891,7 +3012,9 @@
       "focus": {
         "zh": "左侧的番茄酱从红色热封袋的圆嘴挤出，右侧的牙膏沿 S 形落在盘中。出料停止后，对比番茄酱的铺展和牙膏保留的轮廓。袋身和管身采用刚体近似，均由活塞定量供料。",
         "en": "Ketchup flows from the round spout of the red pouch. The toothpaste tube traces an S on the right. Compare how the deposits spread or hold their shape when flow stops. Both containers use rigid shells and metered piston feeds."
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "5d38df8162a0fab8f5"
     },
     {
       "id": "N9_04_U1c_sculpted_trousers_fold_gl",
@@ -2902,7 +3025,9 @@
       "width": 1280,
       "height": 720,
       "rev": "ec82108605a1cdf963",
-      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
+      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "ec82108605a1cdf963"
     },
     {
       "id": "N9_04_U1f_utility_shorts_fold",
@@ -2913,7 +3038,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 16.0,
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "74a6807d41d8fabbda"
     },
     {
       "id": "N9_02_E03_wind_aerodynamics_coherence",
@@ -2924,7 +3051,9 @@
       "width": 1280,
       "height": 720,
       "rev": "7979261320fa63b5ba",
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "7979261320fa63b5ba"
     },
     {
       "id": "N9_04_U1d_sculpted_skirt_fold_gl",
@@ -2939,7 +3068,9 @@
       "focus": {
         "zh": "沿用启用布料休眠时验收的轨迹，单卡重新渲染。",
         "en": "Rendered on one GPU from a verified recording with cloth sleep enabled."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "ad1c80d653d277d832"
     },
     {
       "id": "N9_01_15c_soda_vs_cola_pour",
@@ -2962,7 +3093,9 @@
       "focus": {
         "zh": "左杯是苏打水，右杯是可乐。停倒后看细小的气泡从杯底升起，再对比两杯表面泡沫的消散速度。泡沫随液体运动，气泡对液体的反作用未计入。",
         "en": "Soda is on the left and cola on the right. Watch fine bubbles rise after pouring and compare how quickly the foam thins in each glass. Bubble transport uses one-way coupling."
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "b050e900557881d0a1"
     },
     {
       "id": "N9_01_11a_water_square_glass",
@@ -2978,7 +3111,9 @@
         "fluid_pure_water",
         "纯水",
         "Water"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "e5f0c92541cc5d4401"
     },
     {
       "id": "N9_01_11b_water_vs_ethanol",
@@ -2997,7 +3132,9 @@
         "fluid_ethanol_alcohol",
         "无水乙醇",
         "Ethanol"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "e703c9099404e62844"
     },
     {
       "id": "N9_01_11c_espresso_vs_milk",
@@ -3016,7 +3153,9 @@
         "fluid_whole_milk",
         "全脂牛奶",
         "Whole milk"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "b2836ab3a7ef752cae"
     },
     {
       "id": "N9_01_12b_syrup_vs_motor_oil",
@@ -3035,7 +3174,9 @@
         "fluid_motor_oil",
         "机油",
         "Motor oil"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "84573b9b8b23f48a93"
     },
     {
       "id": "N9_01_13_mercury_vs_water_pour",
@@ -3057,7 +3198,9 @@
         "fluid_mercury",
         "水银",
         "Mercury"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "8aa2c108f0b5a45231"
     },
     {
       "id": "N9_01_14b_oobleck_ball_drop",
@@ -3073,7 +3216,9 @@
         "fluid_oobleck",
         "玉米淀粉悬浮液",
         "Oobleck"
-      ]
+      ],
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "afbc746565743a0f97"
     },
     {
       "id": "N9_01_14c_batter_vs_whipped_cream",
@@ -3096,7 +3241,9 @@
       "focus": {
         "zh": "左边用带柄壶的导流嘴倒出面糊，右边用裱花袋沿螺旋挤出奶油。袋身为刚体，内部采用定量供料。",
         "en": "The spouted jug pours batter beside a piping bag depositing a spiral. The bag has a rigid shell and a metered internal feed."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "e70fae29485bc17c73"
     },
     {
       "id": "N9_01_15a1_immiscible_vs_miscible",
@@ -3125,7 +3272,9 @@
       "focus": {
         "zh": "两侧起始液量相同。左边看油层回到水面，右边看牛奶进入咖啡后形成的浓度变化。这里没有搅拌。",
         "en": "Both sides start with equal volumes. On the left, watch the oil return to the surface. On the right, watch milk disperse in espresso without stirring."
-      }
+      },
+      "renderProfile": "preview",
+      "renderProfileRev": "d9c57de8c393418795"
     },
     {
       "id": "N9_01_15a2_mercury_water_oil_column",
@@ -3151,7 +3300,9 @@
       "focus": {
         "zh": "先倒入水银，再倒入原油。最后从侧面看中央界面与杯壁附近的弯曲。接触角未经实物标定。",
         "en": "Mercury enters the water first, then oil. The final side view shows the central interface and curvature near the wall. Contact angles are approximate."
-      }
+      },
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "2dbcc7dd23243fd489"
     },
     {
       "id": "N9_02_E02c_lighter_alcohol_torch",
@@ -3162,7 +3313,9 @@
       "width": 1280,
       "height": 720,
       "rev": "5a6662898dec8b92c7",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "5a6662898dec8b92c7"
     },
     {
       "id": "N9_02_E02d_flame_zone_thermometry",
@@ -3173,7 +3326,9 @@
       "width": 1280,
       "height": 720,
       "rev": "497f8aea3e4e4990af",
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "497f8aea3e4e4990af"
     },
     {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
@@ -3195,7 +3350,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 6.6,
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
+      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "7fee937bbde3f02cd8"
     },
     {
       "id": "N9_03_G34_sizzling_oil_droplets",
@@ -3217,7 +3374,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 9.0,
-      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "8b0abf569c29d75dff"
     },
     {
       "id": "N9_03_G34b_hot_water_sugar_dissolution",
@@ -3239,7 +3398,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 10.2,
-      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd"
+      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd",
+      "renderProfile": "preview",
+      "renderProfileRev": "3b31323f007925445f"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
@@ -3261,7 +3422,9 @@
       "width": 1280,
       "height": 720,
       "seconds": 7.0,
-      "mediaRevision": "73f1ffffeb966c92eb34c3c6f72031389be040b3"
+      "mediaRevision": "73f1ffffeb966c92eb34c3c6f72031389be040b3",
+      "renderProfile": "preview",
+      "renderProfileRev": "7568bee319b277838c"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
@@ -3272,7 +3435,9 @@
       "width": 1280,
       "height": 720,
       "rev": "628a491f2be858c3ce",
-      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
+      "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb",
+      "renderProfile": "legacy_720p_24spp",
+      "renderProfileRev": "628a491f2be858c3ce"
     }
   ],
   "deformables": {

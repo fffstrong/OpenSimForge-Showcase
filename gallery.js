@@ -32,6 +32,18 @@ let visible = false;
 const tr = key => labels[key][lang === 'en' ? 1 : 0];
 const pad = n => String(n).padStart(2, '0');
 const duration = d => pad(Math.floor(Math.round(d.seconds) / 60)) + ':' + pad(Math.round(d.seconds) % 60);
+function renderProfile(demo) {
+  if (demo.renderProfileRev !== demo.rev) return '';
+  if (demo.renderProfile === 'preview') return 'RTX Preview';
+  if (demo.renderProfile === 'fine') return 'RTX Fine';
+  if (demo.renderProfile === 'comparison') return lang === 'zh' ? '对照视图' : 'Comparison';
+  const old = /^legacy_(\d+)p_(\d+)spp$/.exec(demo.renderProfile);
+  return old ? 'RTX ' + old[1] + 'p ' + old[2] + ' spp' : '';
+}
+function filmDetails(demo, size) {
+  return [data.groups[demo.group][lang], size, duration(demo), renderProfile(demo)]
+    .filter(Boolean).join('   ·   ');
+}
 const poster = d => 'posters/' + d.id + '.jpg?v=' + d.rev;
 const video = d => 'videos/newton_v9/' + d.id + '.mp4?v=' + d.rev;
 const text = (target, value) => { $(target).textContent = value; };
@@ -247,7 +259,7 @@ function createPlayback(media) {
       if (isFilm) {
         setMessage('');
         const size = media.videoWidth + ' × ' + media.videoHeight;
-        text('#details', [data.groups[demo.group][lang], size, duration(demo)].join('   ·   '));
+        text('#details', filmDetails(demo, size));
       }
     };
     const src = sourceURL(route, demo);
@@ -259,7 +271,7 @@ function createPlayback(media) {
     if (isFilm) {
       const size = route.compact ? (demo.width / demo.height < 2 ? '960 × 540' : '1440 × 436')
         : demo.width + ' × ' + demo.height;
-      text('#details', [data.groups[demo.group][lang], size, duration(demo)].join('   ·   '));
+      text('#details', filmDetails(demo, size));
     }
     if (resumeAt) media.currentTime = resumeAt;
     if (active()) play();
@@ -685,7 +697,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=140').then(r => {
+fetch('catalog.json?v=141').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
