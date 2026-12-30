@@ -49,7 +49,7 @@
       "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
       "N9_05_R54_eddy_ring": "1f76e157cd335bc8a2",
-      "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7",
+      "N9_05_R56b_brittle_glass_bottle_shatter": "a5c4a391e512461ee9",
       "N9_05_R56_brittle_porcelain_shatter": "1032c75942ae1e4e87",
       "N9_P2_04_nonconvex_socket_insert": "19108a486ecb9cc0c7",
       "N9_P1_05_m20_bolt": "9381cf3f803a078ccb",
@@ -99,7 +99,8 @@
     "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
     "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
     "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
-    "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663"
+    "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
+    "N9_05_R56b_brittle_glass_bottle_shatter": "39d55255d95d7ec2a7"
   },
   "groups": {
     "coupled": {
@@ -1192,14 +1193,14 @@
         "Voronoi"
       ],
       "focus": {
-        "zh": "左瓶抬高约 7 厘米后落下，保持完整。右瓶抬高约 23 厘米后落下，撞击桌面时碎成 32 片。留意瓶颈和瓶身碎片的飞散方向。",
-        "en": "The bottle on the left survives a 7 cm lift and release. After a 23 cm lift, the second bottle hits the table and breaks into 32 pieces. Watch where the neck and sidewall fragments land."
+        "zh": "两个玻璃瓶质量均为 310 克，材料和断裂条件相同。左侧抬高约 7.1 厘米后落下，保持完整。右侧抬高约 23.1 厘米后落下，破裂成 32 片。",
+        "en": "Both samples weigh 310 g and share the same fracture model. The left glass bottle stays intact after a 7.1 cm lift. The right one breaks into 32 pieces after a 23.1 cm lift."
       },
-      "rev": "39d55255d95d7ec2a7",
+      "rev": "a5c4a391e512461ee9",
       "seconds": 20.0,
       "width": 1280,
       "height": 720,
-      "mediaRevision": "eeb88a7007fcaeacc433c2e5a470fd36d133e82e"
+      "mediaRevision": "362bdf2436fe43656a27c71f7f12812b10a91e3e"
     },
     {
       "id": "N9_05_R56_brittle_porcelain_shatter",
