@@ -1030,14 +1030,24 @@
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
-      "group": "field",
+      "group": "coupled",
       "zh": "倒水熄灭蜡烛",
       "en": "Extinguishing a candle",
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
       "rev": "b787cc0247efff0256",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "interaction": {
+        "zh": "水 × 火",
+        "en": "Water × flame"
+      },
+      "tags": [
+        "液体",
+        "浇灭",
+        "Water",
+        "Fire"
+      ]
     },
     {
       "id": "N9_04_F1_denim_sleeve",
