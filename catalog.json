@@ -9,9 +9,7 @@
       "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
       "N9_08_X02_wind_water": "d0466dd40a69108b37",
       "N9_01_18_hard_ice_cream": "b00a75d26a0c6e6b27",
-      "N9_01_17_firm_serve": "8923e83fb700698e40",
-      "N9_08_X09_flame_rope": "c0b8ac5773b169128f",
-      "N9_08_X10_sponge_press": "05aecc7233af30f5c5"
+      "N9_01_17_firm_serve": "8923e83fb700698e40"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -84,7 +82,9 @@
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
       "N9_01_17_soft_serve": "0b246d885d54352135",
       "N9_01_15b_latte_stirring_rod": "4897fd4eea7b9f97c1",
-      "N9_01_15a1_immiscible_vs_miscible": "d9c57de8c393418795"
+      "N9_01_15a1_immiscible_vs_miscible": "d9c57de8c393418795",
+      "N9_08_X09_flame_rope": "b01213054406231c4f",
+      "N9_08_X10_sponge_press": "92308f4f1b9a296905"
     }
   },
   "previousRevisions": {
@@ -332,11 +332,11 @@
         "zh": "烛焰加热绳身，受热最强的外层纤维逐渐焦化。",
         "en": "The outer fibres char where the rope receives the most heat."
       },
-      "rev": "c0b8ac5773b169128f",
+      "rev": "b01213054406231c4f",
       "width": 1920,
       "height": 1080,
       "seconds": 3.4,
-      "mediaRevision": "bd43720835ded0f6056165b1a77db9ca5d429b1c",
+      "mediaRevision": "65d8862381670b757261cef86f66f4eb52f045a9",
       "interaction": {
         "zh": "火 × 麻绳",
         "en": "Flame × rope"
@@ -345,24 +345,26 @@
     {
       "id": "N9_08_X10_sponge_press",
       "group": "coupled",
-      "zh": "海绵吸水与挤水",
-      "en": "Sponge absorption and squeezing",
+      "zh": "海绵吸水与悬空挤水",
+      "en": "Lift and squeeze a wet sponge",
       "tags": [
         "cross-domain",
         "海绵吸水与挤水",
         "Sponge absorption and squeezing",
         "水 × 海绵",
-        "Water × sponge"
+        "Water × sponge",
+        "海绵吸水与悬空挤水",
+        "Lift and squeeze a wet sponge"
       ],
       "focus": {
-        "zh": "海绵吸水，受压时排出部分水，松开后回弹并重新吸水。",
-        "en": "The sponge takes up water, releases some under pressure and draws water back as it rebounds."
+        "zh": "夹爪把海绵浸入桌面积水，提起后在空中挤水。",
+        "en": "Two jaws lower a sponge into a puddle, lift it and squeeze water back onto the table."
       },
-      "rev": "05aecc7233af30f5c5",
+      "rev": "92308f4f1b9a296905",
       "width": 1920,
       "height": 1080,
-      "seconds": 5.0,
-      "mediaRevision": "bd43720835ded0f6056165b1a77db9ca5d429b1c",
+      "seconds": 8.0,
+      "mediaRevision": "65d8862381670b757261cef86f66f4eb52f045a9",
       "interaction": {
         "zh": "水 × 海绵",
         "en": "Water × sponge"
