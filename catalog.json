@@ -35,7 +35,7 @@
       "N9_01_16_glue": "5d43aa93033c1fe6de",
       "N9_01_17_soft_serve_section": "93177408d17d999f88",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
-      "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
+      "N9_03_G46_franka_potted_soil_excavation": "7189be260c22c57e96",
       "N9_04_U2_sliding_curtain_pull_wind_rtx": "7bee41cae23030e4c0",
       "N9_04_W1_velvet_curtain_wind": "327172f9feff1c48ec",
       "N9_04_W2_floral_curtain_wind": "bf0623652736058004",
@@ -43,7 +43,7 @@
       "N9_02_E02b_dual_ring_stove_throttle": "ec99d5504da28d3d88",
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
-      "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
+      "N9_03_G31a_brass_hourglass_beverloo": "9e8c0dcdf2a10397d6",
       "N9_02_E02f_franka_water_quenches_candle": "c93437c1564036df20",
       "N9_04_F1_denim_sleeve": "d3468a4e1c1493e026",
       "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747",
@@ -97,7 +97,9 @@
     "N9_02_E02f_franka_water_quenches_candle": "b787cc0247efff0256",
     "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
     "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
-    "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3"
+    "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
+    "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
+    "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663"
   },
   "groups": {
     "coupled": {
@@ -941,11 +943,11 @@
         "zh": "钢铲卷起潮湿的土团，翻入浅盘。镜头回到陶盆后，观察静置时铲痕两侧的土壁。",
         "en": "A steel scoop lifts damp soil into a shallow tray. Watch the walls of the trench settle after the scoop leaves."
       },
-      "rev": "2b01e305ffbac697eb",
+      "rev": "7189be260c22c57e96",
       "width": 1280,
       "height": 720,
       "seconds": 9.0,
-      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872"
+      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c"
     },
     {
       "id": "N9_04_U2_sliding_curtain_pull_wind_rtx",
@@ -1082,11 +1084,11 @@
         "zh": "机械臂将沙漏翻转半周。看细砂穿过窄颈，再沿下方砂锥的斜面滑落。",
         "en": "The arm inverts the hourglass. Follow the stream through the neck and down the slopes of the growing cone."
       },
-      "rev": "7c9cbb8fb46e085663",
+      "rev": "9e8c0dcdf2a10397d6",
       "width": 1280,
       "height": 720,
       "seconds": 8.5,
-      "mediaRevision": "0cc283a5db91b18ab17d3ff187bb790611735872"
+      "mediaRevision": "f4eebf9b575aa53cc021f94ad9724fa35ccf200c"
     },
     {
       "id": "N9_02_E02f_franka_water_quenches_candle",
