@@ -65,7 +65,7 @@
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
-      "N9_01_15c_soda_vs_cola_pour": "9ed0cfdb27f2428c50",
+      "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
@@ -2815,8 +2815,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "9ed0cfdb27f2428c50",
-      "mediaRevision": "e598ae01bc6b53da68f34e55ad7b380e40f566c3",
+      "rev": "c4ed4b155c37ebf0c7",
+      "mediaRevision": "3d8fd642dbf520c1b803edaa88497bda47b0aa97",
       "tags": [
         "fluid_soda_water",
         "苏打水",
@@ -3328,8 +3328,8 @@
       "en": "Soda water",
       "demo": "N9_01_15c_soda_vs_cola_pour",
       "focus": {
-        "zh": "看左杯的白沫怎样沿液面铺开，再观察它比右杯的泡层消散得多快。",
-        "en": "Watch the white foam spread over the left glass and thin out faster than the foam on the right."
+        "zh": "看左杯的白沫在倾倒时铺开。镜头转向上方时，泡层逐渐分开，露出清液。",
+        "en": "Watch the white foam spread across the left glass as the soda pours, then break into patches that reveal the clear liquid."
       }
     },
     {
