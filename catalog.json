@@ -7,7 +7,8 @@
       "N9_08_X06_wind_shelter": "cad44d4070f9c4ef3c",
       "N9_08_X07_thermal_shock": "332a785b5c94ac4f7c",
       "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
-      "N9_08_X08_grip_turn": "5bda4310eb4559b59b"
+      "N9_08_X08_grip_turn": "5bda4310eb4559b59b",
+      "N9_08_X02_wind_water": "d0466dd40a69108b37"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -135,6 +136,26 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X02_wind_water",
+      "group": "coupled",
+      "zh": "风吹水面",
+      "en": "Wind on water",
+      "tags": [
+        "cross-domain",
+        "风吹水面",
+        "Wind on water"
+      ],
+      "focus": {
+        "zh": "看斜向气流压低杯中的自由液面，随后水波回弹。慢动作。",
+        "en": "An oblique gust depresses the surface and sends ripples across the glass. Slow motion."
+      },
+      "rev": "d0466dd40a69108b37",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.2667,
+      "mediaRevision": "ed8ad2423e30e70d5f439495e1513243ece606a8"
+    },
     {
       "id": "N9_08_X08_grip_turn",
       "group": "coupled",
@@ -3376,6 +3397,13 @@
       "en": "Liquid × fire",
       "demos": [
         "N9_02_E02f_franka_water_quenches_candle"
+      ]
+    },
+    {
+      "zh": "液体 × 风",
+      "en": "Liquid × wind",
+      "demos": [
+        "N9_08_X02_wind_water"
       ]
     },
     {
