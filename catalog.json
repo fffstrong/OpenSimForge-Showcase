@@ -9,7 +9,8 @@
       "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
       "N9_08_X08_grip_turn": "5bda4310eb4559b59b",
       "N9_08_X02_wind_water": "d0466dd40a69108b37",
-      "N9_01_18_hard_ice_cream": "b00a75d26a0c6e6b27"
+      "N9_01_18_hard_ice_cream": "b00a75d26a0c6e6b27",
+      "N9_01_17_firm_serve": "8923e83fb700698e40"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -33,7 +34,7 @@
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_04_R44_epe_compression": "9c5a22c4566cd3428d",
       "N9_01_16_glue": "5d43aa93033c1fe6de",
-      "N9_01_17_soft_serve_section": "021114d30e77703e02",
+      "N9_01_17_soft_serve_section": "93177408d17d999f88",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
       "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
       "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
@@ -81,17 +82,17 @@
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
-      "N9_01_17_soft_serve": "3b4805bc8a2b654adc",
+      "N9_01_17_soft_serve": "0b246d885d54352135",
       "N9_01_15b_latte_stirring_rod": "4897fd4eea7b9f97c1",
       "N9_01_15a1_immiscible_vs_miscible": "d9c57de8c393418795"
     }
   },
   "previousRevisions": {
-    "N9_01_17_soft_serve": "ef578159f4ce5c1f26",
+    "N9_01_17_soft_serve": "3b4805bc8a2b654adc",
     "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
     "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
     "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
-    "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
+    "N9_01_17_soft_serve_section": "021114d30e77703e02",
     "N9_01_14a_ketchup_vs_toothpaste_yield": "94980cab531aae10b7"
   },
   "groups": {
@@ -750,13 +751,13 @@
     {
       "id": "N9_01_17_soft_serve",
       "group": "liquid",
-      "zh": "软冰淇淋机 · 拉杆出料",
-      "en": "Soft serve machine · pull to dispense",
+      "zh": "柔软冰淇淋 · 圆口出料",
+      "en": "Soft serve · round nozzle",
       "focus": {
-        "zh": "拉杆打开阀门，八瓣花嘴挤出软冰淇淋。托盘绕圈下降，关阀后移出成品。",
-        "en": "The lever opens the valve. Soft serve coils under the eight-point nozzle as the tray circles and lowers, then slides forward."
+        "zh": "圆口挤出柔软的香草冰淇淋。观察相邻两圈如何压在一起，再与星口版对比。",
+        "en": "Follow the rounded vanilla coils as they settle together. Compare the ridges with the star nozzle."
       },
-      "rev": "3b4805bc8a2b654adc",
+      "rev": "0b246d885d54352135",
       "seconds": 8.4,
       "width": 1920,
       "height": 1080,
@@ -765,18 +766,41 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
+    },
+    {
+      "id": "N9_01_17_firm_serve",
+      "group": "liquid",
+      "zh": "硬挺冰淇淋 · 六角星口出料",
+      "en": "Firm soft serve · star nozzle",
+      "focus": {
+        "zh": "同一台机器换上六角星口，挤出更硬挺的香草冰淇淋。看关阀后棱线和尖顶能否保持。",
+        "en": "The same machine dispenses firmer vanilla through a six-point star nozzle. Watch the ridges and tip as the valve closes."
+      },
+      "rev": "8923e83fb700698e40",
+      "seconds": 8.4,
+      "width": 1920,
+      "height": 1080,
+      "tags": [
+        "fluid_firm_serve",
+        "冰淇淋机",
+        "硬冰淇淋",
+        "星形花嘴",
+        "Firm soft serve",
+        "Vanilla"
+      ],
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
     },
     {
       "id": "N9_01_17_soft_serve_section",
       "group": "liquid",
-      "zh": "软冰淇淋 · 杯内堆叠剖面",
-      "en": "Soft serve · cup cutaway",
+      "zh": "柔软冰淇淋 · 圆口堆叠剖面",
+      "en": "Round nozzle · cup cutaway",
       "focus": {
-        "zh": "与出料正片共用同一段物理记录。隐藏前半侧杯壁，观察冰淇淋在杯底盘绕并逐层堆高。",
+        "zh": "与圆口正片共用同一段物理记录。隐藏前半侧杯壁，观察冰淇淋在杯底盘绕并逐层堆高。",
         "en": "The same recording with the front wall hidden. Watch the first coils settle into the cup and support the layers above."
       },
-      "rev": "021114d30e77703e02",
+      "rev": "93177408d17d999f88",
       "seconds": 8.4,
       "width": 1920,
       "height": 1080,
@@ -785,12 +809,12 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
+      "mediaRevision": "74fa680bc7e9f83adccde985708cc2f1020078ae"
     },
     {
       "id": "N9_01_18_hard_ice_cream",
       "group": "liquid",
-      "zh": "硬冰淇淋 · 旋挖取球",
+      "zh": "桶装硬冰淇淋 · 旋挖取球",
       "en": "Hard ice cream · scooping",
       "focus": {
         "zh": "挖勺旋入草莓冰淇淋，带起约 28 克，桶中留下凹坑。勺子沿给定轨迹运动，未模拟融化。",
@@ -3343,18 +3367,28 @@
     },
     {
       "id": "fluid_soft_serve",
-      "zh": "软冰淇淋",
-      "en": "Soft serve",
+      "zh": "柔软冰淇淋 · 圆口",
+      "en": "Soft serve · round nozzle",
       "demo": "N9_01_17_soft_serve",
       "focus": {
-        "zh": "拉下手柄，观察软冰淇淋从花嘴挤出、盘绕堆叠和关阀收尖。",
-        "en": "Watch soft serve coil under the nozzle, then form a tip as the valve closes."
+        "zh": "圆口挤出柔软的香草冰淇淋。观察相邻两圈如何压在一起，再与星口版对比。",
+        "en": "Follow the rounded vanilla coils as they settle together. Compare the ridges with the star nozzle."
+      }
+    },
+    {
+      "id": "fluid_firm_serve",
+      "zh": "硬挺冰淇淋 · 星口",
+      "en": "Firm soft serve · star nozzle",
+      "demo": "N9_01_17_firm_serve",
+      "focus": {
+        "zh": "同一台机器换上六角星口，挤出更硬挺的香草冰淇淋。看关阀后棱线和尖顶能否保持。",
+        "en": "The same machine dispenses firmer vanilla through a six-point star nozzle. Watch the ridges and tip as the valve closes."
       }
     },
     {
       "id": "fluid_hard_ice_cream",
-      "zh": "硬冰淇淋",
-      "en": "Hard ice cream",
+      "zh": "桶装冰淇淋 · 挖球",
+      "en": "Tub ice cream · scooping",
       "demo": "N9_01_18_hard_ice_cream",
       "focus": {
         "zh": "挖勺旋入草莓冰淇淋，带起约 28 克，桶中留下凹坑。勺子沿给定轨迹运动，未模拟融化。",
