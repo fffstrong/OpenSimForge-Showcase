@@ -2,7 +2,8 @@
   "latest": {
     "added": {
       "N9_08_X01_water_rotor": "be9d57818dbfb9c8a4",
-      "N9_08_X03_water_sheet": "9188657f6301bb4468"
+      "N9_08_X03_water_sheet": "9188657f6301bb4468",
+      "N9_08_X04_flame_fabric": "aa39df7869daf25bed"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -130,6 +131,26 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X04_flame_fabric",
+      "group": "coupled",
+      "zh": "烛焰灼烧亚麻",
+      "en": "Candle and linen",
+      "tags": [
+        "cross-domain",
+        "烛焰灼烧亚麻",
+        "Candle and linen"
+      ],
+      "focus": {
+        "zh": "烛焰加热下垂的织物，局部逐渐焦化，刚度随之下降。",
+        "en": "The hot spot above a candle darkens as the cloth loses stiffness."
+      },
+      "rev": "aa39df7869daf25bed",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 1.9333,
+      "mediaRevision": "43e7b5210ada75e4c9d471a6604e33aac62b8118"
+    },
     {
       "id": "N9_08_X03_water_sheet",
       "group": "coupled",
@@ -3284,6 +3305,13 @@
         "N9_04_R41b_climbing_knot",
         "N9_04_U4_mpm_clay_pinch_rtx",
         "N9_04_P9_tearable_foil_bag_compare"
+      ]
+    },
+    {
+      "zh": "柔性体 × 火",
+      "en": "Fabric × fire",
+      "demos": [
+        "N9_08_X04_flame_fabric"
       ]
     },
     {
