@@ -60,7 +60,7 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
-      "N9_01_14a_ketchup_vs_toothpaste_yield": "94980cab531aae10b7",
+      "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd",
       "N9_04_U1c_sculpted_trousers_fold_gl": "ec82108605a1cdf963",
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
@@ -91,7 +91,8 @@
     "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
     "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
     "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
-    "N9_01_17_soft_serve_section": "09548e6bd05310b58b"
+    "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
+    "N9_01_14a_ketchup_vs_toothpaste_yield": "94980cab531aae10b7"
   },
   "groups": {
     "coupled": {
@@ -2767,13 +2768,13 @@
     {
       "id": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "group": "liquid",
-      "zh": "番茄酱瓶与牙膏管",
-      "en": "Ketchup bottle and toothpaste tube",
+      "zh": "圆嘴番茄酱袋与牙膏管",
+      "en": "Spouted ketchup pouch and toothpaste tube",
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "94980cab531aae10b7",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "rev": "a9c209a10d45eecffd",
+      "mediaRevision": "c953920d5ed568baa8ee3201845c2af79253d9d7",
       "tags": [
         "fluid_ketchup",
         "番茄酱",
@@ -2783,8 +2784,8 @@
         "Toothpaste"
       ],
       "focus": {
-        "zh": "左边的酱瓶倾斜后，番茄酱落在盘中摊开。右边的牙膏管沿 S 形出料。对比停止供料后的铺展和保形。管身为刚体，管内按活塞行程供料。",
-        "en": "The tilted bottle releases ketchup onto the plate. The toothpaste tube traces an S. Compare spreading and shape retention when flow stops. A piston meters paste inside the rigid tube."
+        "zh": "左侧的番茄酱从红色热封袋的圆嘴挤出，右侧的牙膏沿 S 形落在盘中。出料停止后，对比番茄酱的铺展和牙膏保留的轮廓。袋身和管身采用刚体近似，均由活塞定量供料。",
+        "en": "Ketchup flows from the round spout of the red pouch. The toothpaste tube traces an S on the right. Compare how the deposits spread or hold their shape when flow stops. Both containers use rigid shells and metered piston feeds."
       }
     },
     {
@@ -3296,8 +3297,8 @@
       "en": "Ketchup",
       "demo": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "focus": {
-        "zh": "左边的收肩瓶倾斜后，注意番茄酱怎样通过窄口落到盘中。",
-        "en": "On the left, watch ketchup pass through the narrow neck and spread across the plate."
+        "zh": "看左侧红色袋子下方的白色圆嘴。番茄酱挤到盘中后，观察袋口抬起时酱料怎样断开、摊开。",
+        "en": "Watch ketchup leave the white spout of the red pouch on the left. As the spout lifts, see the stream separate and the ketchup spread on the plate."
       }
     },
     {
