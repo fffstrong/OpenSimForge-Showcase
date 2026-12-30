@@ -7,7 +7,6 @@
       "N9_08_X06_wind_shelter": "cad44d4070f9c4ef3c",
       "N9_08_X07_thermal_shock": "332a785b5c94ac4f7c",
       "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
-      "N9_08_X08_grip_turn": "5bda4310eb4559b59b",
       "N9_08_X02_wind_water": "d0466dd40a69108b37",
       "N9_01_18_hard_ice_cream": "b00a75d26a0c6e6b27",
       "N9_01_17_firm_serve": "8923e83fb700698e40"
@@ -36,7 +35,6 @@
       "N9_01_16_glue": "5d43aa93033c1fe6de",
       "N9_01_17_soft_serve_section": "93177408d17d999f88",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
-      "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
       "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
       "N9_04_U2_sliding_curtain_pull_wind_rtx": "7bee41cae23030e4c0",
       "N9_04_W1_velvet_curtain_wind": "327172f9feff1c48ec",
@@ -138,7 +136,7 @@
     }
   },
   "featured": [
-    "N9_08_C85b_stove_knob_contact_searing",
+    "N9_08_C85_flagship_cooking_franka",
     "N9_04_P14_crisps_pour",
     "N9_04_U1_tailored_shirt_fold_rtx",
     "N9_03_G40_thermal_popcorn_expansion",
@@ -314,30 +312,6 @@
       "interaction": {
         "zh": "火 × 玻璃",
         "en": "Flame × glass"
-      }
-    },
-    {
-      "id": "N9_08_X08_grip_turn",
-      "group": "coupled",
-      "zh": "夹起牛排与翻面",
-      "en": "Gripping and turning steak",
-      "tags": [
-        "cross-domain",
-        "夹持力与翻面",
-        "Grip and turn"
-      ],
-      "focus": {
-        "zh": "夹子挤压两侧，摩擦托起牛排，松开后落回锅底。",
-        "en": "Opposing paddles squeeze the flanks. Friction supports the steak during the turn."
-      },
-      "rev": "5bda4310eb4559b59b",
-      "width": 2560,
-      "height": 1440,
-      "seconds": 2.9333,
-      "mediaRevision": "29c795ac722d610fe1b5ab74c8021aa22776991d",
-      "interaction": {
-        "zh": "夹具 × 软体",
-        "en": "Tongs × soft body"
       }
     },
     {
@@ -890,21 +864,6 @@
         "蜂蜜",
         "Honey"
       ]
-    },
-    {
-      "id": "N9_08_C85b_stove_knob_contact_searing",
-      "group": "coupled",
-      "zh": "明火煎牛排",
-      "en": "Flame-seared steak",
-      "seconds": 12.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "eade6036681f036320",
-      "mediaRevision": "5e9d9c76f49444b44a50aa2b1cc8cae4bf4a8735",
-      "interaction": {
-        "zh": "火 × 锅具 × 食材",
-        "en": "Flame × pan × steak"
-      }
     },
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
