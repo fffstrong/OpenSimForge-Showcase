@@ -3191,5 +3191,108 @@
         "en": "Watch the strand stretch, fold and relax. Illustrative parameters without curing or experimental calibration."
       }
     }
+  ],
+  "interactions": [
+    {
+      "zh": "液体 × 刚体",
+      "en": "Liquid × rigid body",
+      "demos": [
+        "N9_01_14b_oobleck_ball_drop",
+        "N9_01_11a_water_square_glass",
+        "N9_01_15b_latte_stirring_rod"
+      ]
+    },
+    {
+      "zh": "液体 × 火",
+      "en": "Liquid × fire",
+      "demos": [
+        "N9_02_E02f_franka_water_quenches_candle"
+      ]
+    },
+    {
+      "zh": "柔性体 × 刚体",
+      "en": "Soft body × rigid body",
+      "demos": [
+        "N9_04_P14_crisps_pour",
+        "N9_04_P8_plastic_bag_mass_scaling_compare",
+        "N9_04_U3_pudding_unmold_plate_rtx",
+        "N9_04_F3_jelly_press"
+      ]
+    },
+    {
+      "zh": "柔性体 × 机械臂",
+      "en": "Soft body × robot",
+      "demos": [
+        "N9_04_U1e_denim_jacket_fold_rtx",
+        "N9_04_R41b_climbing_knot",
+        "N9_04_U4_mpm_clay_pinch_rtx",
+        "N9_04_P9_tearable_foil_bag_compare"
+      ]
+    },
+    {
+      "zh": "柔性体 × 风",
+      "en": "Cloth × wind",
+      "demos": [
+        "N9_04_W2_floral_curtain_wind",
+        "N9_04_W1_velvet_curtain_wind",
+        "N9_04_U2_sliding_curtain_pull_wind_rtx"
+      ]
+    },
+    {
+      "zh": "火 × 刚体",
+      "en": "Fire × rigid body",
+      "demos": [
+        "N9_02_E02d_flame_zone_thermometry",
+        "N9_08_C85_flagship_cooking_franka"
+      ]
+    },
+    {
+      "zh": "火 × 铰链",
+      "en": "Fire × hinge",
+      "demos": [
+        "N9_02_E02b_dual_ring_stove_throttle",
+        "N9_02_E02c_lighter_alcohol_torch"
+      ]
+    },
+    {
+      "zh": "风 × 铰链",
+      "en": "Wind × hinge",
+      "demos": [
+        "N9_02_E03_wind_aerodynamics_coherence"
+      ]
+    },
+    {
+      "zh": "风 × 火",
+      "en": "Wind × fire",
+      "demos": [
+        "N9_02_E03_wind_aerodynamics_coherence",
+        "N9_02_E02_gas_stove_vs_hearth"
+      ]
+    },
+    {
+      "zh": "磁场 × 刚体",
+      "en": "Magnetism × rigid body",
+      "demos": [
+        "N9_05_R54_n52_pair",
+        "N9_05_R54_eddy_ring"
+      ]
+    },
+    {
+      "zh": "刚体 × 铰链",
+      "en": "Rigid body × hinge",
+      "demos": [
+        "N9_06_M1_fridge",
+        "N9_06_M2_push_drawer",
+        "N9_06_M3_stapler"
+      ]
+    },
+    {
+      "zh": "煎牛排",
+      "en": "Searing",
+      "demos": [
+        "N9_08_C85b_stove_knob_contact_searing",
+        "N9_08_C85_flagship_cooking_franka"
+      ]
+    }
   ]
 }
