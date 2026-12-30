@@ -39,12 +39,12 @@
       "N9_04_U2_sliding_curtain_pull_wind_rtx": "7bee41cae23030e4c0",
       "N9_04_W1_velvet_curtain_wind": "327172f9feff1c48ec",
       "N9_04_W2_floral_curtain_wind": "bf0623652736058004",
-      "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
+      "N9_03_G39_franka_magnet_iron_sand_separation": "bc6b351709f2757b36",
       "N9_02_E02b_dual_ring_stove_throttle": "ec99d5504da28d3d88",
       "N9_08_C85_flagship_cooking_franka": "a6f814505907a018ad",
       "N9_04_U1b_sculpted_tshirt_fold_gl": "feae1b8f40d50040c3",
       "N9_03_G31a_brass_hourglass_beverloo": "7c9cbb8fb46e085663",
-      "N9_02_E02f_franka_water_quenches_candle": "b787cc0247efff0256",
+      "N9_02_E02f_franka_water_quenches_candle": "c93437c1564036df20",
       "N9_04_F1_denim_sleeve": "d3468a4e1c1493e026",
       "N9_00_franka_robotiq_universal_5domains": "f9cee0470b0b26f747",
       "N9_05_R54_n52_pair": "24fe98bdf1cc8f1169",
@@ -77,7 +77,7 @@
       "N9_02_E02d_flame_zone_thermometry": "497f8aea3e4e4990af",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "7fee937bbde3f02cd8",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
-      "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
+      "N9_03_G34b_hot_water_sugar_dissolution": "3b31323f007925445f",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
       "N9_01_17_soft_serve": "0b246d885d54352135",
@@ -93,7 +93,10 @@
     "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
     "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
     "N9_01_17_soft_serve_section": "021114d30e77703e02",
-    "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd"
+    "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd",
+    "N9_02_E02f_franka_water_quenches_candle": "b787cc0247efff0256",
+    "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
+    "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143"
   },
   "groups": {
     "coupled": {
@@ -989,14 +992,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "磁棒靠近后，铁屑从静止的砂床中聚起。机械臂带走 364 颗铁屑，原碗留下 56 颗铁屑和全部石英砂。",
-        "en": "The magnet lifts 364 filings from the resting bed and carries them over the second bowl. The original dish retains 56 filings and all the quartz."
+        "zh": "磁棒靠近砂床后吸起铁屑。末帧有 291 颗铁屑随磁棒移到右碗上方，左碗留下 129 颗铁屑和全部 3,840 颗石英砂。",
+        "en": "The magnet carries 291 filings above the right dish. The left dish retains 129 filings and all 3,840 quartz grains."
       },
-      "rev": "6bd95c6e310165b143",
+      "rev": "bc6b351709f2757b36",
       "width": 1280,
       "height": 720,
       "seconds": 7.2,
-      "mediaRevision": "b45ef965d9891727b17b7b71b8dcde1afde759c3"
+      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd"
     },
     {
       "id": "N9_02_E02b_dual_ring_stove_throttle",
@@ -1092,8 +1095,8 @@
       "seconds": 4.5,
       "width": 1280,
       "height": 720,
-      "rev": "b787cc0247efff0256",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "rev": "c93437c1564036df20",
+      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd",
       "interaction": {
         "zh": "水 × 火",
         "en": "Water × flame"
@@ -3227,11 +3230,11 @@
         "zh": "机械臂把 78°C 的热水倒在糖晶上。看水流冲开晶粒，晶粒逐渐缩小，最后露出透明杯底。",
         "en": "The arm pours water at 78°C over sugar crystals. Watch the flow scatter the grains as they shrink and the glass bottom clears."
       },
-      "rev": "fd840cdd16ea7461f7",
+      "rev": "3b31323f007925445f",
       "width": 1280,
       "height": 720,
       "seconds": 10.2,
-      "mediaRevision": "cb5f603fc869469187457d9d7740a3cbe9b6a14c"
+      "mediaRevision": "bf3f72b6fef39bbeae85fbc717e3219eadf8edbd"
     },
     {
       "id": "N9_03_G37_dry_flour_vs_quartz_cohesion",
