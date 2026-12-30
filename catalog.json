@@ -8,7 +8,8 @@
       "N9_08_X07_thermal_shock": "332a785b5c94ac4f7c",
       "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
       "N9_08_X08_grip_turn": "5bda4310eb4559b59b",
-      "N9_08_X02_wind_water": "d0466dd40a69108b37"
+      "N9_08_X02_wind_water": "d0466dd40a69108b37",
+      "N9_01_18_hard_ice_cream": "b00a75d26a0c6e6b27"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -32,7 +33,7 @@
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_04_R44_epe_compression": "9c5a22c4566cd3428d",
       "N9_01_16_glue": "5d43aa93033c1fe6de",
-      "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
+      "N9_01_17_soft_serve_section": "021114d30e77703e02",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
       "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
       "N9_03_G46_franka_potted_soil_excavation": "2b01e305ffbac697eb",
@@ -80,16 +81,17 @@
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
-      "N9_01_17_soft_serve": "ef578159f4ce5c1f26",
+      "N9_01_17_soft_serve": "3b4805bc8a2b654adc",
       "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
       "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d"
     }
   },
   "previousRevisions": {
-    "N9_01_17_soft_serve": "10b5f794565eba08ec",
+    "N9_01_17_soft_serve": "ef578159f4ce5c1f26",
     "N9_01_15b_latte_stirring_rod": "46ea9ad6f65ab735fe",
     "N9_01_15a1_immiscible_vs_miscible": "3d23583b366dad5335",
-    "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7"
+    "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7",
+    "N9_01_17_soft_serve_section": "09548e6bd05310b58b"
   },
   "groups": {
     "coupled": {
@@ -750,39 +752,62 @@
       "zh": "软冰淇淋机 · 拉杆出料",
       "en": "Soft serve machine · pull to dispense",
       "focus": {
-        "zh": "拉下手柄，冰淇淋从花嘴挤出。升降台托着杯子绕圈下降，关阀后将成品移到前方。未模拟融化。",
-        "en": "The lever opens the valve. The platform circles and lowers under the star nozzle, then slides the serving forward. Melting is not modeled."
+        "zh": "拉杆打开阀门，八瓣花嘴挤出软冰淇淋。托盘绕圈下降，关阀后移出成品。",
+        "en": "The lever opens the valve. Soft serve coils under the eight-point nozzle as the tray circles and lowers, then slides forward."
       },
-      "rev": "ef578159f4ce5c1f26",
+      "rev": "3b4805bc8a2b654adc",
       "seconds": 8.4,
-      "width": 2560,
-      "height": 1440,
+      "width": 1920,
+      "height": 1080,
       "tags": [
         "fluid_soft_serve",
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "786408677939fa4f76d685e15fc59da185ba6a16"
+      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
     },
     {
       "id": "N9_01_17_soft_serve_section",
       "group": "liquid",
-      "zh": "软冰淇淋 · 倒杯剖面",
-      "en": "Soft serve · cutaway",
+      "zh": "软冰淇淋 · 杯内堆叠剖面",
+      "en": "Soft serve · cup cutaway",
       "focus": {
-        "zh": "只隐藏靠镜头一侧的杯壁，碰撞边界完整。看倒置时材料相对杯底的位移。试验参数未经实物标定。",
-        "en": "The near wall is hidden for viewing. The intact cup still confines the material. Watch the filling move relative to the base. Experimental parameters."
+        "zh": "与出料正片共用同一段物理记录。隐藏前半侧杯壁，观察冰淇淋在杯底盘绕并逐层堆高。",
+        "en": "The same recording with the front wall hidden. Watch the first coils settle into the cup and support the layers above."
       },
-      "rev": "09548e6bd05310b58b",
+      "rev": "021114d30e77703e02",
       "seconds": 8.4,
-      "width": 1280,
-      "height": 720,
+      "width": 1920,
+      "height": 1080,
       "tags": [
         "fluid_soft_serve",
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
+      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
+    },
+    {
+      "id": "N9_01_18_hard_ice_cream",
+      "group": "liquid",
+      "zh": "硬冰淇淋 · 旋挖取球",
+      "en": "Hard ice cream · scooping",
+      "focus": {
+        "zh": "挖勺旋入草莓冰淇淋，带起约 28 克，桶中留下凹坑。勺子沿给定轨迹运动，未模拟融化。",
+        "en": "The scoop turns through strawberry ice cream and lifts about 28 g, leaving a hollow in the tub. The scoop follows a prescribed path. Melting is not modeled."
+      },
+      "rev": "b00a75d26a0c6e6b27",
+      "seconds": 4.8,
+      "width": 1920,
+      "height": 1080,
+      "tags": [
+        "fluid_hard_ice_cream",
+        "硬冰淇淋",
+        "草莓",
+        "Hard ice cream",
+        "Strawberry",
+        "Scoop"
+      ],
+      "mediaRevision": "b65aad1399309a582b688262195a2826e02e431f"
     },
     {
       "id": "N9_01_12a_oil_vs_honey_viscosity",
@@ -3323,6 +3348,16 @@
       "focus": {
         "zh": "拉下手柄，观察软冰淇淋从花嘴挤出、盘绕堆叠和关阀收尖。",
         "en": "Watch soft serve coil under the nozzle, then form a tip as the valve closes."
+      }
+    },
+    {
+      "id": "fluid_hard_ice_cream",
+      "zh": "硬冰淇淋",
+      "en": "Hard ice cream",
+      "demo": "N9_01_18_hard_ice_cream",
+      "focus": {
+        "zh": "挖勺旋入草莓冰淇淋，带起约 28 克，桶中留下凹坑。勺子沿给定轨迹运动，未模拟融化。",
+        "en": "The scoop turns through strawberry ice cream and lifts about 28 g, leaving a hollow in the tub. The scoop follows a prescribed path. Melting is not modeled."
       }
     },
     {
