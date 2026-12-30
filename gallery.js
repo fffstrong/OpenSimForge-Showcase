@@ -122,7 +122,7 @@ function rankedHosts() {
   return hosts.slice().sort((a,b) => score(a) - score(b));
 }
 function sourceOrder(media) {
-  const preference = media === film ? sourcePicker.value : 'fast';
+  const preference = media === film ? sourcePicker.value : 'high';
   if (preference === 'cdn' || preference === 'gcore') {
     return [{host:preference, compact:false}, {host:'pages', compact:false}];
   }
@@ -244,7 +244,11 @@ function createPlayback(media) {
       if (token !== serial || media.readyState < 2) return;
       clearTimeout(timer);
       if (isFilm && !hosts.includes(sourcePicker.value)) remember(route.host);
-      if (isFilm) setMessage('');
+      if (isFilm) {
+        setMessage('');
+        const size = media.videoWidth + ' × ' + media.videoHeight;
+        text('#details', [data.groups[demo.group][lang], size, duration(demo)].join('   ·   '));
+      }
     };
     const src = sourceURL(route, demo);
     media.preload = active() ? 'auto' : 'none';
@@ -253,7 +257,7 @@ function createPlayback(media) {
       media.load();
     }
     if (isFilm) {
-      const size = route.compact ? (demo.width === 1280 ? '960 × 540' : '1440 × 436')
+      const size = route.compact ? (demo.width / demo.height < 2 ? '960 × 540' : '1440 × 436')
         : demo.width + ' × ' + demo.height;
       text('#details', [data.groups[demo.group][lang], size, duration(demo)].join('   ·   '));
     }
