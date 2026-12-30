@@ -32,7 +32,6 @@
       "N9_04_U4_mpm_clay_pinch_rtx": "5cc70a8e7b38b3fb92",
       "N9_04_R44_epe_compression": "9c5a22c4566cd3428d",
       "N9_01_16_glue": "5d43aa93033c1fe6de",
-      "N9_01_17_soft_serve": "10b5f794565eba08ec",
       "N9_01_17_soft_serve_section": "09548e6bd05310b58b",
       "N9_01_12a_oil_vs_honey_viscosity": "3bb24ad1561c45db0e",
       "N9_08_C85b_stove_knob_contact_searing": "eade6036681f036320",
@@ -82,10 +81,13 @@
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
-      "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce"
+      "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
+      "N9_01_17_soft_serve": "ef578159f4ce5c1f26"
     }
   },
-  "previousRevisions": {},
+  "previousRevisions": {
+    "N9_01_17_soft_serve": "10b5f794565eba08ec"
+  },
   "groups": {
     "coupled": {
       "zh": "跨域交互",
@@ -742,27 +744,22 @@
     {
       "id": "N9_01_17_soft_serve",
       "group": "liquid",
-      "zh": "软冰淇淋 · 机械臂倒杯",
-      "en": "Soft serve · inverting the cup",
+      "zh": "软冰淇淋机 · 拉杆出料",
+      "en": "Soft serve machine · pull to dispense",
       "focus": {
-        "zh": "夹爪靠接触抓起杯子，倒置后回正、松手。可切换剖面查看杯内运动。试验模型，未模拟融化。",
-        "en": "The fingers grip, invert and release the cup. Switch views to see inside the cup. Experimental model without melting."
+        "zh": "拉下手柄，冰淇淋从花嘴挤出。升降台托着杯子绕圈下降，关阀后将成品移到前方。未模拟融化。",
+        "en": "The lever opens the valve. The platform circles and lowers under the star nozzle, then slides the serving forward. Melting is not modeled."
       },
-      "rev": "10b5f794565eba08ec",
+      "rev": "ef578159f4ce5c1f26",
       "seconds": 8.4,
-      "width": 1280,
-      "height": 720,
-      "alternate": {
-        "id": "N9_01_17_soft_serve_section",
-        "zh": "切到剖面",
-        "en": "View cutaway"
-      },
+      "width": 2560,
+      "height": 1440,
       "tags": [
         "fluid_soft_serve",
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "44dd9c23facad193bbf825f99da5ab69e658a022"
+      "mediaRevision": "786408677939fa4f76d685e15fc59da185ba6a16"
     },
     {
       "id": "N9_01_17_soft_serve_section",
@@ -777,11 +774,6 @@
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
-      "alternate": {
-        "id": "N9_01_17_soft_serve",
-        "zh": "切回整杯",
-        "en": "View full cup"
-      },
       "tags": [
         "fluid_soft_serve",
         "软冰淇淋",
@@ -3326,8 +3318,8 @@
       "en": "Soft serve",
       "demo": "N9_01_17_soft_serve",
       "focus": {
-        "zh": "看夹爪倒置自由杯、回正、放手。剖面版展示同一次仿真的杯内运动。试验参数，未模拟融化。",
-        "en": "Watch the gripper invert and release the cup. The cutaway uses the same trajectory. Experimental model without melting."
+        "zh": "拉下手柄，观察软冰淇淋从花嘴挤出、盘绕堆叠和关阀收尖。",
+        "en": "Watch soft serve coil under the nozzle, then form a tip as the valve closes."
       }
     },
     {
