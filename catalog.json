@@ -1,7 +1,8 @@
 {
   "latest": {
     "added": {
-      "N9_08_X01_water_rotor": "be9d57818dbfb9c8a4"
+      "N9_08_X01_water_rotor": "be9d57818dbfb9c8a4",
+      "N9_08_X03_water_sheet": "9188657f6301bb4468"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -129,6 +130,26 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X03_water_sheet",
+      "group": "coupled",
+      "zh": "水团冲击防水膜",
+      "en": "Water on a membrane",
+      "tags": [
+        "cross-domain",
+        "水团冲击防水膜",
+        "Water on a membrane"
+      ],
+      "focus": {
+        "zh": "四角支撑的防水膜受冲击后下沉，变形的织物托住水。慢动作。",
+        "en": "A four-point membrane sags and catches the water. Slow motion."
+      },
+      "rev": "9188657f6301bb4468",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.1333,
+      "mediaRevision": "ae1f0173aba8126e96c2d13926599801bc3fd922"
+    },
     {
       "id": "N9_08_X01_water_rotor",
       "group": "coupled",
@@ -3229,6 +3250,13 @@
       "en": "Liquid × hinge",
       "demos": [
         "N9_08_X01_water_rotor"
+      ]
+    },
+    {
+      "zh": "液体 × 防水膜",
+      "en": "Liquid × membrane",
+      "demos": [
+        "N9_08_X03_water_sheet"
       ]
     },
     {
