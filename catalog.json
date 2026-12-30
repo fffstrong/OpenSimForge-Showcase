@@ -6,7 +6,8 @@
       "N9_08_X04_flame_fabric": "aa39df7869daf25bed",
       "N9_08_X06_wind_shelter": "cad44d4070f9c4ef3c",
       "N9_08_X07_thermal_shock": "332a785b5c94ac4f7c",
-      "N9_08_X05_fabric_uptake": "fffefb97ce06e08261"
+      "N9_08_X05_fabric_uptake": "fffefb97ce06e08261",
+      "N9_08_X08_grip_turn": "5bda4310eb4559b59b"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -134,6 +135,26 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X08_grip_turn",
+      "group": "coupled",
+      "zh": "夹持力与翻面",
+      "en": "Grip and turn",
+      "tags": [
+        "cross-domain",
+        "夹持力与翻面",
+        "Grip and turn"
+      ],
+      "focus": {
+        "zh": "夹子挤压两侧，摩擦托起牛排，松开后落回锅底。",
+        "en": "Opposing paddles squeeze the flanks. Friction supports the steak during the turn."
+      },
+      "rev": "5bda4310eb4559b59b",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.9333,
+      "mediaRevision": "29c795ac722d610fe1b5ab74c8021aa22776991d"
+    },
     {
       "id": "N9_08_X05_fabric_uptake",
       "group": "coupled",
@@ -3414,6 +3435,13 @@
       "en": "Thermal shock × glass",
       "demos": [
         "N9_08_X07_thermal_shock"
+      ]
+    },
+    {
+      "zh": "夹持 × 翻面",
+      "en": "Grip × turn",
+      "demos": [
+        "N9_08_X08_grip_turn"
       ]
     },
     {
