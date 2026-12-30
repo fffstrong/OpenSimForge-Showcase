@@ -62,7 +62,6 @@
       "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
-      "N9_02_E02f_shadow_hand_cigarette": "3371b19addd8e2ae78",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
@@ -74,8 +73,6 @@
       "N9_01_15a2_mercury_water_oil_column": "2dbcc7dd23243fd489",
       "N9_02_E02c_lighter_alcohol_torch": "5a6662898dec8b92c7",
       "N9_02_E02d_flame_zone_thermometry": "497f8aea3e4e4990af",
-      "N9_02_E02e_lighter_ignites_cigarette": "892ca5337ca0d3d517",
-      "N9_02_E02g_causal_ignition_chain": "e459b1ebc50e62893c",
       "N9_03_G32_dry_vs_wet_sand_cleavage": "7fee937bbde3f02cd8",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
@@ -2721,17 +2718,6 @@
       }
     },
     {
-      "id": "N9_02_E02f_shadow_hand_cigarette",
-      "group": "field",
-      "zh": "灵巧手持烟点火",
-      "en": "Dexterous hand and lighter",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "3371b19addd8e2ae78",
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
-    },
-    {
       "id": "N9_01_11a_water_square_glass",
       "group": "liquid",
       "zh": "方杯接水",
@@ -2941,28 +2927,6 @@
       "height": 720,
       "rev": "497f8aea3e4e4990af",
       "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
-    },
-    {
-      "id": "N9_02_E02e_lighter_ignites_cigarette",
-      "group": "field",
-      "zh": "翻盖打火机点燃香烟",
-      "en": "Flip-top lighter",
-      "seconds": 6.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "892ca5337ca0d3d517",
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
-    },
-    {
-      "id": "N9_02_E02g_causal_ignition_chain",
-      "group": "field",
-      "zh": "火焰传递",
-      "en": "Chain ignition",
-      "seconds": 5.5,
-      "width": 1280,
-      "height": 720,
-      "rev": "e459b1ebc50e62893c",
-      "mediaRevision": "b96f46e5ed095f34468a6b267394cbb565748c83"
     },
     {
       "id": "N9_03_G32_dry_vs_wet_sand_cleavage",
