@@ -84,7 +84,7 @@
       "N9_01_15b_latte_stirring_rod": "4897fd4eea7b9f97c1",
       "N9_01_15a1_immiscible_vs_miscible": "d9c57de8c393418795",
       "N9_08_X09_flame_rope": "b01213054406231c4f",
-      "N9_08_X10_sponge_press": "92308f4f1b9a296905"
+      "N9_08_X10_sponge_press": "c1c86f313c3e90f9de"
     }
   },
   "previousRevisions": {
@@ -357,14 +357,14 @@
         "Lift and squeeze a wet sponge"
       ],
       "focus": {
-        "zh": "夹爪把海绵浸入桌面积水，提起后在空中挤水。",
-        "en": "Two jaws lower a sponge into a puddle, lift it and squeeze water back onto the table."
+        "zh": "海绵接触水洼后吸水，夹爪提起海绵并挤水。四倍慢放。",
+        "en": "The sponge absorbs water on contact. Two jaws lift and squeeze it above the table. Quarter-speed replay."
       },
-      "rev": "92308f4f1b9a296905",
+      "rev": "c1c86f313c3e90f9de",
       "width": 1920,
       "height": 1080,
       "seconds": 8.0,
-      "mediaRevision": "65d8862381670b757261cef86f66f4eb52f045a9",
+      "mediaRevision": "49b0c074ed75b2a0e890d3fec1797c3ebedf6054",
       "interaction": {
         "zh": "水 × 海绵",
         "en": "Water × sponge"
