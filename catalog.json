@@ -61,7 +61,7 @@
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
-      "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd",
+      "N9_01_14a_ketchup_vs_toothpaste_yield": "5d38df8162a0fab8f5",
       "N9_04_U1c_sculpted_trousers_fold_gl": "ec82108605a1cdf963",
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
@@ -93,7 +93,7 @@
     "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
     "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
     "N9_01_17_soft_serve_section": "021114d30e77703e02",
-    "N9_01_14a_ketchup_vs_toothpaste_yield": "94980cab531aae10b7"
+    "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd"
   },
   "groups": {
     "coupled": {
@@ -2845,8 +2845,8 @@
       "seconds": 6.0,
       "width": 1280,
       "height": 720,
-      "rev": "a9c209a10d45eecffd",
-      "mediaRevision": "c953920d5ed568baa8ee3201845c2af79253d9d7",
+      "rev": "5d38df8162a0fab8f5",
+      "mediaRevision": "6727636735cfc6101cd6248ee8853f5d8446fea8",
       "tags": [
         "fluid_ketchup",
         "番茄酱",
@@ -3369,8 +3369,8 @@
       "en": "Ketchup",
       "demo": "N9_01_14a_ketchup_vs_toothpaste_yield",
       "focus": {
-        "zh": "看左侧红色袋子下方的白色圆嘴。番茄酱挤到盘中后，观察袋口抬起时酱料怎样断开、摊开。",
-        "en": "Watch ketchup leave the white spout of the red pouch on the left. As the spout lifts, see the stream separate and the ketchup spread on the plate."
+        "zh": "看左盘中番茄酱贴着盘面向外铺开。白色圆嘴抬起后，边缘继续缓慢扩展，中间保留一个浅圆顶。",
+        "en": "Watch the ketchup spread along the left plate. After the white spout lifts, the edge creeps outward while the center keeps a low dome."
       }
     },
     {
