@@ -65,7 +65,7 @@
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
-      "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
+      "N9_01_15c_soda_vs_cola_pour": "b050e900557881d0a1",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
@@ -90,7 +90,7 @@
     "N9_01_17_soft_serve": "ef578159f4ce5c1f26",
     "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
     "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
-    "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7",
+    "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
     "N9_01_17_soft_serve_section": "09548e6bd05310b58b"
   },
   "groups": {
@@ -2843,8 +2843,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "0b67006ec5f6f45987",
-      "mediaRevision": "427bae3df91a7b3afc97a1e2ad58d61cbda2799a",
+      "rev": "b050e900557881d0a1",
+      "mediaRevision": "eb42cd5f881f935f4a6f8a335d63db716c2977a2",
       "tags": [
         "fluid_soda_water",
         "苏打水",
