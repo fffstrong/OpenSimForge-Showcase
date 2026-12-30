@@ -3,7 +3,9 @@
     "added": {
       "N9_08_X01_water_rotor": "be9d57818dbfb9c8a4",
       "N9_08_X03_water_sheet": "9188657f6301bb4468",
-      "N9_08_X04_flame_fabric": "aa39df7869daf25bed"
+      "N9_08_X04_flame_fabric": "aa39df7869daf25bed",
+      "N9_08_X06_wind_shelter": "cad44d4070f9c4ef3c",
+      "N9_08_X07_thermal_shock": "332a785b5c94ac4f7c"
     },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
@@ -131,6 +133,46 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X07_thermal_shock",
+      "group": "coupled",
+      "zh": "玻璃瓶热冲击",
+      "en": "Thermal shock",
+      "tags": [
+        "cross-domain",
+        "玻璃瓶热冲击",
+        "Thermal shock"
+      ],
+      "focus": {
+        "zh": "喷枪局部加热。瓶壁内外温差形成热应力，达到抗拉强度后破裂。",
+        "en": "A torch heats the outer wall. A through-wall temperature gradient drives tensile failure."
+      },
+      "rev": "332a785b5c94ac4f7c",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.0,
+      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7"
+    },
+    {
+      "id": "N9_08_X06_wind_shelter",
+      "group": "coupled",
+      "zh": "挡风对照",
+      "en": "Wind shelter",
+      "tags": [
+        "cross-domain",
+        "挡风对照",
+        "Wind shelter"
+      ],
+      "focus": {
+        "zh": "同一阵风吹向两颗钢球。比较支柱后方与迎风侧的位移。慢动作。",
+        "en": "Compare the motion of two steel balls in the same gust, one sheltered by a post. Slow motion."
+      },
+      "rev": "cad44d4070f9c4ef3c",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 1.6,
+      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7"
+    },
     {
       "id": "N9_08_X04_flame_fabric",
       "group": "coupled",
@@ -3337,6 +3379,20 @@
       "demos": [
         "N9_02_E02b_dual_ring_stove_throttle",
         "N9_02_E02c_lighter_alcohol_torch"
+      ]
+    },
+    {
+      "zh": "热冲击 × 玻璃",
+      "en": "Thermal shock × glass",
+      "demos": [
+        "N9_08_X07_thermal_shock"
+      ]
+    },
+    {
+      "zh": "风 × 刚体",
+      "en": "Wind × rigid body",
+      "demos": [
+        "N9_08_X06_wind_shelter"
       ]
     },
     {
