@@ -97,8 +97,8 @@
   },
   "groups": {
     "coupled": {
-      "zh": "跨域交互",
-      "en": "Multiphysics"
+      "zh": "跨类交互",
+      "en": "Cross-domain interactions"
     },
     "liquid": {
       "zh": "液体",
@@ -146,6 +146,31 @@
   ],
   "demos": [
     {
+      "id": "N9_08_X01_water_rotor",
+      "group": "coupled",
+      "zh": "水流驱动转轴",
+      "en": "Water-driven rotor",
+      "tags": [
+        "cross-domain",
+        "水流驱动转轴",
+        "Water-driven rotor",
+        "液体"
+      ],
+      "focus": {
+        "zh": "水束偏心撞上杯壁，无电机的转轴开始旋转。慢动作。",
+        "en": "An off-centre jet turns a passive revolute joint. Slow motion."
+      },
+      "rev": "be9d57818dbfb9c8a4",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 1.8,
+      "mediaRevision": "4dde5baee7d83ce6fc105fa4f2fc6f7139c0ddf3",
+      "interaction": {
+        "zh": "水流 × 铰链",
+        "en": "Water × hinge"
+      }
+    },
+    {
       "id": "N9_08_X02_wind_water",
       "group": "coupled",
       "zh": "风吹水面",
@@ -163,87 +188,36 @@
       "width": 2560,
       "height": 1440,
       "seconds": 2.2667,
-      "mediaRevision": "ed8ad2423e30e70d5f439495e1513243ece606a8"
+      "mediaRevision": "ed8ad2423e30e70d5f439495e1513243ece606a8",
+      "interaction": {
+        "zh": "风 × 液体",
+        "en": "Wind × liquid"
+      }
     },
     {
-      "id": "N9_08_X08_grip_turn",
+      "id": "N9_08_X03_water_sheet",
       "group": "coupled",
-      "zh": "夹持力与翻面",
-      "en": "Grip and turn",
+      "zh": "水团冲击防水膜",
+      "en": "Water on a membrane",
       "tags": [
         "cross-domain",
-        "夹持力与翻面",
-        "Grip and turn"
+        "水团冲击防水膜",
+        "Water on a membrane",
+        "水"
       ],
       "focus": {
-        "zh": "夹子挤压两侧，摩擦托起牛排，松开后落回锅底。",
-        "en": "Opposing paddles squeeze the flanks. Friction supports the steak during the turn."
+        "zh": "四角支撑的防水膜受冲击后下沉，变形的织物托住水。慢动作。",
+        "en": "A four-point membrane sags and catches the water. Slow motion."
       },
-      "rev": "5bda4310eb4559b59b",
+      "rev": "9188657f6301bb4468",
       "width": 2560,
       "height": 1440,
-      "seconds": 2.9333,
-      "mediaRevision": "29c795ac722d610fe1b5ab74c8021aa22776991d"
-    },
-    {
-      "id": "N9_08_X05_fabric_uptake",
-      "group": "coupled",
-      "zh": "亚麻吸水与滴落",
-      "en": "Wetting and drainage",
-      "tags": [
-        "cross-domain",
-        "亚麻吸水与滴落",
-        "Wetting and drainage"
-      ],
-      "focus": {
-        "zh": "亚麻局部吸水，超过容量的水穿过织物滴落。慢动作。",
-        "en": "The fibres retain some water while excess liquid drains through the fabric. Slow motion."
-      },
-      "rev": "fffefb97ce06e08261",
-      "width": 2560,
-      "height": 1440,
-      "seconds": 1.8,
-      "mediaRevision": "71e4bc3dd20e51fe46559215729c51686b1e3193"
-    },
-    {
-      "id": "N9_08_X07_thermal_shock",
-      "group": "coupled",
-      "zh": "玻璃瓶热冲击",
-      "en": "Thermal shock",
-      "tags": [
-        "cross-domain",
-        "玻璃瓶热冲击",
-        "Thermal shock"
-      ],
-      "focus": {
-        "zh": "喷枪局部加热。瓶壁内外温差形成热应力，达到抗拉强度后破裂。",
-        "en": "A torch heats the outer wall. A through-wall temperature gradient drives tensile failure."
-      },
-      "rev": "332a785b5c94ac4f7c",
-      "width": 2560,
-      "height": 1440,
-      "seconds": 2.0,
-      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7"
-    },
-    {
-      "id": "N9_08_X06_wind_shelter",
-      "group": "coupled",
-      "zh": "挡风对照",
-      "en": "Wind shelter",
-      "tags": [
-        "cross-domain",
-        "挡风对照",
-        "Wind shelter"
-      ],
-      "focus": {
-        "zh": "同一阵风吹向两颗钢球。比较支柱后方与迎风侧的位移。慢动作。",
-        "en": "Compare the motion of two steel balls in the same gust, one sheltered by a post. Slow motion."
-      },
-      "rev": "cad44d4070f9c4ef3c",
-      "width": 2560,
-      "height": 1440,
-      "seconds": 1.6,
-      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7"
+      "seconds": 2.1333,
+      "mediaRevision": "ae1f0173aba8126e96c2d13926599801bc3fd922",
+      "interaction": {
+        "zh": "液体 × 防水膜",
+        "en": "Water × membrane"
+      }
     },
     {
       "id": "N9_08_X04_flame_fabric",
@@ -263,47 +237,108 @@
       "width": 2560,
       "height": 1440,
       "seconds": 1.9333,
-      "mediaRevision": "43e7b5210ada75e4c9d471a6604e33aac62b8118"
+      "mediaRevision": "43e7b5210ada75e4c9d471a6604e33aac62b8118",
+      "interaction": {
+        "zh": "火 × 织物",
+        "en": "Flame × fabric"
+      }
     },
     {
-      "id": "N9_08_X03_water_sheet",
+      "id": "N9_08_X05_fabric_uptake",
       "group": "coupled",
-      "zh": "水团冲击防水膜",
-      "en": "Water on a membrane",
+      "zh": "亚麻吸水与滴落",
+      "en": "Wetting and drainage",
       "tags": [
         "cross-domain",
-        "水团冲击防水膜",
-        "Water on a membrane"
+        "亚麻吸水与滴落",
+        "Wetting and drainage",
+        "水"
       ],
       "focus": {
-        "zh": "四角支撑的防水膜受冲击后下沉，变形的织物托住水。慢动作。",
-        "en": "A four-point membrane sags and catches the water. Slow motion."
+        "zh": "亚麻局部吸水，超过容量的水穿过织物滴落。慢动作。",
+        "en": "The fibres retain some water while excess liquid drains through the fabric. Slow motion."
       },
-      "rev": "9188657f6301bb4468",
-      "width": 2560,
-      "height": 1440,
-      "seconds": 2.1333,
-      "mediaRevision": "ae1f0173aba8126e96c2d13926599801bc3fd922"
-    },
-    {
-      "id": "N9_08_X01_water_rotor",
-      "group": "coupled",
-      "zh": "水流驱动转轴",
-      "en": "Water-driven rotor",
-      "tags": [
-        "cross-domain",
-        "水流驱动转轴",
-        "Water-driven rotor"
-      ],
-      "focus": {
-        "zh": "水束偏心撞上杯壁，无电机的转轴开始旋转。慢动作。",
-        "en": "An off-centre jet turns a passive revolute joint. Slow motion."
-      },
-      "rev": "be9d57818dbfb9c8a4",
+      "rev": "fffefb97ce06e08261",
       "width": 2560,
       "height": 1440,
       "seconds": 1.8,
-      "mediaRevision": "4dde5baee7d83ce6fc105fa4f2fc6f7139c0ddf3"
+      "mediaRevision": "71e4bc3dd20e51fe46559215729c51686b1e3193",
+      "interaction": {
+        "zh": "液体 × 吸水织物",
+        "en": "Water × absorbent cloth"
+      }
+    },
+    {
+      "id": "N9_08_X06_wind_shelter",
+      "group": "coupled",
+      "zh": "挡风柱后与迎风处的钢球",
+      "en": "Sheltered and exposed steel balls",
+      "tags": [
+        "cross-domain",
+        "挡风对照",
+        "Wind shelter"
+      ],
+      "focus": {
+        "zh": "同一阵风吹向两颗钢球。比较支柱后方与迎风侧的位移。慢动作。",
+        "en": "Compare the motion of two steel balls in the same gust, one sheltered by a post. Slow motion."
+      },
+      "rev": "cad44d4070f9c4ef3c",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 1.6,
+      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7",
+      "interaction": {
+        "zh": "风 × 刚体",
+        "en": "Wind × rigid body"
+      }
+    },
+    {
+      "id": "N9_08_X07_thermal_shock",
+      "group": "coupled",
+      "zh": "玻璃瓶热冲击",
+      "en": "Thermal shock",
+      "tags": [
+        "cross-domain",
+        "玻璃瓶热冲击",
+        "Thermal shock"
+      ],
+      "focus": {
+        "zh": "喷枪局部加热。瓶壁内外温差形成热应力，达到抗拉强度后破裂。",
+        "en": "A torch heats the outer wall. A through-wall temperature gradient drives tensile failure."
+      },
+      "rev": "332a785b5c94ac4f7c",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.0,
+      "mediaRevision": "d9780156b1db8d98da66e251019e3bd2e80f66b7",
+      "interaction": {
+        "zh": "火 × 玻璃",
+        "en": "Flame × glass"
+      }
+    },
+    {
+      "id": "N9_08_X08_grip_turn",
+      "group": "coupled",
+      "zh": "夹起牛排与翻面",
+      "en": "Gripping and turning steak",
+      "tags": [
+        "cross-domain",
+        "夹持力与翻面",
+        "Grip and turn"
+      ],
+      "focus": {
+        "zh": "夹子挤压两侧，摩擦托起牛排，松开后落回锅底。",
+        "en": "Opposing paddles squeeze the flanks. Friction supports the steak during the turn."
+      },
+      "rev": "5bda4310eb4559b59b",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 2.9333,
+      "mediaRevision": "29c795ac722d610fe1b5ab74c8021aa22776991d",
+      "interaction": {
+        "zh": "夹具 × 软体",
+        "en": "Tongs × soft body"
+      }
     },
     {
       "id": "N9_04_P4_stiff_bag_filled_compare",
@@ -865,7 +900,11 @@
       "width": 1280,
       "height": 720,
       "rev": "eade6036681f036320",
-      "mediaRevision": "5e9d9c76f49444b44a50aa2b1cc8cae4bf4a8735"
+      "mediaRevision": "5e9d9c76f49444b44a50aa2b1cc8cae4bf4a8735",
+      "interaction": {
+        "zh": "火 × 锅具 × 食材",
+        "en": "Flame × pan × steak"
+      }
     },
     {
       "id": "N9_03_G46_franka_potted_soil_excavation",
@@ -981,13 +1020,17 @@
     {
       "id": "N9_08_C85_flagship_cooking_franka",
       "group": "coupled",
-      "zh": "倒油与翻面煎制",
-      "en": "Oil, sear and flip",
+      "zh": "倒油与翻面煎牛排",
+      "en": "Pouring oil and turning steak",
       "seconds": 10.0,
       "width": 1280,
       "height": 720,
       "rev": "a6f814505907a018ad",
-      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd"
+      "mediaRevision": "782c3ed20fc441b96575b2ad38693d6110d309bd",
+      "interaction": {
+        "zh": "油 × 锅具 × 食材",
+        "en": "Oil × pan × steak"
+      }
     },
     {
       "id": "N9_04_U1b_sculpted_tshirt_fold_gl",
@@ -1050,14 +1093,19 @@
     },
     {
       "id": "N9_00_franka_robotiq_universal_5domains",
-      "group": "coupled",
-      "zh": "多物理交互工作台",
-      "en": "Multiphysics workcell",
+      "group": "grain",
+      "zh": "石英砂 · 工作台倒水浸砂",
+      "en": "Quartz sand · wetting in the workcell",
       "seconds": 4.0,
       "width": 1280,
       "height": 720,
       "rev": "f9cee0470b0b26f747",
-      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b"
+      "mediaRevision": "1ce90995419aec97f6d517acb07f77521968597b",
+      "tags": [
+        "多物理交互工作台",
+        "Multiphysics workcell",
+        "浸砂"
+      ]
     },
     {
       "id": "N9_05_R54_n52_pair",
@@ -3424,164 +3472,6 @@
         "zh": "看胶液拉长、折叠和断流后的铺平。参数未经实物标定，不模拟固化。",
         "en": "Watch the strand stretch, fold and relax. Illustrative parameters without curing or experimental calibration."
       }
-    }
-  ],
-  "interactions": [
-    {
-      "zh": "液体 × 刚体",
-      "en": "Liquid × rigid body",
-      "demos": [
-        "N9_01_14b_oobleck_ball_drop",
-        "N9_01_11a_water_square_glass",
-        "N9_01_15b_latte_stirring_rod"
-      ]
-    },
-    {
-      "zh": "液体 × 铰链",
-      "en": "Liquid × hinge",
-      "demos": [
-        "N9_08_X01_water_rotor"
-      ]
-    },
-    {
-      "zh": "液体 × 防水膜",
-      "en": "Liquid × membrane",
-      "demos": [
-        "N9_08_X03_water_sheet"
-      ]
-    },
-    {
-      "zh": "液体 × 吸水织物",
-      "en": "Liquid × absorbent cloth",
-      "demos": [
-        "N9_08_X05_fabric_uptake"
-      ]
-    },
-    {
-      "zh": "液体 × 火",
-      "en": "Liquid × fire",
-      "demos": [
-        "N9_02_E02f_franka_water_quenches_candle"
-      ]
-    },
-    {
-      "zh": "液体 × 风",
-      "en": "Liquid × wind",
-      "demos": [
-        "N9_08_X02_wind_water"
-      ]
-    },
-    {
-      "zh": "柔性体 × 刚体",
-      "en": "Soft body × rigid body",
-      "demos": [
-        "N9_04_P14_crisps_pour",
-        "N9_04_P8_plastic_bag_mass_scaling_compare",
-        "N9_04_U3_pudding_unmold_plate_rtx",
-        "N9_04_F3_jelly_press"
-      ]
-    },
-    {
-      "zh": "柔性体 × 机械臂",
-      "en": "Soft body × robot",
-      "demos": [
-        "N9_04_U1e_denim_jacket_fold_rtx",
-        "N9_04_R41b_climbing_knot",
-        "N9_04_U4_mpm_clay_pinch_rtx",
-        "N9_04_P9_tearable_foil_bag_compare"
-      ]
-    },
-    {
-      "zh": "柔性体 × 火",
-      "en": "Fabric × fire",
-      "demos": [
-        "N9_08_X04_flame_fabric"
-      ]
-    },
-    {
-      "zh": "柔性体 × 风",
-      "en": "Cloth × wind",
-      "demos": [
-        "N9_04_W2_floral_curtain_wind",
-        "N9_04_W1_velvet_curtain_wind",
-        "N9_04_U2_sliding_curtain_pull_wind_rtx"
-      ]
-    },
-    {
-      "zh": "火 × 刚体",
-      "en": "Fire × rigid body",
-      "demos": [
-        "N9_02_E02d_flame_zone_thermometry",
-        "N9_08_C85_flagship_cooking_franka"
-      ]
-    },
-    {
-      "zh": "火 × 铰链",
-      "en": "Fire × hinge",
-      "demos": [
-        "N9_02_E02b_dual_ring_stove_throttle",
-        "N9_02_E02c_lighter_alcohol_torch"
-      ]
-    },
-    {
-      "zh": "热冲击 × 玻璃",
-      "en": "Thermal shock × glass",
-      "demos": [
-        "N9_08_X07_thermal_shock"
-      ]
-    },
-    {
-      "zh": "夹持 × 翻面",
-      "en": "Grip × turn",
-      "demos": [
-        "N9_08_X08_grip_turn"
-      ]
-    },
-    {
-      "zh": "风 × 刚体",
-      "en": "Wind × rigid body",
-      "demos": [
-        "N9_08_X06_wind_shelter"
-      ]
-    },
-    {
-      "zh": "风 × 铰链",
-      "en": "Wind × hinge",
-      "demos": [
-        "N9_02_E03_wind_aerodynamics_coherence"
-      ]
-    },
-    {
-      "zh": "风 × 火",
-      "en": "Wind × fire",
-      "demos": [
-        "N9_02_E03_wind_aerodynamics_coherence"
-      ]
-    },
-    {
-      "zh": "磁场 × 刚体",
-      "en": "Magnetism × rigid body",
-      "demos": [
-        "N9_05_R54_n52_pair",
-        "N9_05_R54_eddy_ring"
-      ]
-    },
-    {
-      "zh": "刚体 × 铰链",
-      "en": "Rigid body × hinge",
-      "demos": [
-        "N9_06_M1_fridge",
-        "N9_06_M2_push_drawer",
-        "N9_06_M3_stapler"
-      ]
-    },
-    {
-      "zh": "煎牛排",
-      "en": "Searing",
-      "demos": [
-        "N9_08_C85b_stove_knob_contact_searing",
-        "N9_08_C85_flagship_cooking_franka"
-      ]
     }
   ]
 }

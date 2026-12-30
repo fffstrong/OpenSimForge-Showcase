@@ -368,27 +368,8 @@ function liquidDemo(asset) {
   const demo = data.demos.find(d => d.id === asset.demo);
   return { ...demo, subject: asset.id, zh: asset.zh, en: asset.en, focus: asset.focus };
 }
-function interactionIndex(box) {
-  const visible = new Set(results);
-  const buttons = [];
-  for (const pair of data.interactions) {
-    const films = pair.demos.map(id => data.demos.find(f => f.id === id)).filter(f => visible.has(f));
-    if (!films.length) continue;
-    const b = button(pair[lang], () => openFilm(films[0], films));
-    b.dataset.pair = pair.en;
-    b.title = films.map(d => d[lang]).join(' · ');
-    b.setAttribute('aria-haspopup', 'dialog');
-    b.onpointerdown = () => anticipate(films[0]);
-    buttons.push(b);
-  }
-  const heading = document.createElement('h3');
-  heading.textContent = (lang === 'zh' ? '按交互观看' : 'Watch by interaction') + ' · ' + buttons.length;
-  box.replaceChildren(heading, ...buttons);
-  box.hidden = buttons.length === 0;
-}
 function liquidIndex() {
   const box = $('#materials');
-  if (selected === 'coupled' && data.interactions) return interactionIndex(box);
   box.hidden = selected !== 'liquid';
   if (box.hidden) return;
   const ids = new Set(results.map(d => d.id));
@@ -413,15 +394,20 @@ function filter() {
   results = data.demos.filter(d => {
     if (latest && !isLatest(d)) return false;
     if (selected === 'deformables' && !isFlexible(d.group)) return false;
-    const pairs = (data.interactions || []).filter(p => p.demos.includes(d.id));
-    if (Object.hasOwn(data.groups, selected) && selected !== d.group &&
-        !(selected === 'coupled' && pairs.length)) return false;
+    // Only the primary category controls membership. Interaction labels are searchable.
+    if (Object.hasOwn(data.groups, selected) && selected !== d.group) return false;
+    if (!term) return true;
     const group = data.groups[d.group];
-    const index = [...pairs.flatMap(p => [p.zh,p.en]),d.zh,d.en,d.id,d.id.replaceAll('_',' '),group.zh,group.en,isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",...(d.tags || []),...(labels[edition(d)] || [])].join(' ').toLowerCase();
+    const index = [
+      d.zh, d.en, d.id, d.id.replaceAll('_',' '), group.zh, group.en,
+      d.interaction?.zh, d.interaction?.en,
+      isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",
+      ...(d.tags || []), ...(labels[edition(d)] || [])
+    ].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
   if (latest) results.sort((a,b) => Number(edition(b) === 'added') - Number(edition(a) === 'added'));
-  hero.hidden = !!term || latest || selected === 'liquid' || selected === 'coupled';
+  hero.hidden = !!term || selected !== 'all';
   $('#clear').hidden = !term && selected === 'all';
   text('#count', results.length);
   const parent = isFlexible(selected) ? 'deformables' : selected;
@@ -445,7 +431,7 @@ function filter() {
     markEdition(card.querySelector('.edition'), demo);
     posterObserver.observe(card);
     card.querySelector('strong').textContent = demo[lang];
-    card.querySelector('small').textContent = data.groups[demo.group][lang];
+    card.querySelector('small').textContent = demo.interaction?.[lang] || data.groups[demo.group][lang];
     card.querySelector('time').textContent = duration(demo);
     if (demo.width / demo.height > 2.5) card.classList.add('wide');
     card.onclick = () => openFilm(demo, Array.from(grid.children)
@@ -617,7 +603,11 @@ function route() {
     if (selectedFilm) openFilm(selectedFilm, films);
   }
   if (key === 'architecture') openAbout();
-  if (demo) openFilm(demo, results.includes(demo) ? results : data.demos);
+  if (demo) {
+    // A shared link can predate a change in the film's primary category.
+    if (Object.hasOwn(data.groups, selected) && selected !== demo.group) choose(demo.group);
+    openFilm(demo, results.includes(demo) ? results : data.demos);
+  }
 }
 function setup(catalog) {
   data = catalog;
@@ -695,7 +685,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=125').then(r => {
+fetch('catalog.json?v=126').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
