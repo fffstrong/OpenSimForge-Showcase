@@ -78,7 +78,7 @@
       "N9_03_G32_dry_vs_wet_sand_cleavage": "7fee937bbde3f02cd8",
       "N9_03_G34_sizzling_oil_droplets": "8b0abf569c29d75dff",
       "N9_03_G34b_hot_water_sugar_dissolution": "3b31323f007925445f",
-      "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
+      "N9_03_G37_dry_flour_vs_quartz_cohesion": "7568bee319b277838c",
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
       "N9_01_17_soft_serve": "0b246d885d54352135",
       "N9_01_15b_latte_stirring_rod": "4897fd4eea7b9f97c1",
@@ -96,7 +96,8 @@
     "N9_01_14a_ketchup_vs_toothpaste_yield": "a9c209a10d45eecffd",
     "N9_02_E02f_franka_water_quenches_candle": "b787cc0247efff0256",
     "N9_03_G34b_hot_water_sugar_dissolution": "fd840cdd16ea7461f7",
-    "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143"
+    "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
+    "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3"
   },
   "groups": {
     "coupled": {
@@ -3249,14 +3250,14 @@
         "granular"
       ],
       "focus": {
-        "zh": "同时提起套筒，比较干砂和面粉摊开的范围。薄刃掠过面粉堆顶，松粉沿沟边滑落。",
-        "en": "Lift both molds and compare how far sand and dry flour spread. A blade rakes the flour, leaving a groove as loose powder slips down the edges."
+        "zh": "两只套筒同时提起，左侧石英砂摊开，右侧压实的干面粉保持柱形。薄刃切入后，观察粉团如何断裂和散落。",
+        "en": "The two molds lift together. Quartz spreads on the left while compacted flour holds its shape on the right. Watch the flour split into clumps as the blade cuts through."
       },
-      "rev": "c07a55cc83234c62e3",
+      "rev": "7568bee319b277838c",
       "width": 1280,
       "height": 720,
       "seconds": 7.0,
-      "mediaRevision": "9d73ca302d1d45a4149bc6dee44a7f26358b828d"
+      "mediaRevision": "73f1ffffeb966c92eb34c3c6f72031389be040b3"
     },
     {
       "id": "N9_04_D42d_vanilla_vs_patchA_compare",
