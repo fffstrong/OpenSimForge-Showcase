@@ -64,7 +64,7 @@
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
-      "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7",
+      "N9_01_15c_soda_vs_cola_pour": "0b67006ec5f6f45987",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
       "N9_01_11b_water_vs_ethanol": "e703c9099404e62844",
       "N9_01_11c_espresso_vs_milk": "b2836ab3a7ef752cae",
@@ -88,7 +88,8 @@
   "previousRevisions": {
     "N9_01_17_soft_serve": "10b5f794565eba08ec",
     "N9_01_15b_latte_stirring_rod": "46ea9ad6f65ab735fe",
-    "N9_01_15a1_immiscible_vs_miscible": "3d23583b366dad5335"
+    "N9_01_15a1_immiscible_vs_miscible": "3d23583b366dad5335",
+    "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7"
   },
   "groups": {
     "coupled": {
@@ -2817,8 +2818,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "c4ed4b155c37ebf0c7",
-      "mediaRevision": "3d8fd642dbf520c1b803edaa88497bda47b0aa97",
+      "rev": "0b67006ec5f6f45987",
+      "mediaRevision": "427bae3df91a7b3afc97a1e2ad58d61cbda2799a",
       "tags": [
         "fluid_soda_water",
         "苏打水",
@@ -2828,8 +2829,8 @@
         "Cola"
       ],
       "focus": {
-        "zh": "左杯是苏打水，右杯是可乐。停倒后留意泡层厚度，再从上方看泡孔。泡沫随液体运动，气泡对液体的反作用未计入。",
-        "en": "Soda is on the left and cola on the right. Compare the thickness of the foam after pouring and the cells seen from above. Bubble transport uses one-way coupling."
+        "zh": "左杯是苏打水，右杯是可乐。停倒后看细小的气泡从杯底升起，再对比两杯表面泡沫的消散速度。泡沫随液体运动，气泡对液体的反作用未计入。",
+        "en": "Soda is on the left and cola on the right. Watch fine bubbles rise after pouring and compare how quickly the foam thins in each glass. Bubble transport uses one-way coupling."
       }
     },
     {
