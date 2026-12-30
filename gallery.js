@@ -76,7 +76,7 @@ function button(caption, click) {
   return b;
 }
 // The two mirrors use the same committed MP4s as the Pages site.
-const mirrorRevision = 'f8658b366bd72d3e371d820a7c038940af2282dc';
+const mirrorRevision = 'df5b23e565352ed408bb33bdea76ae54c6424040';
 const mirror = (host, demo) => 'https://' + host + '.jsdelivr.net/gh/fffstrong/OpenSimForge-Showcase@' + (demo.mediaRevision || (host === 'cdn' ? mirrorRevision.slice(0, 7) : mirrorRevision)) + '/';
 const sources = {
   pages: d => video(d),
@@ -87,7 +87,7 @@ const sources = {
 const sourcePicker = $('#source');
 // Use one bounded request per route at startup, never three full video downloads.
 const hosts = ['pages', 'cdn', 'gcore'];
-const streamRevision = 'eccc3b4a8b7a3085b2b4ab8e2864a05ac5ced390';
+const streamRevision = 'df5b23e565352ed408bb33bdea76ae54c6424040';
 const streamURL = (host, d, abbreviated = false) => {
   const pin = d.mediaRevision || streamRevision;
   const revision = abbreviated ? pin.slice(0, 7) : pin;
@@ -607,7 +607,7 @@ function openAbout() {
   syncPreview();
 }
 function route() {
-  const key = location.hash.slice(1);
+  const key = location.hash.slice(1).replace(/^(N9_04_U1[bcd]_.*)_gl$/, '$1');
   const demo = data.demos.find(d => d.id === key);
   if (key.startsWith('fluid_')) {
     const films = data.materials.map(liquidDemo);
@@ -697,7 +697,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=141').then(r => {
+fetch('catalog.json?v=142').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
