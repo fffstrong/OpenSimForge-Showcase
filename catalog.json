@@ -82,14 +82,14 @@
       "N9_03_G37_dry_flour_vs_quartz_cohesion": "c07a55cc83234c62e3",
       "N9_04_D42d_vanilla_vs_patchA_compare": "628a491f2be858c3ce",
       "N9_01_17_soft_serve": "3b4805bc8a2b654adc",
-      "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
-      "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d"
+      "N9_01_15b_latte_stirring_rod": "4897fd4eea7b9f97c1",
+      "N9_01_15a1_immiscible_vs_miscible": "d9c57de8c393418795"
     }
   },
   "previousRevisions": {
     "N9_01_17_soft_serve": "ef578159f4ce5c1f26",
-    "N9_01_15b_latte_stirring_rod": "46ea9ad6f65ab735fe",
-    "N9_01_15a1_immiscible_vs_miscible": "3d23583b366dad5335",
+    "N9_01_15b_latte_stirring_rod": "47ae4f3b540683bf08",
+    "N9_01_15a1_immiscible_vs_miscible": "628636cf4c059d7d2d",
     "N9_01_15c_soda_vs_cola_pour": "c4ed4b155c37ebf0c7",
     "N9_01_17_soft_serve_section": "09548e6bd05310b58b"
   },
@@ -938,8 +938,8 @@
       "seconds": 11.0,
       "width": 1280,
       "height": 720,
-      "rev": "47ae4f3b540683bf08",
-      "mediaRevision": "1d609099a8075296244cda1f1c2059b57e530fc4",
+      "rev": "4897fd4eea7b9f97c1",
+      "mediaRevision": "34cf4094e36fe2e6b977413fd53a3b5b87d43be4",
       "tags": [
         "fluid_espresso",
         "浓缩咖啡",
@@ -3000,8 +3000,8 @@
       "seconds": 7.0,
       "width": 1280,
       "height": 720,
-      "rev": "628636cf4c059d7d2d",
-      "mediaRevision": "1d609099a8075296244cda1f1c2059b57e530fc4",
+      "rev": "d9c57de8c393418795",
+      "mediaRevision": "34cf4094e36fe2e6b977413fd53a3b5b87d43be4",
       "tags": [
         "fluid_pure_water",
         "纯水",
