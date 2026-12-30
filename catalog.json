@@ -1,6 +1,8 @@
 {
   "latest": {
-    "added": {},
+    "added": {
+      "N9_08_X01_water_rotor": "be9d57818dbfb9c8a4"
+    },
     "updated": {
       "N9_04_P4_stiff_bag_filled_compare": "4ad29a233e955bd02c",
       "N9_04_P2_soft_bag_filled_compare": "68284fe19af369a7a1",
@@ -127,6 +129,26 @@
     "N9_02_E02_gas_stove_vs_hearth"
   ],
   "demos": [
+    {
+      "id": "N9_08_X01_water_rotor",
+      "group": "coupled",
+      "zh": "水流驱动转轴",
+      "en": "Water-driven rotor",
+      "tags": [
+        "cross-domain",
+        "水流驱动转轴",
+        "Water-driven rotor"
+      ],
+      "focus": {
+        "zh": "水束偏心撞上杯壁，无电机的转轴开始旋转。慢动作。",
+        "en": "An off-centre jet turns a passive revolute joint. Slow motion."
+      },
+      "rev": "be9d57818dbfb9c8a4",
+      "width": 2560,
+      "height": 1440,
+      "seconds": 1.8,
+      "mediaRevision": "4dde5baee7d83ce6fc105fa4f2fc6f7139c0ddf3"
+    },
     {
       "id": "N9_04_P4_stiff_bag_filled_compare",
       "group": "bag",
@@ -3203,6 +3225,13 @@
       ]
     },
     {
+      "zh": "液体 × 铰链",
+      "en": "Liquid × hinge",
+      "demos": [
+        "N9_08_X01_water_rotor"
+      ]
+    },
+    {
       "zh": "液体 × 火",
       "en": "Liquid × fire",
       "demos": [
@@ -3265,8 +3294,7 @@
       "zh": "风 × 火",
       "en": "Wind × fire",
       "demos": [
-        "N9_02_E03_wind_aerodynamics_coherence",
-        "N9_02_E02_gas_stove_vs_hearth"
+        "N9_02_E03_wind_aerodynamics_coherence"
       ]
     },
     {
