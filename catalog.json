@@ -31,8 +31,6 @@
       "N9_04_U2_sliding_curtain_pull_wind_rtx": "7bee41cae23030e4c0",
       "N9_04_W1_velvet_curtain_wind": "327172f9feff1c48ec",
       "N9_04_W2_floral_curtain_wind": "bf0623652736058004",
-      "N9_P1_01_push_button_prototype": "90232a2312f5dced4e",
-      "N9_P1_02_cabinet_hinge": "039b38ff90bf15b6a8",
       "N9_03_G39_franka_magnet_iron_sand_separation": "6bd95c6e310165b143",
       "N9_02_E02b_dual_ring_stove_throttle": "ec99d5504da28d3d88",
       "N9_01_15b_latte_stirring_rod": "760bf50c8d343b4e03",
@@ -51,7 +49,6 @@
       "N9_04_U1e_denim_jacket_fold_rtx": "5ad48ee9bd6a6e075b",
       "N9_03_G43_franka_brimming_coffee_beans_scoop": "d7c53046f2790d020c",
       "N9_04_F2_velvet_draw": "0bcaa13a81a546daa0",
-      "N9_P1_03_drawer_slide": "5e489890af0ff95566",
       "N9_06_M1_fridge": "b3ee68fa3f8e844497",
       "N9_06_M2_push_drawer": "013180a96dbfb999dc",
       "N9_06_M3_stapler": "f40b9d5e259d37e950",
@@ -59,7 +56,6 @@
       "N9_04_U1c_sculpted_trousers_fold_gl": "ec82108605a1cdf963",
       "N9_04_U1f_utility_shorts_fold": "74a6807d41d8fabbda",
       "N9_02_E03_wind_aerodynamics_coherence": "7979261320fa63b5ba",
-      "N9_P1_04_gas_knob": "6f2d04d5be6cbb62f1",
       "N9_04_U1d_sculpted_skirt_fold_gl": "ad1c80d653d277d832",
       "N9_01_15c_soda_vs_cola_pour": "58142b23650ad38b64",
       "N9_01_11a_water_square_glass": "e5f0c92541cc5d4401",
@@ -711,28 +707,6 @@
       "height": 720,
       "seconds": 6.5,
       "mediaRevision": "fdbc2c78bd5ca4b80207268832813613fdee733c"
-    },
-    {
-      "id": "N9_P1_01_push_button_prototype",
-      "group": "joint",
-      "zh": "按压弹簧按钮",
-      "en": "Spring button",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "90232a2312f5dced4e",
-      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
-    },
-    {
-      "id": "N9_P1_02_cabinet_hinge",
-      "group": "joint",
-      "zh": "柜门开合",
-      "en": "Hinged cabinet",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "039b38ff90bf15b6a8",
-      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
     },
     {
       "id": "N9_03_G39_franka_magnet_iron_sand_separation",
@@ -2569,17 +2543,6 @@
       "mediaRevision": "8c5245f26f6b9750b72e3c5d8f58325547210ca7"
     },
     {
-      "id": "N9_P1_03_drawer_slide",
-      "group": "joint",
-      "zh": "抽屉推拉",
-      "en": "Drawer slide",
-      "seconds": 8.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "5e489890af0ff95566",
-      "mediaRevision": "6414e051fb959f0f400def27ede8625115b22f39"
-    },
-    {
       "id": "N9_06_M1_fridge",
       "group": "joint",
       "zh": "冰箱门 · 自动吸合与两次试拉",
@@ -2667,17 +2630,6 @@
       "height": 720,
       "rev": "7979261320fa63b5ba",
       "mediaRevision": "9569a9edaf3b8b7c106fe3368775c4e858c1daeb"
-    },
-    {
-      "id": "N9_P1_04_gas_knob",
-      "group": "joint",
-      "zh": "旋钮换挡",
-      "en": "Rotary selector",
-      "seconds": 11.0,
-      "width": 1280,
-      "height": 720,
-      "rev": "6f2d04d5be6cbb62f1",
-      "mediaRevision": "207a2757a97ee690fe2c5af86fe973125a58e138"
     },
     {
       "id": "N9_04_U1d_sculpted_skirt_fold_gl",
