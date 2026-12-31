@@ -353,13 +353,13 @@
         "zh": "从左到右分别装入 180 克、900 克和 3 千克砝码。比较袋底下垂和提手拉伸。演示关闭了超载破坏。",
         "en": "Compare bottom sag and handle stretch under 180 g, 900 g and 3 kg, from left to right. Overload failure is disabled."
       },
-      "rev": "5b30699a213c5e3243",
+      "rev": "aa57371cd925672ceb",
       "width": 1928,
       "height": 584,
       "seconds": 5.5,
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "mediaRevision": "fa7ea9030bb4e93bfd9da07f70983e88c58e2896",
       "renderProfile": "comparison",
-      "renderProfileRev": "5b30699a213c5e3243"
+      "renderProfileRev": "aa57371cd925672ceb"
     },
     {
       "id": "N9_04_P9_tearable_foil_bag_compare",
