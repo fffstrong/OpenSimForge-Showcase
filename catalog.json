@@ -3634,24 +3634,13 @@
       "group": "fabric",
       "zh": "双臂叠碎花裙",
       "en": "Folding a floral skirt",
-      "rev": "a93e4284135e69594c",
+      "rev": "403477c09721ac1cfd",
       "width": 1280,
       "height": 720,
-      "seconds": 6.93,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "seconds": 41.0,
+      "mediaRevision": "ded30a92285f86eeb8aa6b11e208b80097101053",
       "renderProfile": "preview",
-      "renderProfileRev": "a93e4284135e69594c",
-      "review": {
-        "status": "failed",
-        "frame": 72,
-        "frames": 208,
-        "fps": 30,
-        "rev": "a93e4284135e69594c"
-      },
-      "focus": {
-        "zh": "夹爪闭合后没有提起裙摆。峰值抬升为 0 毫米，旧记录约为 109 毫米。",
-        "en": "The grippers close but fail to lift the hem. Peak lift fell from about 109 mm to zero."
-      }
+      "renderProfileRev": "403477c09721ac1cfd"
     },
     {
       "id": "N9_04_U1e_denim_jacket_fold_rtx",
