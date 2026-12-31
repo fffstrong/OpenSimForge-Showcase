@@ -237,3 +237,18 @@ li b{margin-right:24px;color:#cb4219;font:600 14px monospace}
 }
 #otherView{background:#35373a;color:#b5f0de;border-radius:6px;margin:0 10px 4px 0;padding:5px 10px;font-size:14px}
 #otherView:hover,#otherView:focus-visible{background:#b5f0de;color:#17181a}
+
+.review-note{display:block;margin-top:6px;color:#94341b;font-size:13px;line-height:1.5}
+.filters [data-group=review]:not([aria-pressed=true]){background:#fff0e9;color:#8c301a}
+#inspection:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 22px 0}
+#inspection button{background:#34373b;border-radius:6px;padding:7px 12px;color:white;font-size:14px}
+#inspection #inspectFrame{background:#ffe4d4;color:#69220f;font-weight:600}
+#inspection output{min-width:9ch;text-align:center;font:500 14px/1.4 system-ui;font-variant-numeric:tabular-nums}
+#inspection button:hover{filter:brightness(1.18)}
+#player:has(#inspection:not([hidden])) #film{max-height:max(120px,calc(94dvh - 350px))}
+@media(max-width:680px){
+  #inspection:not([hidden]){gap:5px;padding:10px 12px 0}
+  #inspection button{font-size:12px;padding:8px 6px}
+  #inspection output{font-size:12px}
+  .review-note{font-size:12px}
+}

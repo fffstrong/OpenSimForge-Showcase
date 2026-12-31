@@ -3567,6 +3567,150 @@
       "renderProfile": "preview",
       "renderProfileRev": "46125c8b510ebec206",
       "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
+    },
+    {
+      "id": "N9_04_U1_tailored_shirt_fold_rtx",
+      "group": "fabric",
+      "zh": "双臂叠格纹长袖衬衫",
+      "en": "Folding a plaid shirt",
+      "rev": "7710a4c01bf296c503",
+      "width": 1280,
+      "height": 720,
+      "seconds": 13.4,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "7710a4c01bf296c503",
+      "review": {
+        "status": "failed",
+        "frame": 144,
+        "frames": 402,
+        "fps": 30,
+        "rev": "7710a4c01bf296c503"
+      },
+      "focus": {
+        "zh": "松开后左袖仍在衣身外，末段漂移 6.67 毫米。",
+        "en": "The left sleeve stays outside the shirt after release. Drift at rest is 6.67 mm."
+      }
+    },
+    {
+      "id": "N9_04_U1b_sculpted_tshirt_fold",
+      "group": "fabric",
+      "zh": "双臂叠运动短袖",
+      "en": "Folding a jersey T-shirt",
+      "rev": "62a211c1c3b82e0eab",
+      "width": 1280,
+      "height": 720,
+      "seconds": 13.4,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "62a211c1c3b82e0eab",
+      "review": {
+        "status": "failed",
+        "frame": 144,
+        "frames": 402,
+        "fps": 30,
+        "rev": "62a211c1c3b82e0eab"
+      },
+      "focus": {
+        "zh": "左袖没有折进衣身，末段漂移 7.00 毫米。",
+        "en": "The left sleeve fails to tuck in. Drift at rest is 7.00 mm."
+      }
+    },
+    {
+      "id": "N9_04_U1c_sculpted_trousers_fold",
+      "group": "fabric",
+      "zh": "双臂叠牛仔长裤",
+      "en": "Folding jeans",
+      "rev": "09a96dedc760e1449a",
+      "width": 1280,
+      "height": 720,
+      "seconds": 16.0,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "09a96dedc760e1449a",
+      "review": {
+        "status": "failed",
+        "frame": 470,
+        "frames": 480,
+        "fps": 30,
+        "rev": "09a96dedc760e1449a"
+      },
+      "focus": {
+        "zh": "长裤折好后仍在移动，末段漂移 1.05 毫米，超过 0.5 毫米限值。",
+        "en": "The folded trousers drift 1.05 mm at rest, above the 0.5 mm limit."
+      }
+    },
+    {
+      "id": "N9_04_U1d_sculpted_skirt_fold",
+      "group": "fabric",
+      "zh": "双臂叠碎花裙",
+      "en": "Folding a floral skirt",
+      "rev": "a93e4284135e69594c",
+      "width": 1280,
+      "height": 720,
+      "seconds": 6.93,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "a93e4284135e69594c",
+      "review": {
+        "status": "failed",
+        "frame": 72,
+        "frames": 208,
+        "fps": 30,
+        "rev": "a93e4284135e69594c"
+      },
+      "focus": {
+        "zh": "夹爪闭合后没有提起裙摆。峰值抬升为 0 毫米，旧记录约为 109 毫米。",
+        "en": "The grippers close but fail to lift the hem. Peak lift fell from about 109 mm to zero."
+      }
+    },
+    {
+      "id": "N9_04_U1e_denim_jacket_fold_rtx",
+      "group": "fabric",
+      "zh": "折叠牛仔夹克",
+      "en": "Folding a denim jacket",
+      "rev": "7d0143406552e026d8",
+      "width": 1280,
+      "height": 720,
+      "seconds": 15.13,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "7d0143406552e026d8",
+      "review": {
+        "status": "failed",
+        "frame": 328,
+        "frames": 454,
+        "fps": 30,
+        "rev": "7d0143406552e026d8"
+      },
+      "focus": {
+        "zh": "左袖没有折入。画面第 329 至 336 帧检测到布层交叉，共 8 帧。",
+        "en": "The left sleeve stays out. Fabric layers intersect in frames 329 through 336, eight frames in total."
+      }
+    },
+    {
+      "id": "N9_01_15a2_mercury_water_oil_column",
+      "group": "liquid",
+      "zh": "水银、水与原油的三层界面",
+      "en": "Three layers of mercury, water and oil",
+      "rev": "102a0339ed561c0f0e",
+      "width": 1280,
+      "height": 720,
+      "seconds": 7.5,
+      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "renderProfile": "preview",
+      "renderProfileRev": "102a0339ed561c0f0e",
+      "review": {
+        "status": "failed",
+        "frame": 210,
+        "frames": 225,
+        "fps": 30,
+        "rev": "102a0339ed561c0f0e"
+      },
+      "focus": {
+        "zh": "观察最后 15 帧。水银附近参考区抖动为 0.259 像素，超过 0.05 像素限值。物理原因尚未确认。",
+        "en": "In the final 15 frames, jitter near the mercury measures 0.259 pixels, above the 0.05 pixel limit. The cause is unconfirmed."
+      }
     }
   ],
   "deformables": {

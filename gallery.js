@@ -5,6 +5,8 @@ const hero = $('#hero'), preview = $('#preview'), gallery = $('#gallery');
 const query = $('#query'), grid = $('.grid'), statusLine = $('#status');
 const player = $('#player'), film = $('#film'), about = $('#architecture');
 const labels = {
+  review: ['复测未通过','Failed retests'], inspect: ['定位问题','Inspect frame'],
+  backFrame: ['上一帧','Previous frame'], forwardFrame: ['下一帧','Next frame'],
   nav: ['演示库','Gallery'], about: ['项目架构','Architecture'], gallery: ['全部演示','Demo library'],
   clear: ['清除筛选','Clear filters'], featured: ['精选演示','Featured'], watch: ['播放演示','Watch demo'],
   top: ['回到顶部','Back to top'], all: ['全部','All'], prev: ['上一条','Previous'], next: ['下一条','Next'],
@@ -30,6 +32,9 @@ let visible = false;
 const tr = key => labels[key][lang === 'en' ? 1 : 0];
 const pad = n => String(n).padStart(2, '0');
 const duration = d => pad(Math.floor(Math.round(d.seconds) / 60)) + ':' + pad(Math.round(d.seconds) % 60);
+function forReview(demo) {
+  return demo.review?.status === 'failed' && demo.review.rev === demo.rev;
+}
 function renderProfile(demo) {
   if (demo.renderProfileRev !== demo.rev) return '';
   if (demo.renderProfile === 'preview') return 'RTX Preview';
@@ -39,7 +44,7 @@ function renderProfile(demo) {
   return old ? 'RTX ' + old[1] + 'p ' + old[2] + ' spp' : '';
 }
 function filmDetails(demo, size) {
-  return [data.groups[demo.group][lang], size, duration(demo), renderProfile(demo)]
+  return [forReview(demo) && tr('review'), data.groups[demo.group][lang], size, duration(demo), renderProfile(demo)]
     .filter(Boolean).join('   ·   ');
 }
 const poster = d => 'posters/' + d.id + '.jpg?v=' + d.rev;
@@ -382,6 +387,7 @@ function liquidIndex() {
 function filter() {
   const term = query.value.trim().toLowerCase();
   results = data.demos.filter(d => {
+    if (selected === 'review' && !forReview(d)) return false;
     if (selected === 'deformables' && !isFlexible(d.group)) return false;
     // Only the primary category controls membership. Interaction labels are searchable.
     if (Object.hasOwn(data.groups, selected) && selected !== d.group) return false;
@@ -391,6 +397,7 @@ function filter() {
       d.zh, d.en, d.id, d.id.replaceAll('_',' '), group.zh, group.en,
       d.interaction?.zh, d.interaction?.en,
       isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",
+      ...(forReview(d) ? [...labels.review, d.focus.zh, d.focus.en] : []),
       ...(d.tags || [])
     ].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
@@ -400,7 +407,7 @@ function filter() {
   text('#count', results.length);
   const parent = isFlexible(selected) ? 'deformables' : selected;
   const flexible = parent === 'deformables';
-  text('.heading [data-text]', selected === 'all' ? tr('gallery') :
+  text('.heading [data-text]', selected === 'review' ? tr('review') : selected === 'all' ? tr('gallery') :
     flexible ? data.deformables[lang] : data.groups[selected][lang]);
   $('.branches').hidden = !flexible;
   for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === parent);
@@ -419,6 +426,12 @@ function filter() {
     posterObserver.observe(card);
     card.querySelector('strong').textContent = demo[lang];
     card.querySelector('small').textContent = demo.interaction?.[lang] || data.groups[demo.group][lang];
+    if (forReview(demo)) {
+      const note = document.createElement('span');
+      note.className = 'review-note';
+      note.textContent = tr('review') + ' · ' + demo.focus[lang];
+      card.append(note);
+    }
     card.querySelector('time').textContent = duration(demo);
     if (demo.width / demo.height > 2.5) card.classList.add('wide');
     card.onclick = () => openFilm(demo, Array.from(grid.children)
@@ -460,7 +473,9 @@ function translate() {
     return b;
   }
   $('.filters').setAttribute('aria-label', tr('gallery'));
-  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...primary.map(g =>
+  const failed = data.demos.filter(forReview).length;
+  const reviewFilter = failed ? [makeFilter('review', tr('review') + ' · ' + failed)] : [];
+  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...reviewFilter, ...primary.map(g =>
     makeFilter(g, g === 'deformables' ? data.deformables[lang] : data.groups[g][lang])));
   $('.branches').setAttribute('aria-label', data.deformables[lang]);
   $('.branches').replaceChildren(makeFilter('deformables', tr('all')),
@@ -533,6 +548,36 @@ function showContact(d) {
 }
 film.addEventListener('seeked', () => updateContact(film.currentTime));
 if (!film.requestVideoFrameCallback) film.addEventListener('timeupdate', () => updateContact(film.currentTime));
+const inspection = $('#inspection');
+function frameIndex(review) {
+  return Math.max(0, Math.min(review.frames - 1, Math.floor(film.currentTime * review.fps + 1e-5)));
+}
+function showFrameNumber() {
+  if (inspection.hidden) return;
+  const { review } = playlist[playing];
+  const label = (frameIndex(review) + 1) + ' / ' + review.frames;
+  inspection.querySelector('output').textContent = label;
+}
+film.addEventListener('timeupdate', showFrameNumber);
+film.addEventListener('seeked', showFrameNumber);
+
+function setInspection(d) {
+  inspection.hidden = !forReview(d);
+  if (inspection.hidden) return;
+  const r = d.review;
+  function seek(index) {
+    const i = Math.max(0, Math.min(index, r.frames - 1));
+    film.pause();
+    // Aim inside the sample to avoid rounding to the previous WebM timestamp.
+    film.currentTime = (i + 0.5) / r.fps;
+    showFrameNumber();
+  }
+  const jump = button(tr('inspect'), () => seek(r.frame));
+  jump.id = 'inspectFrame';
+  inspection.replaceChildren(jump, button(tr('backFrame'), () => seek(frameIndex(r) - 1)),
+    document.createElement('output'), button(tr('forwardFrame'), () => seek(frameIndex(r) + 1)));
+  showFrameNumber();
+}
 function showFilm(index, resume = 0) {
   clearTimeout(notice);
   playing = (index + playlist.length) % playlist.length;
@@ -563,6 +608,7 @@ function showFilm(index, resume = 0) {
   film.style.aspectRatio = d.width + ' / ' + d.height;
   movie.start(d, resume);
   showContact(d);
+  setInspection(d);
 }
 function openFilm(demo, list) {
   clearTimeout(intentTimer);
@@ -594,7 +640,8 @@ function route() {
 function setup(catalog) {
   data = catalog;
   const group = new URLSearchParams(location.search).get('group');
-  if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
+  if (group === 'deformables' || Object.hasOwn(data.groups, group) ||
+      (group === 'review' && data.demos.some(forReview))) selected = group;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
   // A deep link should only download the requested clip.
   if (!data.demos.some(d => location.hash === '#' + d.id)) probe(featured[0]);
@@ -666,7 +713,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=144').then(r => {
+fetch('catalog.json?v=145').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
