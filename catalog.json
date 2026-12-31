@@ -3636,24 +3636,13 @@
       "group": "fabric",
       "zh": "折叠牛仔夹克",
       "en": "Folding a denim jacket",
-      "rev": "7d0143406552e026d8",
+      "rev": "00595bec7dcbf790dc",
       "width": 1280,
       "height": 720,
-      "seconds": 15.13,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "seconds": 58.47,
+      "mediaRevision": "ae2e52dd54d3d3e8975350790e1f5a13c53c622b",
       "renderProfile": "preview",
-      "renderProfileRev": "7d0143406552e026d8",
-      "review": {
-        "status": "failed",
-        "frame": 328,
-        "frames": 454,
-        "fps": 30,
-        "rev": "7d0143406552e026d8"
-      },
-      "focus": {
-        "zh": "左袖没有折入。画面第 329 至 336 帧检测到布层交叉，共 8 帧。",
-        "en": "The left sleeve stays out. Fabric layers intersect in frames 329 through 336, eight frames in total."
-      }
+      "renderProfileRev": "00595bec7dcbf790dc"
     },
     {
       "id": "N9_01_15a2_mercury_water_oil_column",
