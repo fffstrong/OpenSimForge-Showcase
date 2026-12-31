@@ -666,7 +666,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=143').then(r => {
+fetch('catalog.json?v=144').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {

@@ -3422,48 +3422,6 @@
       "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
     },
     {
-      "id": "N9_08_C85b_stove_knob_contact_searing",
-      "group": "coupled",
-      "zh": "机械臂调火与双面煎烤",
-      "en": "Robot stove control and searing",
-      "focus": {
-        "zh": "跟随夹爪转动炉灶旋钮、倒油和翻面，观察受热表面的变化。",
-        "en": "Follow the gripper at the stove knob, oil pour and flip. Watch the heated surfaces change."
-      },
-      "tags": [
-        "机械臂调火与双面煎烤",
-        "Robot stove control and searing"
-      ],
-      "rev": "761205827268a9f0c3",
-      "width": 1280,
-      "height": 720,
-      "seconds": 12.0,
-      "renderProfile": "preview",
-      "renderProfileRev": "761205827268a9f0c3",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
-    },
-    {
-      "id": "N9_08_X08_grip_turn",
-      "group": "coupled",
-      "zh": "夹持力与翻面",
-      "en": "Gripping and turning food",
-      "focus": {
-        "zh": "观察夹具与食材接触时的支撑、翻转和放回。",
-        "en": "Watch the tool support, turn and release the food."
-      },
-      "tags": [
-        "夹持力与翻面",
-        "Gripping and turning food"
-      ],
-      "rev": "e130070a071b5b0ad2",
-      "width": 1280,
-      "height": 720,
-      "seconds": 2.93,
-      "renderProfile": "preview",
-      "renderProfileRev": "e130070a071b5b0ad2",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
-    },
-    {
       "id": "N9_04_D41a_rope_cable_si_trio",
       "group": "cable",
       "zh": "绳缆实验 · 绕鼓后不同线缆的回弹",
