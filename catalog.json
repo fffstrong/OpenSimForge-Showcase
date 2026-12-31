@@ -3573,24 +3573,13 @@
       "group": "fabric",
       "zh": "双臂叠格纹长袖衬衫",
       "en": "Folding a plaid shirt",
-      "rev": "7710a4c01bf296c503",
+      "rev": "7678e6fc1b14b70526",
       "width": 1280,
       "height": 720,
-      "seconds": 13.4,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "seconds": 61.9,
+      "mediaRevision": "57fd6d2000beecdc8ccdba5294ca9a5ee5e019d6",
       "renderProfile": "preview",
-      "renderProfileRev": "7710a4c01bf296c503",
-      "review": {
-        "status": "failed",
-        "frame": 144,
-        "frames": 402,
-        "fps": 30,
-        "rev": "7710a4c01bf296c503"
-      },
-      "focus": {
-        "zh": "松开后左袖仍在衣身外，末段漂移 6.67 毫米。",
-        "en": "The left sleeve stays outside the shirt after release. Drift at rest is 6.67 mm."
-      }
+      "renderProfileRev": "7678e6fc1b14b70526"
     },
     {
       "id": "N9_04_U1b_sculpted_tshirt_fold",
