@@ -973,10 +973,10 @@
       "seconds": 6.67,
       "width": 1280,
       "height": 720,
-      "rev": "13485b4efe4a2f5280",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "rev": "31f294c1fa50f4e3ee",
+      "mediaRevision": "138e76be6ff0842fb5a707641b4d04b7620afaf2",
       "renderProfile": "preview",
-      "renderProfileRev": "13485b4efe4a2f5280"
+      "renderProfileRev": "31f294c1fa50f4e3ee"
     },
     {
       "id": "N9_01_15b_latte_stirring_rod",
@@ -1011,14 +1011,14 @@
       "seconds": 10.0,
       "width": 1280,
       "height": 720,
-      "rev": "f1e4617598f112543f",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "rev": "4fbb8d1a923995889d",
+      "mediaRevision": "138e76be6ff0842fb5a707641b4d04b7620afaf2",
       "interaction": {
         "zh": "油 × 锅具 × 食材",
         "en": "Oil × pan × steak"
       },
       "renderProfile": "preview",
-      "renderProfileRev": "f1e4617598f112543f"
+      "renderProfileRev": "4fbb8d1a923995889d"
     },
     {
       "id": "N9_03_G31a_brass_hourglass_beverloo",
@@ -3228,69 +3228,6 @@
       "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
       "renderProfile": "preview",
       "renderProfileRev": "b3ce2857f800587172"
-    },
-    {
-      "id": "N9_02_E01_optics_prism_lens",
-      "group": "field",
-      "zh": "棱镜色散与透镜聚焦",
-      "en": "Prism dispersion and lens focus",
-      "focus": {
-        "zh": "沿屏幕刻度看各色光线的落点，再看透镜后方的聚光区。",
-        "en": "Compare the positions of the colours on the scale and the focus behind the lens."
-      },
-      "tags": [
-        "棱镜色散与透镜聚焦",
-        "Prism dispersion and lens focus"
-      ],
-      "rev": "4e67a16ce7bd0fbfee",
-      "width": 1280,
-      "height": 720,
-      "seconds": 5.0,
-      "renderProfile": "preview",
-      "renderProfileRev": "4e67a16ce7bd0fbfee",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
-    },
-    {
-      "id": "N9_02_E04_thermal_conduction_bars",
-      "group": "field",
-      "zh": "铜、不锈钢与玻璃导热",
-      "en": "Heat conduction in three rods",
-      "focus": {
-        "zh": "比较三根杆上的感温条和顶端蜡块，观察热量沿不同材料传播的快慢。",
-        "en": "Compare the temperature strips and wax caps on copper, steel and glass as the rods heat up."
-      },
-      "tags": [
-        "铜、不锈钢与玻璃导热",
-        "Heat conduction in three rods"
-      ],
-      "rev": "2707f8ad0c48285c29",
-      "width": 1280,
-      "height": 720,
-      "seconds": 5.0,
-      "renderProfile": "preview",
-      "renderProfileRev": "2707f8ad0c48285c29",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
-    },
-    {
-      "id": "N9_02_E05_stefan_ice_melt",
-      "group": "field",
-      "zh": "铜块与木块上的融冰",
-      "en": "Ice melting on copper and wood",
-      "focus": {
-        "zh": "两块冰分别接触铜和胡桃木。比较它们底部的融化速度。",
-        "en": "Compare melting at the base of each ice cube on copper and walnut."
-      },
-      "tags": [
-        "铜块与木块上的融冰",
-        "Ice melting on copper and wood"
-      ],
-      "rev": "d513babc664ea1165d",
-      "width": 1280,
-      "height": 720,
-      "seconds": 5.0,
-      "renderProfile": "preview",
-      "renderProfileRev": "d513babc664ea1165d",
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040"
     },
     {
       "id": "N9_04_D41d_vanilla_vs_patchB_compare",
