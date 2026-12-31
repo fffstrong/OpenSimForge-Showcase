@@ -12,8 +12,6 @@ const labels = {
   copied: ['链接已复制','Link copied'], pause: ['暂停预览','Pause preview'], play: ['播放预览','Play preview'],
   none: ['没有匹配的演示','No matching demos'], error: ['载入失败，点击重试','Load failed. Try again'],
   source: ['播放线路','Video source'], auto: ['自动选源','Auto'], webm: ['兼容播放','WebM'],
-  latest: ['本次更新','Latest'], added: ['本次新增','New'],
-  updated: ['本次更新','Updated'], previousRender: ['旧版','Previous'],
   fast: ['流畅','Fast'], high: ['原画','Original quality'],
   original: ['原片','Original'], retry: ['重试','Retry'], tap: ['请点播放','Press play'],
   switching: ['正在切换线路…','Switching source…'],
@@ -47,24 +45,6 @@ function filmDetails(demo, size) {
 const poster = d => 'posters/' + d.id + '.jpg?v=' + d.rev;
 const video = d => 'videos/newton_v9/' + d.id + '.mp4?v=' + d.rev;
 const text = (target, value) => { $(target).textContent = value; };
-// Pin each badge to its media revision so replacements cannot inherit it.
-function edition(demo) {
-  if (data.latest?.added?.[demo.id] === demo.rev) return 'added';
-  if (data.latest?.updated?.[demo.id] === demo.rev) return 'updated';
-  if (data.previousRevisions?.[demo.id] === demo.rev) return 'previousRender';
-  return null;
-}
-function isLatest(demo) {
-  const key = edition(demo);
-  return key === 'added' || key === 'updated';
-}
-function markEdition(el, demo) {
-  const key = edition(demo);
-  el.hidden = !key;
-  el.textContent = key ? tr(key) : '';
-  el.classList.toggle('added', key === 'added');
-  el.classList.toggle('previous', key === 'previousRender');
-}
 function label(el, key) {
   el.setAttribute('aria-label', tr(key));
   el.title = tr(key);
@@ -336,7 +316,6 @@ function syncPreview() {
 function feature(i) {
   const demo = featured[current = i];
   text('h1', demo[lang]);
-  markEdition($('#hero .edition'), demo);
   text('#featureGroup', data.groups[demo.group][lang]);
   text('#position', pad(i + 1) + ' / ' + pad(featured.length));
   text('.meta time', duration(demo));
@@ -402,9 +381,7 @@ function liquidIndex() {
 
 function filter() {
   const term = query.value.trim().toLowerCase();
-  const latest = selected === 'latest';
   results = data.demos.filter(d => {
-    if (latest && !isLatest(d)) return false;
     if (selected === 'deformables' && !isFlexible(d.group)) return false;
     // Only the primary category controls membership. Interaction labels are searchable.
     if (Object.hasOwn(data.groups, selected) && selected !== d.group) return false;
@@ -414,17 +391,16 @@ function filter() {
       d.zh, d.en, d.id, d.id.replaceAll('_',' '), group.zh, group.en,
       d.interaction?.zh, d.interaction?.en,
       isFlexible(d.group) ? data.deformables.zh + " " + data.deformables.en : "",
-      ...(d.tags || []), ...(labels[edition(d)] || [])
+      ...(d.tags || [])
     ].join(' ').toLowerCase();
     return term.split(/\s+/).every(word => index.includes(word));
   });
-  if (latest) results.sort((a,b) => Number(edition(b) === 'added') - Number(edition(a) === 'added'));
   hero.hidden = !!term || selected !== 'all';
   $('#clear').hidden = !term && selected === 'all';
   text('#count', results.length);
   const parent = isFlexible(selected) ? 'deformables' : selected;
   const flexible = parent === 'deformables';
-  text('.heading [data-text]', latest ? tr('latest') : selected === 'all' ? tr('gallery') :
+  text('.heading [data-text]', selected === 'all' ? tr('gallery') :
     flexible ? data.deformables[lang] : data.groups[selected][lang]);
   $('.branches').hidden = !flexible;
   for (const el of $('.filters').children) el.setAttribute('aria-pressed', el.dataset.group === parent);
@@ -440,7 +416,6 @@ function filter() {
     card.onpointerleave = () => clearTimeout(intentTimer);
     card.onpointerdown = () => anticipate(demo);
     card.onfocus = () => anticipate(demo);
-    markEdition(card.querySelector('.edition'), demo);
     posterObserver.observe(card);
     card.querySelector('strong').textContent = demo[lang];
     card.querySelector('small').textContent = demo.interaction?.[lang] || data.groups[demo.group][lang];
@@ -485,9 +460,7 @@ function translate() {
     return b;
   }
   $('.filters').setAttribute('aria-label', tr('gallery'));
-  const count = data.demos.filter(isLatest).length;
-  const recent = count ? [makeFilter('latest', tr('latest') + ' · ' + count)] : [];
-  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...recent, ...primary.map(g =>
+  $('.filters').replaceChildren(makeFilter('all', tr('all')), ...primary.map(g =>
     makeFilter(g, g === 'deformables' ? data.deformables[lang] : data.groups[g][lang])));
   $('.branches').setAttribute('aria-label', data.deformables[lang]);
   $('.branches').replaceChildren(makeFilter('deformables', tr('all')),
@@ -564,10 +537,7 @@ function showFilm(index, resume = 0) {
   clearTimeout(notice);
   playing = (index + playlist.length) % playlist.length;
   const d = playlist[playing];
-  const badge = document.createElement('span');
-  badge.className = 'edition';
-  markEdition(badge, d);
-  $('#playing').replaceChildren(d[lang], badge);
+  text('#playing', d[lang]);
   const focus = $('#focus');
   focus.textContent = d.focus?.[lang] || '';
   focus.hidden = !focus.textContent;
@@ -624,8 +594,7 @@ function route() {
 function setup(catalog) {
   data = catalog;
   const group = new URLSearchParams(location.search).get('group');
-  if (group === 'latest' && data.demos.some(isLatest)) selected = group;
-  else if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
+  if (group === 'deformables' || Object.hasOwn(data.groups, group)) selected = group;
   featured = data.featured.map(id => data.demos.find(d => d.id === id));
   // A deep link should only download the requested clip.
   if (!data.demos.some(d => location.hash === '#' + d.id)) probe(featured[0]);
@@ -697,7 +666,7 @@ function setup(catalog) {
   window.addEventListener('hashchange', route);
   route();
 }
-fetch('catalog.json?v=142').then(r => {
+fetch('catalog.json?v=143').then(r => {
   if (!r.ok) throw Error(r.status);
   return r.json();
 }).then(setup).catch(err => {
