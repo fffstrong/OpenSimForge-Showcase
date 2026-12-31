@@ -3621,24 +3621,13 @@
       "group": "fabric",
       "zh": "双臂叠牛仔长裤",
       "en": "Folding jeans",
-      "rev": "09a96dedc760e1449a",
+      "rev": "8ccf07c331d1691151",
       "width": 1280,
       "height": 720,
-      "seconds": 16.0,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "seconds": 21.67,
+      "mediaRevision": "31a3af9b2153b7620b3a8f93900f9a8945423c02",
       "renderProfile": "preview",
-      "renderProfileRev": "09a96dedc760e1449a",
-      "review": {
-        "status": "failed",
-        "frame": 470,
-        "frames": 480,
-        "fps": 30,
-        "rev": "09a96dedc760e1449a"
-      },
-      "focus": {
-        "zh": "长裤折好后仍在移动，末段漂移 1.05 毫米，超过 0.5 毫米限值。",
-        "en": "The folded trousers drift 1.05 mm at rest, above the 0.5 mm limit."
-      }
+      "renderProfileRev": "8ccf07c331d1691151"
     },
     {
       "id": "N9_04_U1d_sculpted_skirt_fold",
@@ -3693,24 +3682,13 @@
       "group": "liquid",
       "zh": "水银、水与原油的三层界面",
       "en": "Three layers of mercury, water and oil",
-      "rev": "102a0339ed561c0f0e",
+      "rev": "274ccedfc05192d14e",
       "width": 1280,
       "height": 720,
       "seconds": 7.5,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "mediaRevision": "31a3af9b2153b7620b3a8f93900f9a8945423c02",
       "renderProfile": "preview",
-      "renderProfileRev": "102a0339ed561c0f0e",
-      "review": {
-        "status": "failed",
-        "frame": 210,
-        "frames": 225,
-        "fps": 30,
-        "rev": "102a0339ed561c0f0e"
-      },
-      "focus": {
-        "zh": "观察最后 15 帧。水银附近参考区抖动为 0.259 像素，超过 0.05 像素限值。物理原因尚未确认。",
-        "en": "In the final 15 frames, jitter near the mercury measures 0.259 pixels, above the 0.05 pixel limit. The cause is unconfirmed."
-      }
+      "renderProfileRev": "274ccedfc05192d14e"
     }
   ],
   "deformables": {
