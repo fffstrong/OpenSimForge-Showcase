@@ -769,7 +769,7 @@
         "zh": "圆口挤出柔软的香草冰淇淋。观察相邻两圈如何压在一起，再与星口版对比。",
         "en": "Follow the rounded vanilla coils as they settle together. Compare the ridges with the star nozzle."
       },
-      "rev": "9db37edbc60e1d348a",
+      "rev": "902b7b6df8faf2aafb",
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
@@ -778,9 +778,9 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "mediaRevision": "86e6f4c8cbcc710e69cd77f980488d99c3d8854c",
       "renderProfile": "preview",
-      "renderProfileRev": "9db37edbc60e1d348a"
+      "renderProfileRev": "902b7b6df8faf2aafb"
     },
     {
       "id": "N9_01_17_firm_serve",
@@ -791,7 +791,7 @@
         "zh": "同一台机器换上六角星口，挤出更硬挺的香草冰淇淋。看关阀后棱线和尖顶能否保持。",
         "en": "The same machine dispenses firmer vanilla through a six-point star nozzle. Watch the ridges and tip as the valve closes."
       },
-      "rev": "b505d5e69aa1191594",
+      "rev": "72032247b320faed28",
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
@@ -803,9 +803,9 @@
         "Firm soft serve",
         "Vanilla"
       ],
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "mediaRevision": "86e6f4c8cbcc710e69cd77f980488d99c3d8854c",
       "renderProfile": "preview",
-      "renderProfileRev": "b505d5e69aa1191594"
+      "renderProfileRev": "72032247b320faed28"
     },
     {
       "id": "N9_01_17_soft_serve_section",
@@ -816,7 +816,7 @@
         "zh": "与圆口正片共用同一段物理记录。隐藏前半侧杯壁，观察冰淇淋在杯底盘绕并逐层堆高。",
         "en": "The same recording with the front wall hidden. Watch the first coils settle into the cup and support the layers above."
       },
-      "rev": "b1c0b5280aff19ad2a",
+      "rev": "0bb7e27cd7a51bc76a",
       "seconds": 8.4,
       "width": 1280,
       "height": 720,
@@ -825,9 +825,9 @@
         "软冰淇淋",
         "Soft serve"
       ],
-      "mediaRevision": "df5b23e565352ed408bb33bdea76ae54c6424040",
+      "mediaRevision": "86e6f4c8cbcc710e69cd77f980488d99c3d8854c",
       "renderProfile": "preview",
-      "renderProfileRev": "b1c0b5280aff19ad2a"
+      "renderProfileRev": "0bb7e27cd7a51bc76a"
     },
     {
       "id": "N9_01_18_hard_ice_cream",
