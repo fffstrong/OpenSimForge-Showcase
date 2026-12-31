@@ -3586,24 +3586,13 @@
       "group": "fabric",
       "zh": "双臂叠运动短袖",
       "en": "Folding a jersey T-shirt",
-      "rev": "62a211c1c3b82e0eab",
+      "rev": "70a6b425b0754c7db3",
       "width": 1280,
       "height": 720,
-      "seconds": 13.4,
-      "mediaRevision": "68dc37f0cee1370c5f55a4ea97aff147f4adaadc",
+      "seconds": 61.73,
+      "mediaRevision": "0848da240c01cb1cca9339a9091fc7810d0cfc03",
       "renderProfile": "preview",
-      "renderProfileRev": "62a211c1c3b82e0eab",
-      "review": {
-        "status": "failed",
-        "frame": 144,
-        "frames": 402,
-        "fps": 30,
-        "rev": "62a211c1c3b82e0eab"
-      },
-      "focus": {
-        "zh": "左袖没有折进衣身，末段漂移 7.00 毫米。",
-        "en": "The left sleeve fails to tuck in. Drift at rest is 7.00 mm."
-      }
+      "renderProfileRev": "70a6b425b0754c7db3"
     },
     {
       "id": "N9_04_U1c_sculpted_trousers_fold",
